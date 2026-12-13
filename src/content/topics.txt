@@ -1,0 +1,5 @@
+R|Redox equilibria|Which way, how far and how fast?|Predict the direction of a cell. Follow a measured volume back to the particles that reacted.|12 13a 13b
+M|Transition metals|What changed around the metal?|Read colours as evidence, draw a complex in space and follow a catalyst round a cycle.|14
+A|Arenes|What holds a ring together?|Test two models of benzene, then draw the movement of each electron pair.|
+N|Organic nitrogen|Where can that lone pair go?|Choose the nitrogen that reacts, connect amino acids and trace the bonds in polymers.|15
+S|Organic synthesis|Which structure survives every test?|Solve a spectrum, plan a route of up to four steps and defend each practical choice.|16

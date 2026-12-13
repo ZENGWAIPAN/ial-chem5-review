@@ -1,0 +1,18 @@
+@M03|What survives a rotation?|20|stereo|W10|geometry
+?Two complexes each have four donor atoms. Must the angles between neighbouring bonds be the same?|No. Four donors can form a plane or a tetrahedron|Yes. Four bonds always give 109.5°|The coordination number counts contacts. The metal, ligands and electronic structure help determine the geometry.
+#Start with six directions
+Place four small water ligands in a square around a central ion. Add one directly above and one directly below. The six donors occupy the vertices of an **octahedron**. This spreads six donors apart in space. Neighbours are at 90° and opposite pairs at 180°. The word octahedron counts faces, not ligands.
+For a perspective drawing show four bonds in a plane and use a solid wedge towards you and a hashed bond away. A flat hexagon would falsely suggest 60° and put all six donors in one plane.
+#Four sites, two maps
+Large chloride ligands can favour fewer contacts. [CuCl₄]²⁻ is treated here as approximately tetrahedral, with ideal angles near 109.5°. [CoCl₄]²⁻ is another example. Real structures may be distorted. In an ideal tetrahedron every pair of sites is adjacent, so there is no opposite pair.
+Square planar [Pt(NH₃)₂Cl₂] has four bonds in one plane. A rotation preserves the angle between its two chloride ligands. Adjacent chlorides give the **cis** form. Opposite chlorides give the **trans** form. These are geometric isomers, with the same bonding partners in different relative positions.
+#Why the isomer matters
+Cisplatin is the cis isomer used in cancer treatment. It is supplied as that single geometric isomer. Giving the molecular formula alone would fail to identify which arrangement is intended. The medical use is the context here. No clinical detail is needed.
+!A student draws square planar [Pt(NH₃)₂Cl₂] with chloride ligands at north and east in one drawing and west and north in a second. Another puts them at east and west. How many distinct isomers have been drawn?
+>Keep the platinum fixed and ignore the labels north and east. Measure the angle between the chloride positions.
+>The first two drawings have neighbouring chlorides at 90°. Turn the first drawing a quarter turn anticlockwise and the sites coincide.
+>The third has a 180° pair. No rotation changes 90° to 180°. Two distinct isomers have been drawn.
+<The first two drawings are cis-[Pt(NH₃)₂Cl₂], the same molecule in different orientations. The third is trans. Only the cis drawing represents cisplatin.
+:M03C1 M03N1 M03W1
+~Four direct bonds are present|Use the named complex or further evidence before choosing tetrahedral or square planar.
++The shape changes the directions in which ligands approach the d orbitals. That gives us a way to understand colour.

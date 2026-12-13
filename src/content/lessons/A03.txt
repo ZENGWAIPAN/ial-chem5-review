@@ -1,0 +1,29 @@
+@A03|Which part of the reagent reaches the ring?|21|groups|W14|areneMap
+?A product has the fragment C₆H₅–CO–CH₃. Which reagent has already supplied the required C=O?|CH₃COCl with anhydrous AlCl₃|CH₃CH₂Cl with anhydrous AlCl₃|Both reagents contain two carbons. Trace the atom next to chlorine. In the acyl chloride that atom is the carbonyl carbon and it bonds to the ring.
+#One reaction breaks up the whole ring
+Combustion in air often gives a luminous, smoky flame. Benzene contains a high proportion of carbon by mass. With inadequate oxygen or mixing, incomplete combustion can leave glowing carbon particles and produce CO. Balance **complete** combustion separately.
+=2C₆H₆ + 15O₂ → 12CO₂ + 6H₂O
+#Replace one ring H
+Write Ph for C₆H₅ when following a side chain. Each line below represents monosubstitution. Read from the product back to the incoming group first, then attach conditions. The reactions are exam models studied under specialist supervision.
+%Product|Reagents and conditions|Where the product leads
+%PhBr|Br₂ with FeBr₃ or AlBr₃|Bromobenzene is an intermediate for making other ring compounds.
+%PhNO₂|Concentrated HNO₃ and concentrated H₂SO₄, about 50–55 °C|Nitrobenzene can be reduced to phenylamine for dyes.
+%PhSO₃H|Fuming sulfuric acid, SO₃ dissolved in concentrated H₂SO₄|Sulfonate groups help make water-compatible dyes. Alkylbenzene sulfonates are used in detergents.
+%PhCH₂CH₃|Chloroethane and anhydrous AlCl₃|Ethylbenzene is a feedstock for phenylethene and hence polystyrene.
+%PhCOCH₃|Ethanoyl chloride and anhydrous AlCl₃, then work-up|An aromatic ketone used as a synthesis intermediate.
+#Account for the small molecule
+=C₆H₆ + Br₂ → C₆H₅Br + HBr
+=C₆H₆ + HNO₃ → C₆H₅NO₂ + H₂O
+=C₆H₆ + SO₃ ⇌ C₆H₅SO₃H
+=C₆H₆ + CH₃CH₂Cl → C₆H₅CH₂CH₃ + HCl
+=C₆H₆ + CH₃COCl → C₆H₅COCH₃ + HCl
+Concentrated sulfuric acid helps generate NO₂⁺ in nitration. Limiting the temperature helps reduce further nitration. In sulfonation the sulfur of the SO₃H group bonds directly to the ring. Fuming sulfuric acid supplies SO₃. This is a reaction to know. The four mechanisms to practise here are halogenation, nitration and the two Friedel–Crafts substitutions.
+*Alkyl groups can activate the product towards further substitution and some alkyl groups rearrange. An acyl group tends to deactivate the ring. Use a simple named case before extrapolating.
+!A scheme labels two arrows from benzene ‘two-carbon reagent, AlCl₃’. Product P shows a strong carbonyl absorption and Q has no oxygen. Give a reagent for each, the product formulae and a shared by-product.
+>Draw the bond from the ring to the first new carbon. For P this carbon is double-bonded to O. It has room for one further carbon, a methyl group.
+>Restore Cl at the open bond to find CH₃COCl. For Q the carbon next to the ring is CH₂. Restore Cl to get CH₃CH₂Cl.
+>Check both balances. One ring H and one Cl have left as HCl in each case. Specify anhydrous AlCl₃.
+<P is C₆H₅COCH₃ from ethanoyl chloride. Q is C₆H₅CH₂CH₃ from chloroethane. Each uses anhydrous AlCl₃ and forms HCl.
+:A03C1 A03N1 A03W1
+~The new side chain contains C=O next to the ring|Count the carbonyl carbon as part of the acyl chloride. An alkyl chloride cannot supply oxygen.
++The same ring bond changes in each substitution. Follow one pair of electrons into that bond and another pair back into the ring.

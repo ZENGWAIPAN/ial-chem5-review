@@ -1,0 +1,22 @@
+@M07|A colour change without redox?|22|equilibrium|W12|chromium
+?Orange Cr₂O₇²⁻ becomes yellow CrO₄²⁻ when alkali is added. What is the change in oxidation number of each Cr?|Zero|A decrease of three|Both ions contain chromium at +6. The different number of chromium atoms in the formulae makes a quick comparison of the anion charges unsafe.
+#First change the acidity
+=Cr₂O₇²⁻ + H₂O ⇌ 2CrO₄²⁻ + 2H⁺
+Alkali removes H⁺ and shifts the equilibrium right towards yellow chromate(VI). Acid favours the orange dichromate(VI) side. No electron appears. This is an acid–base equilibrium within oxidation state +6.
+#Now supply electrons in acid
+When zinc supplies electrons to acidified dichromate, the first reduction forms chromium(III), commonly seen as green in this mixture. With sufficient active zinc and acid the next reduction gives blue Cr²⁺. Oxygen can oxidise the latter back. The sequence and the exclusion of air matter in interpreting a record.
+=Cr₂O₇²⁻ + 14H⁺ + 6e⁻ → 2Cr³⁺ + 7H₂O
+=Cr³⁺ + e⁻ → Cr²⁺
+With E° values +1.33 and −0.41 V, respectively, both lie above Zn²⁺/Zn at −0.76 V. A negative half-cell value is perfectly compatible with a favourable cell reaction.
+#Return by a different route
+Adding hydroxide to aqueous Cr³⁺ gives a green hydroxide. It dissolves in excess alkali to give a dark green solution, represented by [Cr(OH)₆]³⁻. Oxidation by peroxide in alkali forms chromate(VI). Only then does acidification favour dichromate. The final yellow-to-orange change transfers no electrons.
+=2[Cr(OH)₆]³⁻ + 3H₂O₂ → 2CrO₄²⁻ + 8H₂O + 2OH⁻
+*Use data for the species in the question. The next comparison starts from the hydroxide solid and is a separate formal model. Do not assign its potential to a different complex in concentrated alkali.
+!Given CrO₄²⁻ + 4H₂O + 3e⁻ ⇌ Cr(OH)₃ + 5OH⁻ at −0.13 V and H₂O₂ + 2e⁻ ⇌ 2OH⁻ at +0.88 V, assess oxidation of Cr(OH)₃ by peroxide in alkaline conditions.
+>Chromium must rise from +3 to +6. Reverse the chromate line. Peroxide accepts the electrons. The acidic dichromate value would describe the wrong half-reaction.
+>E°cell = +0.88 − (−0.13) = +1.01 V. Use two chromium atoms and three peroxides to balance six electrons.
+>Reversing twice the first row gives ten hydroxides on the left. Three peroxide reductions produce six hydroxides. Cancel six, leaving four on the left.
+<2Cr(OH)₃ + 4OH⁻ + 3H₂O₂ → 2CrO₄²⁻ + 8H₂O. The positive E°cell of +1.01 V favours this change for the supplied standard systems. Acidification then shifts chromate towards dichromate.
+:M07C1 M07N1 M07X1
+~Only the pH changed|Recalculate the oxidation state on both sides before reaching for potentials.
++Next compare two bases side by side. Their first drops can give the same solid, yet excess reagent can separate the candidates.

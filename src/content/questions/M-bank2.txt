@@ -1,0 +1,40 @@
+@M07C2|17.21 17.20(ii)|Explain|2|A yellow alkaline solution contains CrO₄²⁻. After acidification it becomes orange. Which statement accounts for this stage?
+?Adding H⁺ favours Cr₂O₇²⁻ formation with no change of Cr oxidation number~Two chromate ions and two protons can form one dichromate ion and water. Both chromium centres stay at +6.|The chromium has gained one electron because there are now two Cr atoms~Doubling the atom count per ion does not change the oxidation number of each atom.|A yellow precipitate of Cr(OH)₃ first dissolves~The starting material is soluble chromate(VI), not a chromium(III) hydroxide solid.|Acid drives dichromate towards chromate because it consumes water~Chromate-to-dichromate conversion consumes H⁺. Increasing proton concentration favours that direction.
+!I called an acid–base equilibrium a redox change|Work out chromium oxidation numbers on both sides.|Balance the two chromium atoms before considering any electrons.
+@M08C2|17.22 17.23|Deduce|3|An unknown forms a white precipitate in a few drops of NaOH. It dissolves in excess NaOH. A fresh portion gives a white precipitate with a little ammonia. The solid remains in excess ammonia. You are told that Al(OH)₃ is white and amphoteric, and that Al³⁺ does not form a soluble ammine under these conditions. Which ion fits both tubes?
+?Al³⁺~Aluminium hydroxide is amphoteric. It dissolves in excess hydroxide but persists in excess ammonia.|Zn²⁺~Zinc fits the sodium hydroxide tube, but excess ammonia would dissolve the precipitate.|Fe²⁺~A fresh iron(II) precipitate is green and does not redissolve in excess hydroxide.|Cr³⁺~Its hydroxide also shows amphoteric behaviour. Its green or grey-green appearance conflicts with the reported white solid.
+!I stopped after the first amphoteric result|Use colours and phases together.|Which white hydroxide remains in excess ammonia?
+@M09C2|17.24(iii) 17.11(iii)|Predict|2|Water is added to a concentrated blue solution of [CoCl₄]²⁻ at constant temperature. The mixture looks pink. What changed in the school model?
+?A larger fraction of cobalt has six water donors~Lower chloride concentration favours the pink hexaaqua complex. Cobalt stays at +2.|All cobalt ions gained four electrons~The change from a 2− to a 2+ complex is explained by losing anionic ligands.|Water acted as a catalyst for the formation of the blue complex~The blue species is favoured by high chloride concentration. Water is part of the ligand exchange.|The same blue ion must look pink at lower concentration~Dilution alone lowers the intensity of a single absorber. Here dilution also changes which complexes are present.
+!I treated the complex charge as the charge on cobalt|Count the four negative chloride charges separately.|Which coordination sphere is favoured by dilution of the chloride?
+@M10C2|17.30 17.31|Identify|2|A reaction starts with Fe³⁺ and I⁻. Fe³⁺ oxidises I⁻ to I₂. Persulfate then converts Fe²⁺ back into Fe³⁺. For this stated sequence which description fits?
+?Fe³⁺ is regenerated and Fe²⁺ is an intermediate~Follow the species present in the chosen first step. Starting with Fe²⁺ would reverse the order in which the two stages are encountered.|Fe²⁺ is the species added at the start~The starting oxidation state is specified. Do not use a memorised order in place of the stated one.|I₂ is the catalyst because it is strongly coloured~It is an overall product and is not regenerated from an initial supply.|Persulfate is a catalyst because it restores Fe³⁺~It is consumed in the overall reaction. Regenerating the catalyst does not make persulfate a second catalyst.
+!I assigned the catalyst from a memorised order|Underline the iron species present before the first stage.|Which iron species appears and is then consumed?
+@M11C2|17.33 20.5(iv)|Explain|2|During a preparation of tetraamminecopper(II) sulfate monohydrate, ethanol is added to the deep blue aqueous mixture before cooling. What is its intended role here?|14
+?Lowering the solubility of the product in the liquid mixture~A poorer solvent helps the complex salt crystallise. Some product can remain in the mother liquor.|Removing the water of crystallisation from each formula unit~The intended salt is a monohydrate. Displacing bound water is not the aim.|Oxidising the copper from +1 to +2~The starting sulfate already contains copper(II) and the preparation is based on ligand exchange.|Providing the four nitrogen donor atoms~The nitrogen donors come from NH₃. Ethanol contains no nitrogen.
+!I assumed a solvent added during crystallisation must react|Read the formula of the crystal.|How could a liquid change recovery without becoming part of the product?
+@M02N2|17.6 17.16 17.10|Deduce|3|A sample contains 0.00400 mol of identical six-coordinate cations [M(en)ₓ(H₂O)ᵧ]²⁺. All the en molecules are bidentate. Either subscript may be zero. Displacing every ligand releases 0.720 g of en in total. Use M(en) = 60.0 g mol⁻¹. Calculate y per metal ion.
+=0|1|0.00001
+>0.720 / 60.0 = 0.0120 mol of en.|There are three en ligands per cation, giving six donor atoms.|No sites remain for coordinated water, so y = 0.
+<There are 0.0120 / 0.00400 = 3 en ligands per cation. They occupy all six sites, so y = 6 − 2(3) = 0.
+!I forgot to test the data against the coordination number|Find the number of en per cation.|Compare twice that number with six.
+@M06N2|17.18 17.19 16.15|Calculate|3|An acidic 5.00 mmol mixture contains vanadium only as V³⁺ and VO²⁺. Converting it all to VO₂⁺ releases 8.20 mmol of electrons. What percentage of the vanadium atoms started as V³⁺?
+=64|%|0.01
+>Each V(III) loses two electrons and each V(IV) loses one.|If all started as V(IV), the total would be 5.00 mmol. The extra 3.20 mmol requires 3.20 mmol of V(III).|3.20 / 5.00 × 100 = 64.0%.
+<For x mmol of V³⁺, 2x + (5.00 − x) = 8.20. Thus x = 3.20 mmol, giving 64.0%.
+!I assumed one oxidation state throughout the mixture|Start by giving every vanadium atom one electron to lose.|Which starting species can supply the extra electron?
+@M07N2|17.20(ii) 17.21|Calculate|3|A chromium process starts with 3.60 mmol of Cr³⁺. In alkaline solution H₂O₂ accepts two electrons per molecule and oxidises all chromium to Cr(VI). Only 80.0% of the peroxide added accepts electrons from chromium. Calculate the volume in cm³ of 0.250 mol dm⁻³ H₂O₂ required. Give 3 significant figures.
+=27|cm³|0.05|3
+>3.60 mmol Cr releases 10.8 mmol electrons.|This requires 5.40 mmol of effective H₂O₂.|Divide by 0.800 to get 6.75 mmol actually added.|Use 0.250 mmol cm⁻³ to calculate 27.0 cm³.
+<Volume = (3.60 × 3 / 2) / 0.800 / 0.250 = 27.0 cm³.
+!I made the required dose smaller to allow for loss|Account for electrons before considering efficiency.|80% of the amount added must equal the amount that reacts with chromium.
+@M10N1|17.28 17.26|Calculate|2|In an ideal Contact process model, V₂O₅ + SO₂ → V₂O₄ + SO₃ is followed by regeneration of V₂O₅. A catalyst sample contains 0.200 mol of vanadium atoms. Processing a gas stream forms 8.40 mol of SO₃. Assuming equal participation, calculate the mean number of complete cycles per original V₂O₅ unit.
+=84|1|0.001
+>Two vanadium atoms per unit give 0.100 mol of V₂O₅ units.|Each cycle produces one SO₃ per unit, so divide 8.40 by 0.100.
+<8.40 / (0.200 / 2) = 84 cycles per V₂O₅ unit.
+!I counted vanadium atoms as catalyst formula units|Underline the word atoms.|How many V atoms work together in one stated cycle?
+@M11N2|17.33 16.15|Calculate|2|A separate assay finds 0.120 g of Cu in 0.500 g of a crystal batch. The target [Cu(NH₃)₄]SO₄·H₂O has molar mass 245.5 g mol⁻¹. Impurities contain no copper. Estimate the percentage purity by mass to 3 significant figures. Use Cu 63.5.|14
+=92.8|%|0.05|3
+>Convert copper mass to moles using 63.5 g mol⁻¹.|Use one Cu per formula unit to find 0.464 g of target salt.|Divide this mass by 0.500 g and multiply by 100.
+<100 × (0.120 / 63.5) × 245.5 / 0.500 = 92.8%.
+!I reported percentage copper as percentage complex|What fraction of the pure salt is copper?|Use the copper atoms to count formula units of the salt.

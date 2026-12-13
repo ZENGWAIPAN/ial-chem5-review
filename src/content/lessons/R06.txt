@@ -1,0 +1,19 @@
+@R06|Can one ion take both roles?|16|sign|W04|split
+?In 2Cu⁺ → Cu²⁺ + Cu, which starting species is the oxidising agent?|Cu⁺|Cu²⁺|Look at what is present before the change. One Cu⁺ accepts an electron while another Cu⁺ supplies it. Cu²⁺ is a product.
+#Put the intermediate in the middle
+**Disproportionation** means that the same starting species is both oxidised and reduced. Different particles undergo the two changes. Chlorine forming chloride and chlorate(I) in cold dilute alkali is an earlier example. Its oxidation number starts at 0 and moves to −1 and +1.
+=Cl₂ + 2OH⁻ → Cl⁻ + ClO⁻ + H₂O
+For copper write both adjacent **reductions** as listed. Look for the ion you start with on opposite sides of the two half-equations.
+=Cu²⁺ + e⁻ ⇌ Cu⁺       +0.15 V
+=Cu⁺ + e⁻ ⇌ Cu          +0.52 V
+Keep the line that consumes Cu⁺. Reverse the one that makes it. The cell value is +0.52 − (+0.15) = +0.37 V. For uncomplexed aqueous Cu⁺ the standard comparison favours 2Cu⁺ → Cu²⁺ + Cu. Ligands and precipitation can change the actual situation. Solid CuI in an iodine titration need not behave like a solution of free Cu⁺.
+#Read a chain of arrows
+If each arrow points towards a lower oxidation state, a middle species can follow the arrow to its right and reverse the one on its left. For that drawing use the right potential minus the left. Reverse the layout and the shortcut fails. Name the accepting species first.
+!Could Fe²⁺ form Fe³⁺ and iron metal? Use Fe³⁺/Fe²⁺ +0.77 V and Fe²⁺/Fe −0.44 V.
+>One Fe²⁺ must gain two electrons to form metal. The reduction value is therefore −0.44 V, however unattractive it looks.
+>Two more Fe²⁺ ions must each lose one electron. The listed Fe³⁺/Fe²⁺ reduction is reversed. Its +0.77 V is subtracted once.
+>The result is −1.21 V for 3Fe²⁺ → 2Fe³⁺ + Fe. Reverse the entire reaction and obtain +1.21 V. This explains why iron can remove Fe³⁺ contamination from an iron(II) solution.
+<E°cell = −0.44 − (+0.77) = −1.21 V. Disproportionation of Fe²⁺ is unfavourable under standard conditions. Fe(s) + 2Fe³⁺(aq) → 3Fe²⁺(aq) is favoured.
+:R06C1 R06N1 R06W1
+~One oxidation state occurs in both rows|Make it a reactant twice. Balance the electron supply before adding.
++The next cell keeps running by bringing fresh reactants to separate electrodes.

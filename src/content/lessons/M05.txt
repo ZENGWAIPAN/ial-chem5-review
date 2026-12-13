@@ -1,0 +1,19 @@
+@M05|Why can one ligand displace six?|16|entropy|W10|chelate
+?One EDTA⁴⁻ ion replaces six coordinated water molecules. Does the number of metal–donor bonds have to increase?|No, the coordination number can stay at six|Yes, a more stable complex must have more bonds|Six water molecules use six sites. One hexadentate ligand can use the very same six sites. Count the free particles instead.
+#Count the particles that are free to move
+A chelating ligand binds through more than one donor to the same metal, forming one or more rings. The **chelate effect** describes the extra stability often seen when comparable monodentate ligands are replaced by a multidentate one. Start from a balanced equation.
+=[Ni(NH₃)₆]²⁺ + 3en ⇌ [Ni(en)₃]²⁺ + 6NH₃
+One complex and three free ligands on the left give one complex and six free molecules on the right. There are more independently moving particles and more ways of distributing matter and energy. This favours a positive ΔSsystem. If the bond enthalpy changes are comparable, the entropy contribution favours the chelated complex.
+A count is a qualitative argument. Solvation, protonation and changes in bond strength matter too. Count a complex as **one particle**, irrespective of how many donors are attached. When water is the solvent, avoid treating each solvent molecule as an independent solute concentration in an equilibrium expression.
+#A metal site in a protein
+In haemoglobin each haem contains Fe(II) held by four nitrogen donors of a polydentate ligand. A protein nitrogen also binds the iron, leaving a site for reversible O₂ binding. CO can occupy the oxygen-binding site and bind strongly. This reduces the number of sites available to transport oxygen. The entire polydentate ligand stays attached.
+=HbO₂ + CO ⇌ HbCO + O₂
+Hb here stands for a simplified binding site. It does not represent the full stoichiometry of the protein. The detailed structure of haem is outside this requirement.
+!A classmate explains EDTA binding to [M(H₂O)₆]²⁺ by saying “the charge is larger and there are six times as many bonds”. Write a better explanation using fully deprotonated EDTA.
+>First find the product charge. The metal stays +2 and EDTA contributes −4. The complex has charge −2.
+>[M(H₂O)₆]²⁺ + EDTA⁴⁻ ⇌ [M(EDTA)]²⁻ + 6H₂O. Both sides carry −2. One six-coordinate complex replaces another.
+>Six coordinated waters are released while only one ligand becomes bound. Increased freedom of the released molecules tends to raise the system entropy. State the assumptions before predicting stability.
+<The six donor atoms of EDTA⁴⁻ replace six monodentate ligands. Release of six water molecules for each ligand bound favours an increase in ΔSsystem and hence complex formation where the enthalpy terms are comparable.
+:M05C1 M05N1 M05W1
+~A chelate replaces individual ligands|Balance the substitution and count independently moving particles as well as donor atoms.
++We have changed the neighbours while keeping the oxidation number fixed. Vanadium lets us change the oxidation number one electron at a time.

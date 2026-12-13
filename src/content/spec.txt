@@ -1,0 +1,75 @@
+16.1|R01|61|Who gives up electrons? Use s-, p- and d-block examples
+16.2|R02|61|What a standard electrode potential measures
+16.3|R02|61|Conditions for a standard measurement|Temperature at 298 K|Gas pressure at 100 kPa|Each relevant ion at 1.00 mol dm⁻³
+16.4|R02|61|Building a standard hydrogen electrode and choosing a reference
+16.5|R03|61|Choosing a conductor and measuring a half-cell|Metal or non-metal in contact with its aqueous ions|Two oxidation states of one element in solution
+16.6|R03|61|CP12 · Measuring cells and testing a suspect reading
+16.7|R04|61|Combining two reduction potentials for a stated reaction
+16.8|R04|61|Reading and writing a conventional cell diagram
+16.9|R05|61|How composition, pressure and temperature affect E
+16.10|R04|61|Does the proposed direction have a positive standard e.m.f.?
+16.11|R05|61|Relating standard e.m.f., total entropy change and ln K
+16.12|R05|61|Kinetic stability and the limits of standard predictions
+16.13|R04|61|Finding the oxidant and reductant in the electrochemical series
+16.14|R06|61|Testing disproportionation with two adjacent potentials
+16.15|R10 R08 R09|61|Structured and unstructured redox titrations, including iron and iodine
+16.16|R10|61|Measurement uncertainty and the validity of a conclusion
+16.17|R08 R09|62|CP13 · Two redox titrations|CP13a · Iron(II) and potassium manganate(VII)|CP13b · Sodium thiosulfate and iodine
+16.18|R07|62|Electricity from oxygen and fuels including methanol
+16.19|R07|62|Hydrogen and oxygen half-equations in acid and alkali
+17.1|M01|63|Which d-block elements form stable ions with a partly filled d subshell?
+17.2|M01|63|Sc to Zn from atomic number to atom and ion
+17.3|M01|63|Why more than one oxidation number is possible
+17.4|M02|63|What a ligand supplies
+17.5|M02|63|The electron pair in a coordinate covalent bond
+17.6|M02|63|Reading the central ion and its ligands inside brackets
+17.7|M04|63|Colour as evidence for an aqueous ion
+17.8|M04|63|From ligand field to absorption and observed colour
+17.9|M04|63|When a d–d transition cannot occur
+17.10|M02|63|Counting directly bonded donor atoms
+17.11|M04|63|Three reasons for a colour change|Change of oxidation number|Change of ligand|Change of coordination number
+17.12|M02|63|One donor at a time with water, hydroxide and ammonia
+17.13|M03|63|Why six donors often surround a metal octahedrally
+17.14|M03|63|Tetrahedral complexes with large ligands such as chloride
+17.15|M03|63|Square planar geometry and the single isomer used as cisplatin
+17.16|M02|63|Two or six donors from one ligand, including en and EDTA⁴⁻
+17.17|M05|63|Haemoglobin, Fe(II) and the exchange of O₂ for CO
+17.18|M06|63|Colours of V(V), V(IV), V(III) and V(II) in acid
+17.19|M06|63|Selecting an oxidant or reductant for each vanadium step
+17.20|M07|64|Changing chromium oxidation state in the right medium|Acidic reduction by zinc to Cr³⁺ and Cr²⁺|Oxidation by alkaline peroxide followed by acidification
+17.21|M07|64|Shifting the chromate–dichromate equilibrium
+17.22|M08|64|Observations and equations for eight ions with NaOH and NH₃, including excess
+17.23|M08|64|Ionic equations for amphoteric behaviour, deprotonation and ligand exchange
+17.24|M09|64|Following ligand exchange and colour|Copper aqua ion via the hydroxide to the deep blue ammine|Aqueous copper(II) to tetrachloridocuprate(II)|Aqueous cobalt(II) to tetrachloridocobaltate(II)
+17.25|M05|64|The entropy argument for more stable chelates
+17.26|M10|64|Two types of catalysis by metals and their compounds
+17.27|M10|64|Phases and the role of a surface
+17.28|M10|64|Following vanadium through the Contact process
+17.29|M10|64|Removing CO and NO in a catalytic converter|Adsorption, bond weakening and reaction|Desorption of CO₂ and N₂
+17.30|M10|64|Same-phase catalysis via an intermediate
+17.31|M10|64|The iron cycle with iodide and peroxodisulfate
+17.32|M10|64|Mn²⁺ and autocatalysis in the ethanedioate reaction
+17.33|M11|64|CP14 · Preparing a transition metal complex
+18.1|A01|66|Testing a benzene model with thermochemistry, diffraction and IR
+18.2|A01|66|How six overlapping p orbitals produce a delocalised π system
+18.3|A02|66|Why an alkene polarises bromine more readily than benzene
+18.4|A03|66|Benzene reactions and uses of their products|Combustion and a smoky flame|Catalysed bromination|Nitration with concentrated nitric and sulfuric acids|Sulfonation with fuming sulfuric acid|Both Friedel–Crafts reactions with AlCl₃
+18.5|A04|66|Electrophile production and four aromatic substitution mechanisms
+18.6|A05|66|Phenol, bromine water and the effect of the oxygen lone pair
+19.1|N01|67|Naming and drawing amines, amides and amino acids in three representations
+19.2|N03|67|Butylamine and phenylamine as bases, nucleophiles and ligands|Water and alkalinity|Acids and salts|Substitution with halogenoalkanes|Acylation with ethanoyl chloride|Complex formation with copper(II)
+19.3|N02|67|Hydrogen bonding in water and the basicity of amines and ammonia
+19.4|N04|67|Making a primary aliphatic amine|Substitution of a halogenoalkane|Reduction of a nitrile
+19.5|N04|67|Aromatic nitro compounds, tin and concentrated hydrochloric acid
+19.6|N05|67|Nitrous acid, benzenediazonium ions and coupling with phenol
+19.7|N03|67|Amides from acyl chlorides
+19.8|N07|67|Building polymers by two routes|Condensation to form nylons and proteins|Addition models for poly(propenamide) and poly(ethenol)
+19.9|N07|67|Drawing repeat units and restoring monomers
+19.10|N07|67|Hydrogen bonding in polyamides, soluble laundry bags and detergent capsules
+19.11|N06|67|Testing amino acid behaviour|Acids, bases and zwitterions|Plane-polarised monochromatic light|Condensation and peptide bonds
+19.12|N08|67|CP15 · Identifying inorganic and organic unknowns
+20.1|S01 S02 S03|69|Combustion, composition, reactions, infrared, mass and both NMR spectra
+20.2|S04|69|Making Grignard reagents and extending chains with CO₂ and carbonyls in dry ether
+20.3|S05 S06|69|Solving synthesis problems|Properties of unfamiliar compounds with one or more functional groups|Routes of up to four steps including given reactions|Selecting practical procedures|Choosing controls from hazard data
+20.4|S08|69|CP16 · Preparing aspirin
+20.5|S07|69|Choosing a preparation or purification technique|Reflux|Washing with water or sodium carbonate solution|Solvent extraction|Recrystallisation|Drying|Distillation|Steam distillation|Measuring a melting range|Measuring a boiling temperature

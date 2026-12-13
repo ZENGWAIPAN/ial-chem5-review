@@ -1,0 +1,28 @@
+@R01|Where do the electrons start?|16|redox|W01|exchange
+?A strip of zinc loses mass while copper appears on another strip. Which particles supplied the electrons?|Zinc atoms|Zinc ions|A disappearing atom of zinc leaves the strip as Zn²⁺. The two electrons it leaves behind can travel through the wire. A zinc ion gaining electrons would make the strip heavier.
+#Start at the surface
+Imagine weighing the zinc before and after the cell runs. One reading falls. It is tempting to say that the zinc has gone, but the zinc nuclei are still there, in solution. It is their charge that tells you what moved through the wire.
+=Zn(s) → Zn²⁺(aq) + 2e⁻
+The zero on the left is the charge on an atom. On the right, +2 and two lots of −1 give zero again. **Oxidation** is loss of electrons. The oxidation number of zinc rises from 0 to +2. The gain at the other strip is **reduction**.
+=Cu²⁺(aq) + 2e⁻ → Cu(s)
+#Name the partner, then name the agent
+Cu²⁺ accepts electrons and causes zinc to be oxidised. That makes Cu²⁺ the **oxidising agent**. Zinc supplies the electrons and is the reducing agent. Saying “copper” blurs the distinction between the ion you started with and the atom you made.
+%Block|Change|Electron account
+%s|Mg → Mg²⁺ + 2e⁻|Each atom loses two
+%p|Cl₂ + 2e⁻ → 2Cl⁻|Each Cl gains one
+%d|Fe²⁺ → Fe³⁺ + e⁻|Each ion loses one
+An oxidation number is a way to keep this account even inside a covalent group. In Cr₂O₇²⁻, seven oxygens at −2 contribute −14. Two chromium atoms must contribute +12 in all to give the charge −2. Each Cr is at +6. There are no free Cr⁶⁺ ions in this calculation.
+#Balance in the medium you were given
+In acid, balance the changing element, add water for oxygen and H⁺ for hydrogen, then use electrons to equalise charge. Try it on the example below. To convert an acidic balance into an alkaline one, add the same number of OH⁻ ions to both sides to neutralise every H⁺. Cancel water last.
+=MnO₄⁻ + 4H⁺ + 3e⁻ → MnO₂ + 2H₂O
+=MnO₄⁻ + 2H₂O + 3e⁻ → MnO₂ + 4OH⁻
+That second line still has three electrons. The manganese falls from +7 to +4. If you were given Mn²⁺ as the product instead, you would need five electrons. The product decides the count.
+!In acid, dichromate(VI) oxidises Fe²⁺ to Fe³⁺ and forms Cr³⁺. Write the overall ionic equation.
+>Circle “in acid”. Begin with Cr₂O₇²⁻ → 2Cr³⁺. Put seven H₂O on the right for the oxygen and fourteen H⁺ on the left for the hydrogen.
+>The left now has charge +12. The right has +6. Put six electrons on the left. This agrees with two chromium atoms each gaining three.
+>Each Fe²⁺ gives one electron. Multiply its half-equation by six, add the lines and cancel electrons. H⁺ occurs on one side only, so keep it.
+>Check the total charge. Both sides give +24. The 14 H and seven O atoms match too.
+<Cr₂O₇²⁻ + 14H⁺ + 6Fe²⁺ → 2Cr³⁺ + 7H₂O + 6Fe³⁺
+:R01C1 R01W1 R01C2
+~A new product is specified|Recalculate the oxidation-number change before reusing a ratio.
++We can count the electrons. To predict which partner actually supplies them, we need a common reference.

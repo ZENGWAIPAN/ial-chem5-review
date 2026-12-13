@@ -1,0 +1,26 @@
+@M04|Which light is missing?|20|config|W09|colour
+?White light passes through a blue copper(II) solution. Which light reaches your eye most strongly?|The transmitted mixture that looks blue|The light absorbed in the largest amount|The detector sees what emerges. If the solution removes much of the orange-red region, the remaining light can look blue.
+#Look at the solution before naming the ion
+Dilute copper(II) aqua solutions are pale blue. Nickel(II) solutions are commonly green, cobalt(II) pink, iron(II) pale green and manganese(II) very pale pink. Iron(III) solutions often look yellow or brown because some water molecules bound to Fe³⁺ have lost protons. This reaction with water is an example of hydrolysis. A pure hexaaquachromium(III) ion is violet, but many classroom chromium(III) solutions are green owing to the other species present. Record the actual medium.
+#Why only certain wavelengths?
+In the isolated-ion model the five d orbitals have the same energy. Think about the direction in which each ligand approaches the metal. Electron pairs on the ligands come closer to orbitals pointing along those directions. Greater repulsion raises the energy of those orbitals relative to the others. In an octahedral field the five orbitals split into a lower set of three and an upper set of two.
+For the jump in the diagram, you need an electron in a lower d orbital and space for it in a higher one. If the ion absorbs a photon with energy matching the gap, the electron moves to the higher level. This is a **d–d transition**.
+=ΔE = hν = hc/λ
+Here h is the Planck constant, ν is the frequency of the light, c is its speed in a vacuum and λ is its wavelength in a vacuum. A larger gap requires a shorter wavelength.
+Now follow a beam of white light through the solution. If the complex absorbs orange light strongly, less orange reaches your eye. The transmitted mixture can look blue, the **complementary colour**. This simple prediction works best for one dominant absorption band.
+#When that explanation runs out
+A d⁰ ion has no d electron to promote. A d¹⁰ ion has no vacant d state within that set. Thus Sc³⁺ and Zn²⁺ lack ordinary d–d absorption. Do not generalise to all their compounds. Purple MnO₄⁻ contains Mn(VII), formally d⁰. Here the absorbed light shifts electron density from oxygen towards manganese. This is a **charge-transfer transition**.
+#Three changes to look for
+%What changes?|Example|What to check
+%Oxidation number|Fe²⁺ to Fe³⁺ in water|The d count and interactions with ligands change
+%Ligand|Aqua copper to the deep blue ammine|Copper remains +2 and six-coordinate
+%Coordination number and geometry|Pink aqua cobalt to blue [CoCl₄]²⁻|Six becomes four and the ligand changes too
+*If two variables change at once you cannot use the observation to isolate the effect of either one. The d count alone does not predict an exact shade.
+!An octahedral complex of a metal ion Z absorbs most strongly near 620 nm. Changing the ligands while keeping the same ion and geometry shifts this d–d absorption to 480 nm. Compare the gaps and explain the colour change.
+>Underline “same ion”. There is no need to propose oxidation to explain a change of colour.
+>The new ligands change the splitting. Since ΔE is inversely proportional to wavelength, the second gap divided by the first is 620/480 ≈ 1.29.
+>The light removed from white light has shifted from the red-orange region towards blue. The observed colour therefore changes. Avoid saying the ion emits the absorbed colour.
+<The second complex has about 1.29 times the original splitting. Electrons absorb photons of higher energy to move between the split d levels. A different region is removed from white light, changing the transmitted colour.
+:M04C1 M04N1 M04W1
+~A solution changes colour without a change in metal charge|Check ligand identity and geometry before proposing redox.
++Some ligand substitutions are much more favourable than others. We can often see one reason by counting particles.

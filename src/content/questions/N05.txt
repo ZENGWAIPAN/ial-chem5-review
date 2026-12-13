@@ -1,0 +1,29 @@
+@N05C1|19.6|Identify|1|Which new bond joins the rings when benzenediazonium ions couple with phenol in the major para product?
+?A bond from terminal diazonium N to the ring C opposite the phenolic O~The two N atoms remain joined in an azo group.|A bond from terminal N directly to the phenolic oxygen~The carbon of the activated ring is the site in the stated product.|A direct C–C bond between the rings with loss of N₂~This removes the atoms of the azo link.|A second N–N bond between two separate diazonium ions~Only one diazonium ion is needed per phenol molecule.
+!I joined the two rings through O|Number the phenol carbon bearing OH as 1.|The new ring bond is at position 4.
+@N05W1|19.6|Draw|2|From phenylamine, draw the main neutral azo dye obtained with phenol. Show both stages, the source of nitrous acid and the purpose of keeping the first solution cold.
+>NaNO₂ and dilute HCl form HNO₂ in situ at 0–5 °C.|Form [C₆H₅–N≡N]⁺. Keeping it cold limits decomposition with loss of N₂.|Couple with phenol in cold alkali.|Draw Ph–N=N–C₆H₄–OH with the link opposite OH.
+<Use NaNO₂ and dilute HCl at 0–5 °C. The benzenediazonium solution is kept cold to limit decomposition. Coupling with alkaline phenol gives the para azo product shown.
+^azo
+!I used the same medium in both stages|Which reagent needs a proton before the first reaction?|The second ring is activated further as phenoxide.
+~Mix sodium nitrite, phenylamine and phenol in alkali.|Produce the diazonium ion in acid first. The coupling mixture then needs the phenoxide nucleophile.|A rotated para structure is equivalent. If you draw the alkaline form, show protonation to the requested neutral dye.
+@N05X1|19.6 18.6|Predict|3|A labelled sample of phenylamine contains ¹⁵N at its amino position. A cold reaction with unlabelled nitrite makes a diazonium solution. One portion is warmed in water. The other is coupled with 2-methylphenol, assuming attack opposite OH. Predict the location of the label in both products and explain the difference.
+>The original ring is bonded to ¹⁵N throughout diazotisation. The outer N comes from nitrite.|Warming can produce phenol and ¹⁵N¹⁴N gas. The phenol has no N.|Cold alkaline coupling retains both nitrogens in Ph–¹⁵N=N–Ar.|The second ring has OH at position 1, methyl at 2 and the azo link at 4. The bond is to a ring C.
+<The first portion can lose ¹⁵N¹⁴N on warming and form phenol. The second gives Ph–¹⁵N=N–C₆H₃(CH₃)OH with the azo group para to OH and methyl adjacent to OH. Coupling retains the original phenyl–¹⁵N bond.
+^orthoTracer
+!I exchanged the inner and terminal nitrogens|Mark the C–N bond in the starting material.|Does that bond survive coupling? Does it survive loss of N₂?
+~The dye is labelled somewhere in N=N.|Distinguish the N attached to the original phenyl group from the N supplied by nitrite.|Equivalent ring numbering is valid if the relative positions and isotope label agree.
+@N06C1|19.11(i)|Deduce|1|A glycine particle has one positively charged group and one negatively charged group. Which formula represents it?
+?H₃N⁺CH₂COO⁻~The ammonium and carboxylate charges cancel.|H₂NCH₂COOH~This neutral drawing has no local ionic charges.|H₃N⁺CH₂COOH~This is the positive ion in acid.|H₂NCH₂COO⁻~This has net charge −1.
+!I read zero overall as no local charges|Count the H atoms on N and O separately.|Find four bonds at N and a deprotonated carboxyl.
+@N06N1|19.11(ii)|Calculate|2|A solution of a single enantiomer rotates the plane of polarisation by +12.0°. Under the same conditions a mixture of the two enantiomers at the same total concentration gives +3.0°. Assume rotations add in proportion to concentration. Find the percentage of the positive enantiomer.
+=62.5|%|0.05
+>Let its fraction be f. The other fraction is 1 − f and contributes a negative rotation.|12.0f − 12.0(1 − f) = 3.0.|2f − 1 = 0.25 gives f = 0.625.
+<The fraction f of the (+) enantiomer satisfies 12.0f − 12.0(1 − f) = 3.0. Thus f = 0.625 and the mixture contains 62.5% of the (+) enantiomer.
+!I reported the difference between fractions as one fraction|A racemate has zero rotation but still contains 50% of each form.|Subtract the contribution of the negative enantiomer.
+@N06W1|19.11(i) 19.11(iii)|Draw|2|Draw Gly–Ala and Ala–Gly as zwitterions. In each structure identify the peptide bond and explain why the two give the same amino acids on complete hydrolysis.
+>H₃N⁺CH₂CONHCH(CH₃)COO⁻ for Gly–Ala.|H₃N⁺CH(CH₃)CONHCH₂COO⁻ for Ala–Gly.|Mark the C(=O)–N bond in each, leaving the amide group neutral.|Hydrolysis restores one amino end and one carboxyl end at that bond. Both contain one glycine and one alanine residue.
+<The order from the free amino end differs. Hydrolysis cuts –CO–NH– and restores the same two amino acid skeletons in each case.
+^dipeptides
+!I protonated the amide nitrogen instead of the free amino end|Find the N that is not directly bonded to C=O.|Show opposite terminal charges and check the position of CH₃.
+~The products must differ because the peptides have different names.|Cut each C(=O)–N and restore H and OH. Compare the separate carbon skeletons.|Chains drawn from right to left are valid if labels follow the free amino end.

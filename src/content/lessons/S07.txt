@@ -1,0 +1,37 @@
+@S07|Which layer would you keep?|25|solvent|W19|separate
+?A solution separates into two layers after extraction. Is the lower layer always the water layer?|No. It depends on the liquids’ densities|Yes. All organic solvents float on water|The denser layer sits below. Some organic solvents are denser than water. Keep both layers labelled until you have identified the one containing the product.
+#Part one · Keep the volatile reactants
+Imagine a drop condensing on the inside of a cold glass tube. If the drop runs back into the reaction flask, you can keep heating without continually losing that volatile material. This is **reflux**. The condenser stands vertically. Cooling water enters the lower inlet so the jacket stays full. The top is vented appropriately.
+#Collect a liquid by distillation
+Now tilt the condenser so the drop reaches a separate receiver. **Distillation** takes a volatile component out of the flask. A dissolved non-volatile salt stays behind. To collect a volatile aldehyde as it forms, for instance, you want it to leave before it has time to oxidise further.
+If the mixture contains two liquids with close boiling temperatures, a single condensation may give a poor separation. A fractionating column provides repeated vaporisation and condensation. The vapour reaching the top becomes richer in the more volatile component, provided the mixture can be separated in this way.
+^distil
+#Read the boiling temperature
+Look for the last place the vapour passes before it enters the condenser. That is where the thermometer bulb belongs, level with the side arm. A bulb immersed in liquid reads the boiling mixture in the flask. The composition there can differ from that of the vapour passing into the receiver.
+Record the steady vapour temperature during collection of a fraction. Compare it with a reference at the same pressure. A constant reading supports a consistent composition. It cannot prove purity. Some mixtures, called **azeotropes**, also boil at a constant temperature at a given pressure.
+#Let two vapour pressures do the work
+An oil decomposes near its normal boiling temperature. If it is steam-volatile and immiscible with water, consider **steam distillation**. While both liquids are present, each contributes vapour pressure. The mixture boils when the two pressures together reach the external pressure. Neither liquid has to reach its own normal boiling temperature.
+Condense the mixed vapours. Both water and oil arrive in the receiver. You have separated the volatile oil from non-volatile material, but you still need to separate the oil from water.
+#Extract the product
+In **solvent extraction** a solute distributes itself between two immiscible liquids. Choose a solvent in which the product is relatively soluble. Several smaller extractions with fresh solvent often recover more than one extraction using the same total volume. Each time, a fraction of what is left transfers.
+Identify the layers using their densities or see which layer a small drop of water joins. Label both portions until you know where the product is. Combine the extracts containing the product. It is quite possible for the organic layer to be the lower one.
+#Wash away an impurity
+A **wash** looks much like an extraction. This time it is the impurity you want to move. Water removes soluble salts. Aqueous sodium carbonate converts a carboxylic acid impurity into a water-soluble carboxylate. CO₂ can raise the pressure, so the supervised separation requires controlled venting away from people.
+If the target is an acid, the same wash can remove your product. Mark its charge after the wash before you decide which layer to collect.
+#Dry the organic liquid
+First separate any visible water layer. A suitable anhydrous drying agent such as MgSO₄ removes traces of dissolved water from a compatible organic liquid. Clumping suggests uptake of water. A little fresh solid remaining free-flowing is a useful sign. Remove the solid by decanting or filtration and keep the liquid.
+*Pause here. Draw a box for every fraction and label the material worth keeping. In part two, the useful fraction changes midway through the separation.
+#Part two · Recover a solid
+For **recrystallisation** choose a solvent in which the product dissolves well hot but poorly cold. Use the minimum hot solvent needed. If insoluble dirt remains, remove it by hot filtration and keep the filtrate. Cool to grow crystals. Now collect the solid by suction, rinse with a little cold solvent and dry it.
+Why use so little solvent? Some product stays dissolved even when cold. Double the volume of a saturated cold solution and it can keep twice as much product out of your crystals.
+#Measure a melting range
+Place a small column of dry, finely powdered sample in a capillary. Heat slowly near the expected melting temperature. Record the first sign of liquid and the temperature when the last solid disappears. Those two readings are the **melting range**.
+A soluble impurity usually lowers and broadens the range. Rapid heating, residual solvent or poor thermal contact can distort it too. If two samples gave different readings, compare how they were heated before blaming their compositions.
+!A neutral ester is dissolved in an organic solvent of density 1.31 g cm⁻³. The mixture contains an unreacted carboxylic acid. The aqueous wash has density 1.02 g cm⁻³. At the working pressure the solvent boils at 41 °C and the ester at 122 °C. Both are stable on distillation and they do not form an azeotrope. Describe the separation and explain the consequence of keeping only the upper layer.
+>A mild carbonate wash converts the acid into a water-soluble salt. CO₂ forms, requiring controlled venting. Avoid prolonged conditions that could hydrolyse the ester.
+>Compare the supplied densities. The lower organic layer contains most of the neutral ester. The upper aqueous layer contains the salt. Keeping only the upper layer loses most of the product.
+>Remove residual water with an anhydrous drying agent, then filter it off. The boiling temperatures differ by 81 °C. Simple distillation is a reasonable choice. The lower-boiling solvent comes over first. Change the receiver before collecting the fraction near 122 °C.
+<Wash with aqueous sodium carbonate, venting as CO₂ forms. Retain the denser lower organic layer, dry it with anhydrous MgSO₄ and remove the solid. Use simple distillation. Collect the solvent first and the ester in a separate receiver near 122 °C.
+:S07C1 S07W1 S07X1
+~A separation changes the charge of your target|Identify the charged species, locate its layer using the density data and decide how to recover the neutral product.
++For aspirin you need both a chemical change and a physical separation. Which result tells you about each?

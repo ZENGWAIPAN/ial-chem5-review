@@ -1,0 +1,24 @@
+@M06|Did blue and yellow make that green?|18|redox|W12|vanadium
+?A yellow vanadium solution turns green briefly before turning blue during reduction. Has all the vanadium already reached +3?|No. A mixture of yellow and blue can appear green|Yes. Any green solution means pure V³⁺|Read the sequence. Green seen between yellow and blue can result from overlapping colours. Green after the blue stage is consistent with V³⁺.
+#Subscript or superscript?
+Write **VO₂⁺** and **VO²⁺** side by side. For the first, x + 2(−2) = +1 gives x = +5. For the second, x − 2 = +2 gives +4. Read the oxygen count before reading the charge. Each of the following reductions takes one electron.
+=VO₂⁺ + 2H⁺ + e⁻ ⇌ VO²⁺ + H₂O      +1.00 V
+=VO²⁺ + 2H⁺ + e⁻ ⇌ V³⁺ + H₂O      +0.34 V
+=V³⁺ + e⁻ ⇌ V²⁺      −0.26 V
+#Predict a stopping point
+Treat each stage as a new cell. Subtract the listed reduction potential of the donor couple from the value of the proposed vanadium reduction. A donor may pass the first comparison and fail the next. This assumes enough reductant, the stated medium and no interfering reactions.
+%Predominant species in acid|V oxidation number|Typical colour
+%VO₂⁺|+5|Yellow
+%VO²⁺|+4|Blue
+%V³⁺|+3|Green
+%V²⁺|+2|Violet
+#Read in the opposite direction
+V²⁺ is a reducing agent. For reoxidation by oxygen in acid, use oxygen reduction at +1.23 V and reverse the V³⁺/V²⁺ line. The first comparison gives +1.49 V. Air can therefore spoil an observation of the violet stage. Test each further change separately. A colour in a mixture is evidence, never a count of electrons.
+!Compare excess zinc and excess Fe²⁺ as reducing agents for acidified VO₂⁺. Use Zn²⁺/Zn −0.76 V and Fe³⁺/Fe²⁺ +0.77 V. The successive vanadium reductions from +5 to +2 have E° values +1.00, +0.34 and −0.26 V.
+>Keep the reductant fixed down a column. For zinc the three successive cell potentials are +1.76, +1.10 and +0.50 V. Each reduction is favoured in the standard comparison.
+>For Fe²⁺ the first step is +1.00 − 0.77 = +0.23 V. The next is +0.34 − 0.77 = −0.43 V. Stop at VO²⁺.
+>Comparing the last pair alone would miss that the starting ion has to reach the intermediate first. Write both species and colour to avoid a misplaced 2.
+<Zinc can reduce V(V) through the +4 and +3 states to violet V²⁺ under these conditions. Fe²⁺ is predicted to give blue VO²⁺, since the next reduction has a negative E°cell.
+:M06C1 M06N1 M06W1
+~The first reduction is favourable|Repeat the potential comparison from the intermediate. A mixture can mislead the eye.
++For chromium an orange solution can turn yellow without the metal gaining or losing a single electron.

@@ -1,0 +1,56 @@
+@A02C1|18.3|Choose|1|Which event best explains the start of bromine addition to an alkene?
+?Localised π electron density induces a dipole in Br₂~The nearer bromine becomes electron deficient and accepts a pair.|Br₂ is permanently polar~The two Br atoms have equal electronegativity.|Both Br atoms donate a lone pair to the alkene simultaneously~The electron-rich alkene supplies the first pair.|The alkene must first lose H⁺~This addition has no requirement to replace a hydrogen.
+!I assigned the opposite ends of an induced dipole|Draw Br₂ near the electron-rich region.|The electrons in Br₂ shift away from the alkene.
+@A02W1|18.3 18.4(ii) 20.1|Explain|3|Cyclohexene and benzene each react once with Br₂ in separate inert solvents in the dark. Only benzene is given FeBr₃. One organic product gives a molecular-ion pair at m/z 156 and 158. The other gives three peaks at 240, 242 and 244. Assign both sets and account for the different need for FeBr₃. Use only ¹²C, ¹H and equally abundant ⁷⁹Br and ⁸¹Br. Each molecular ion has one positive charge, so its m/z is the sum of the mass numbers in the molecule.
+>The pair belongs to C₆H₅Br with one bromine. Substitution on benzene releases HBr.|C₆H₁₀Br₂ retains both bromines by addition to cyclohexene, allowing three isotope combinations by mass.|A localised alkene π bond has high electron density near the approaching bromine molecule and polarises it readily.|Benzene’s delocalised π system is less effective at polarising Br₂ locally. FeBr₃ helps generate the electrophile.
+<Benzene gives C₆H₅Br by substitution. Adding 79 or 81 to 77 gives 156 or 158. Cyclohexene gives C₆H₁₀Br₂ by addition. Its two Br atoms add 158, 160 or 162 to 82, giving 240, 242 or 244. The localised alkene π bond readily polarises Br₂. Benzene has less concentrated π density at any one position, so FeBr₃ is used to activate Br₂.
+!I counted the number of peaks as the number of bromine atoms|For one bromine, write the two possible masses. For two, list all pairs, including a mixed pair.|Which reaction gives HBr as a second product?
+~Two isotope peaks mean two Br atoms in the molecule.|One bromine site can hold either isotope. Two sites can give a third mass by mixing them.|An isotope tree showing which bromine atoms end up in each organic product can replace the arithmetic.
+@A02X1|18.3 18.4(ii)|Deduce|3|A hydrocarbon C₈H₈ with a benzene ring consumes one mole of Br₂ per mole in an inert solvent without a catalyst. All eight H atoms are found in a single organic product. Use the carbon count and the observations to suggest a structure, draw the product and assess whether an aromatic substitution could explain the result.
+>A monosubstituted ring contributes C₆H₅, leaving C₂H₃. A valid side chain is –CH=CH₂.|The side-chain π bond readily polarises Br₂.|C₆H₅CHBrCH₂Br retains all eight H atoms and both Br atoms.|Ordinary ring substitution would lose a ring H as HBr and the unactivated comparison normally needs a carrier. The H balance is stronger evidence than the catalyst condition alone.
+<Phenylethene, C₆H₅CH=CH₂, gives C₆H₅CHBrCH₂Br by addition to its localised double bond. Substitution would release HBr and leave only seven H atoms in the organic product, contrary to the record.
+^sideAddition
+!I assumed that every reaction of a molecule with a ring must occur on that ring|Subtract the formula of one phenyl group.|Can substitution retain all the H atoms and both Br atoms in one product?
+~The ring reacts with bromine because the colour fades.|Locate a second π system and use the product’s hydrogen count.|A correct skeletal structure in any orientation is valid.
+@A03C1|18.4(iv) 18.4(v)|Select|1|Which pair gives the specified ring product from benzene?
+?Fuming sulfuric acid for C₆H₅SO₃H~SO₃ is present in concentrated sulfuric acid in this reagent.|Ethanoyl chloride and AlCl₃ for C₆H₅CH₂CH₃~The acyl group retains a carbonyl.|Chloromethane and AlCl₃ for C₆H₅COCH₃~This adds only CH₃ and supplies no O.|Dilute nitric acid alone for C₆H₅SO₃H~There is no source of sulfur.
+!I matched a reagent by carbon count alone|Trace all of the atoms outside the ring.|Account for sulfur or the carbonyl before counting hydrogen.
+@A03N1|18.4(i)|Calculate|2|A theoretical combustion model converts 80.0% of the carbon in 0.100 mol C₆H₆ to CO₂ and the remainder to solid carbon. All H becomes H₂O. Calculate the amount of O₂ consumed in mol, to three significant figures.
+=0.630|mol|0.0005|3
+>0.100 × 6 × 0.800 = 0.480 mol CO₂.|0.100 × 3 = 0.300 mol H₂O. Solid carbon uses no O₂.|The amount of O₂ is 0.480 + 0.300 / 2.
+<n(O₂) = 0.480 + 0.150 = 0.630 mol.
+!I reduced the oxygen used for water as well|Treat the carbon and hydrogen separately.|All six H atoms still reach water for every molecule.
+@A03W1|18.4(iii) 18.4(v)|Deduce|2|Plan two independent one-step conversions from benzene. One product can be reduced to phenylamine. The other has the structure C₆H₅COCH₂CH₃. Give the product formulae, organic or acid reagent, catalyst and relevant conditions for each.
+>C₆H₅NO₂ is the precursor to phenylamine.|Concentrated HNO₃ with concentrated H₂SO₄, about 50–55 °C.|C₆H₅COCH₂CH₃ requires CH₃CH₂COCl, propanoyl chloride.|Use anhydrous AlCl₃ followed by work-up.
+<Nitrate benzene with concentrated nitric and sulfuric acids at about 50–55 °C to make C₆H₅NO₂. For C₆H₅COCH₂CH₃ use propanoyl chloride with anhydrous AlCl₃, followed by work-up.
+!I missed the carbonyl carbon in an acyl reagent|Cut the bond just outside the ring.|Count the carbon on the reagent side of that cut before adding Cl.
+~Use ethanoyl chloride because there are two carbons after CO.|Include the carbonyl carbon in the parent name. The reagent has three carbons.|Equivalent unambiguous structural formulae are acceptable.
+@A04C1|18.5|Identify|1|In the σ intermediate during nitration, what is true of the carbon forming the new bond?
+?It has four σ bonds including C–H and C–N~The continuous π system is interrupted at this carbon.|It has three σ bonds and has already lost H⁺~The first step retains H while the electrophile attaches.|It has bonds to both oxygen atoms of NO₂⁺~Nitrogen is the atom that bonds to the ring.|It is still part of a continuous aromatic circle~It no longer contributes a p orbital to that continuous system.
+!I restored aromaticity one step too early|Show the original H before adding NO₂.|Count the two bonds from that carbon to adjacent ring atoms.
+@A04W1|18.5|Draw|2|Draw the mechanism for bromination of benzene using FeBr₃. Include formation of the formal electrophile, both ring arrows, the intermediate and the recovery of FeBr₃.
+>Br₂ + FeBr₃ → Br⁺ + FeBr₄⁻.|The full curly arrow begins in the π system and ends on electrophilic Br.|Draw H and Br on the same carbon with an interrupted aromatic system and a positive charge in the remaining region.|Draw a C–H bond arrow into the ring and produce bromobenzene.|FeBr₄⁻ + H⁺ → FeBr₃ + HBr.
+<Br₂ + FeBr₃ → Br⁺ + FeBr₄⁻. The ring attacks Br⁺. The C–H pair restores the aromatic ring as the proton is lost. FeBr₄⁻ + H⁺ → FeBr₃ + HBr.
+^mechbrom
+!I wrote the right product but lost the positive intermediate|Focus first on the carbon with Br and H.|What charge results from adding a positive electrophile to a neutral ring?
+~Benzene and Br₂ give bromobenzene and HBr.|The overall equation does not display the steps. Include the positive intermediate and the two curly arrows.|A consistent polarised Br₂–FeBr₃ description with the Br–Br bond cleavage shown is valid.
+@A04X1|18.5 18.4(v)|Criticise|3|Inspect the student’s acylation drawing. Correct the erroneous arrow and account for the electrophile and the fate of the catalyst. Redraw the two stages for alkylation with chloromethane, making clear which atoms differ.||wrongAcyl
+>Start the return arrow on the C–H bond and end it in the ring.|CH₃COCl + AlCl₃ → CH₃CO⁺ + AlCl₄⁻. The new bond is to carbonyl C.|AlCl₄⁻ + H⁺ → AlCl₃ + HCl in the formal cycle.|CH₃Cl + AlCl₃ → CH₃⁺ + AlCl₄⁻. The ring pair goes to the methyl carbon.|Show H and CH₃ at one carbon, an interrupted region and a positive charge. Return the C–H pair to produce methylbenzene.
+<The student starts the second arrow on H. It must start on C–H because H⁺ takes no electrons. CH₃COCl and AlCl₃ give CH₃CO⁺ and AlCl₄⁻. AlCl₄⁻ takes H⁺ to give AlCl₃ and HCl. Chloromethane instead supplies CH₃⁺ in this model. The restored ring carries CH₃.
+^acylVsAlkyl
+!I moved a proton with an electron-pair arrow|Cover the products and inspect each tail.|The alkyl fragment has no carbonyl. Keep the same two ring steps.
+~The second arrow points towards the ring so it is correct.|Its destination works, but an H nucleus is not the electron pair. Move only its tail.|An equivalent Kekulé representation with a correctly located positive charge and consistent arrows is valid.
+@A05C1|18.6|Select|1|Which feature of phenol explains its greater ease of bromination compared with benzene?
+?An oxygen lone pair overlaps with the ring π system~This increases electron density available to polarise Br₂.|The O–H bond donates H⁺ to Br₂ as the first essential step~The acceleration is explained by lone-pair donation into the ring.|A CH₂ spacer connects O to the ring~Phenol contains a direct ring C–O bond.|The oxygen permanently removes the ring π system~The reactant and product remain aromatic.
+!I attributed activation to the presence of any OH group|Follow the bond from oxygen to the first carbon.|Check whether the neighbouring carbon is part of the ring.
+@A05N1|18.6|Calculate|2|In a model substitution every available ring H at positions 2, 4 and 6 relative to OH reacts, and no other H does. An equimolar mixture of phenol and 2,6-dimethylphenol contains 0.0300 mol of molecules in total. Calculate the amount of Br₂ consumed in mol.
+=0.0600|mol|0.00005
+>Each compound contributes 0.0150 mol molecules.|Phenol consumes three Br₂ per molecule. 2,6-Dimethylphenol has only position 4 available.|0.0150 × (3 + 1) = 0.0600 mol.
+<The total is 0.0450 + 0.0150 = 0.0600 mol Br₂.
+!I counted occupied positions as replaceable H atoms|Draw both rings and place the methyl groups first.|One bromine atom of each Br₂ ends up in HBr.
+@A05W1|18.6 18.3|Compare|3|Compare phenol with C₆H₅CH₂OH. Draw and name the organic product of phenol with excess bromine water and describe the observations. Explain why a prediction based only on the presence of OH could fail for the second compound.
+>Colour disappears and a white precipitate forms.|Draw and name 2,4,6-tribromophenol with OH retained.|A lone pair on oxygen overlaps directly with the ring in phenol, increasing ring electron density and the ability to polarise Br₂.|In C₆H₅CH₂OH a saturated CH₂ interrupts overlap. The same rapid ring reaction cannot be inferred.
+<Bromine water is decolourised and white 2,4,6-tribromophenol precipitates. Direct oxygen lone-pair delocalisation raises ring electron density in phenol, so Br₂ is more easily polarised. The intervening CH₂ of phenylmethanol prevents that overlap.
+^phenol
+!I grouped a phenol and an alcohol together|Trace O to the ring one bond at a time.|Could the oxygen orbital overlap with the ring across that carbon?
+~They both contain OH, so both give a white precipitate.|The connecting atom matters. Identify where direct overlap is lost.|Rotating or reflecting the correctly substituted ring is acceptable.

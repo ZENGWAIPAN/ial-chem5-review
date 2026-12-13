@@ -1,0 +1,6 @@
+.matrix table{min-width:660px;font-size:.86rem}.matrix td:first-child{font-weight:700}.matrix td{width:22%}.matrix td:first-child{width:12%}
+@media print{.matrix table{min-width:0;font-size:9pt}}
+.lesson-body>.plate:first-child~h2{clear:both}
+.lesson-body>.plate:first-child+h2{clear:none}
+.twosvg,.vessels{display:grid;grid-template-columns:1fr 1fr;gap:1rem}.vessels{grid-template-columns:repeat(3,1fr)}.benchbox{padding:.8em;background:var(--faint)}.chips span{display:inline-block;border:1px solid var(--edge);padding:.2em .35em;color:var(--accent);border-radius:4px}.vessels .field{margin:.4em 0}
+@media(max-width:650px){.vessels{display:block}.vessels>div{display:flex;align-items:end;gap:.6rem;margin:.6rem 0}.vessels button{flex-basis:7.3rem}.vessels .field{flex:1;margin:0}}

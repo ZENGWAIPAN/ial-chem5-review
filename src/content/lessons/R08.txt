@@ -1,0 +1,27 @@
+@R08|Which solution was in the burette?|23|moles|W06 W07|burette|13a
+?There’s a 250.0 cm³ flask and a 25.0 cm³ pipette on the bench. Your pencil is probably halfway through writing “×10”. What must you check first?|Whether the pipette took a portion of that same solution|Whether 250.0 divides exactly by 25.0|The units cancel. Do the names on the bottles match? An aliquot is a measured part of a larger uniform solution. The two volumes may belong to different substances.
+#Identify the colour carrier
+In acid, manganate(VII) ions are intensely purple. Their reduction product Mn²⁺ is so pale at titration concentrations that the last small excess of MnO₄⁻ is visible. No separate indicator is needed. A flask receiving manganate(VII) from a burette gains a persistent pale pink tinge. If the coloured ions start in the flask and the reducing agent arrives, watch for the last trace of pink to **disappear**.
+#Use the product to count electrons
+=MnO₄⁻ + 8H⁺ + 5e⁻ → Mn²⁺ + 4H₂O
+=Fe²⁺ → Fe³⁺ + e⁻
+One MnO₄⁻ therefore consumes five Fe²⁺. For ethanedioate, C₂O₄²⁻, both carbon atoms rise from +3 to +4. Together they supply two electrons. Ten is the first total that fits both half-equations.
+=2MnO₄⁻ + 16H⁺ + 5C₂O₄²⁻ → 2Mn²⁺ + 8H₂O + 10CO₂
+#A reagent can change the ratio
+Excess dilute sulfuric acid supplies H⁺ without adding a competing reductant in this procedure. Chloride may be oxidised and use extra manganate(VII). Nitric acid may oxidise some Fe²⁺ first, leaving less for the burette. If acidity is insufficient, brown MnO₂ can form. A change from +7 to +4 needs only three electrons. Rebuild the ratio before predicting a volume.
+Ethanedioate reacts slowly at first. The school procedure warms the acidified mixture. Mn²⁺ produced during the reaction then catalyses it. Near the end point, mix and allow each addition to react before deciding whether colour persists.
+#When the ten belongs
+An iron supplement of mass 0.850 g gives 250.0 cm³ of solution, all the iron as Fe²⁺. A 25.0 cm³ portion requires 21.60 cm³ of 0.00200 mol dm⁻³ manganate(VII). Assume no competing reductants. Name each line of your calculation.
+=MnO₄⁻ delivered = 0.00200 × 0.02160 = 4.320 × 10⁻⁵ mol
+=Fe²⁺ in the portion = 5 × 4.320 × 10⁻⁵ = 2.160 × 10⁻⁴ mol
+The iron solution was divided, so restore its full volume. The whole sample contains 2.160 × 10⁻³ mol Fe. Its iron fraction by mass is 2.160 × 10⁻³ × 55.8 / 0.850 = 0.1417976…, or **14.2%**. The next flask looks almost the same. Check its label.
+!A student makes 1.675 g of anhydrous Na₂C₂O₄ up to 250.0 cm³ with water. This solution goes into the burette. The conical flask contains 25.0 cm³ of potassium manganate(VII) solution of unknown concentration, acidified and warmed as required. The mean titre is 20.00 cm³. Take Mᵣ(Na₂C₂O₄) = 134.0. Predict the end point and calculate the manganate(VII) concentration to 3 significant figures.
+>The volumetric flask held sodium ethanedioate. Its amount was 1.675 / 134.0 = 0.01250 mol.
+>The concentration we can find immediately is that of ethanedioate, 0.01250 / 0.2500 = 0.05000 mol dm⁻³.
+>Only 20.00 cm³ left the burette. This delivered 0.05000 × 0.02000 = 1.000 × 10⁻³ mol C₂O₄²⁻.
+>Five ethanedioate ions supply ten electrons to two manganate(VII) ions. The conical flask held (2/5) × 1.000 × 10⁻³ = 4.000 × 10⁻⁴ mol MnO₄⁻.
+>Which volume held those ions before acid was added? It was 25.0 cm³. Divide by 0.0250 dm³. The 250.0 and 25.0 belong to different solutions.
+<The last trace of pale pink disappears. [MnO₄⁻] = 4.000 × 10⁻⁴ / 0.0250 = 0.0160 mol dm⁻³.
+:R08C1 R08N1 R08X1
+~The coloured reagent starts in the flask|Reverse the end-point description. Keep the reaction coefficients.
++What if the colour that vanishes belongs to neither the original sample nor the burette solution?

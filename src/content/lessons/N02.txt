@@ -1,0 +1,23 @@
+@N02|Two nitrogens, one proton|18|pairs|W15|lone
+?Compare C₆H₅NH₂ with C₆H₅CH₂NH₂. Which nitrogen is more ready to accept a proton in water?|The one separated from the ring by CH₂|The one bonded directly to the ring|Trace one bond back from N. The intervening saturated carbon interrupts overlap with the ring. Seeing a benzene ring somewhere in the molecule is not enough.
+#Circle both nitrogen atoms
+In phenylamine, C₆H₅NH₂, your pencil goes from N straight to a ring carbon. In phenylmethanamine, C₆H₅CH₂NH₂, it reaches the saturated CH₂ first. That carbon breaks the continuous path of overlapping orbitals needed for **conjugation**. The right-hand nitrogen can accept a proton more readily.
+A Brønsted–Lowry base accepts a proton. The bond to H⁺ needs an available electron pair. In water the proton donor is a water molecule and OH⁻ is left behind. Greater proton acceptance under comparable conditions pushes this equilibrium further to the right.
+=RNH₂ + H₂O ⇌ RNH₃⁺ + OH⁻
+#Compare one change at a time
+First compare ammonia with a primary alkylamine. An alkyl group pushes electron density towards nitrogen through σ bonds. This **positive inductive effect** makes the nitrogen lone pair more available for bonding to H⁺. Small primary alkylamines are generally stronger bases than ammonia in water.
+Now attach nitrogen directly to a benzene ring. Its lone pair can overlap with the ring π system. Delocalisation stabilises the unprotonated molecule. Forming the new N–H bond removes that pair from the delocalised system, so proton acceptance is less favourable.
+=phenylamine < ammonia < butylamine   (increasing basicity in water)
+An amide is a useful trap. In C₆H₅CH₂CONH₂ the nitrogen is far from the benzene ring, yet the lone pair can overlap with the neighbouring C=O group. That makes amide nitrogen a very poor proton acceptor. Always check the atom **directly attached** to N.
+#What if both bases compete?
+Draw each neutral base next to its protonated ion. If a proton can move from one nitrogen to the other, the equilibrium favours the side with the **weaker free base**. This is easy to read backwards. The stronger base binds the proton more readily. If you start with equal amounts of one base and the other base’s conjugate acid, more of the stronger base ends up in its protonated form. You can check the direction by circling the N with the extra H on each side.
+#Does hydrogen bonding guarantee mixing?
+A small primary amine can accept a hydrogen bond at N and donate one through N–H. Water can therefore replace some of the attractions in the separate liquids. As the hydrocarbon part grows, more of the surface cannot hydrogen-bond to water and solubility falls. Phenylamine is only sparingly soluble. A protonated salt interacts strongly with water through ion–dipole attractions.
+!Three separate aqueous solutions contain ammonia, ethylamine and phenylamine respectively. Their initial concentrations are equal and below the solubility limits. The temperature is the same. Predict the pH order and explain it.
+>Fix concentration and temperature. A stronger base produces more OH⁻ in comparable solutions. A pH comparison without that condition could be misleading.
+>Use ammonia as your reference. The ethyl group donates electron density towards N. The ring in phenylamine allows the pair to spread into a π system.
+>Finish both explanations at the same event, accepting H⁺. A statement about electron density alone leaves the comparison unfinished.
+<Phenylamine has the lowest pH, then ammonia, then ethylamine. Delocalisation into the benzene ring reduces lone-pair availability in phenylamine. The electron-donating ethyl group increases it relative to ammonia, so ethylamine accepts protons most readily.
+:N02C1 N02W1 N02X1
+~A carbon appears between N and a ring|Trace the immediate neighbour and check for another π system before comparing basicity.
++The same pair can bond to carbon or copper instead of hydrogen. Look at the reaction partner to decide what to draw.

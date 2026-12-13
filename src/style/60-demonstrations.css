@@ -1,0 +1,15 @@
+.glass-select{cursor:pointer;outline:none;touch-action:manipulation}.glass-select rect[rx]{fill:transparent;pointer-events:all}
+.glass-select[aria-pressed=true] rect[rx]{fill:#0084730a;stroke:var(--accent);stroke-width:2.5}
+.glass-select:hover rect[rx],.glass-select:focus-visible rect[rx]{stroke:var(--copper);stroke-width:4}
+.bottle-pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.6rem;margin:.7rem 0}
+.bottle-pair>div{background:var(--paper,#fffcf4);font-size:.88rem;padding:.65em;border-top:2px solid var(--accent)}.bottle-pair strong{color:var(--accent);font-size:1.1rem}
+.bottle-pair p.caption{margin:.3em 0}
+#electronMatch{background:var(--paper,#fffcf4);margin:1rem 0;padding:.9rem .75rem;border-block:1px solid var(--rule)}
+#electronMatch h4{margin:.2rem 0 .8rem}
+.e-row{padding-block:.5rem;border-top:1px solid var(--rule)}.e-row .between{font-size:.9rem;gap:.2rem}
+.e-row button{min-height:44px;min-width:52px}.e-packs{display:flex;flex-wrap:wrap;gap:.3rem;min-height:22px;margin-block:.4rem}
+.e-packs span{display:flex;gap:3px;padding:5px;border:1px solid #557c73;border-radius:12px}
+.e-packs i{background:var(--accent);width:9px;height:9px;border-radius:50%}
+.e-row:nth-of-type(2) i{background:var(--copper)}
+#electronMatch output{display:block;line-height:1.5;font-size:.92rem;font-weight:600}
+@media(max-width:410px){.bottle-pair{gap:.3rem}.bottle-pair>div{padding:.4rem;font-size:.8rem}.e-row .between{display:block}.e-row .between span{display:block}#electronMatch{padding:.7rem}}

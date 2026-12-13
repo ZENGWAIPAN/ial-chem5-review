@@ -1,0 +1,23 @@
+16.1|R01.2|R01W1|Naming the oxidant is easier if you underline the particle that gains electrons before you name either agent.
+16.2|R02.3|R02W1|If your definition contains only one electrode, draw the voltmeter leads. The missing end tells you which reference to name.
+16.3(i)|R02.2|W02|An unchanging thermometer reading tells you the temperature is steady. Compare the number with the specified temperature separately.
+16.3(ii)|R02.2|W02|If the stated pressure belongs to a mixture, ask what fraction comes from the gas in the half-equation.
+16.3(iii)|R02.2|W02|In a mixture each solute occupies the final volume. Use that same denominator twice.
+16.4|R02.2|W01|Put a dot where the gas, solution and conducting surface meet. Without that contact the hydrogen electrode cannot establish its equilibrium.
+16.5(i)|R03.1|CP12|A salt bridge that works for copper can remove silver ions. Check both bridge ions against every solution they touch.
+16.5(ii)|R03.1|W01|If you drew iron metal, try writing the reaction between that metal and Fe³⁺. A second redox couple would change the reading.
+16.6|R03.2|CP12|Retest the sign and the magnitude separately. A reversed lead can fix one discrepancy while leaving the other unexplained.
+16.7|R04.1|W01|Label each number with the electron acceptor in its own reduction. Then assign one of those lines to run backwards.
+16.8|R04.2|P41|Walk along the cell from one metal contact to the other. Read every vertical line aloud as a change of phase or a liquid junction.
+16.9|R05.3|W02|Follow the changed half-cell first. A drop on the left increases right minus left. A drop on the right decreases it.
+16.10|R04.1|R04N1|If the numbers have been rearranged, check which species the new order has made into the oxidant.
+16.11|R05.2|W03|Replicate the entire equilibrium expression. The power on every concentration changes. The voltage is still measured per unit charge.
+16.12|R05.4|W03|A catalyst can reveal a slow reaction. It cannot move an equilibrium at constant temperature to rescue a thermodynamically unfavourable mixture.
+16.13|R04.1|W01|The value belongs to a pair, but a bottle contains a particular member of it. Name that member with its charge.
+16.14|R06.2|W04|Start both arrows at the same oxidation number. If one of them merely arrives there, the two lines do not yet describe disproportionation.
+16.15|R10.1 R08.4 R09.2|W07|Label the starting amount and each measured amount with a species and a container before subtracting.
+16.16|R10.3|W08|A percentage has a denominator. Ask which measured difference the two absolute reading errors belong to.
+16.17(i)|R08.1|CP13a|If your colour change is backwards, follow the last drop. Then check whether all the liquid that left the graduated scale reached the flask.
+16.17(ii)|R09.4|CP13b|The titre is a volume of thiosulfate. Write one iodine molecule between those ions and the substance being analysed.
+16.18|R07.1|W05|Draw a boundary around the vehicle, then a second one around fuel production. Each boundary changes what an emissions claim covers.
+16.19|R07.2|W05|If hydroxide or a proton survives in the overall hydrogen–oxygen equation, check whether both electrodes belong to the same electrolyte.

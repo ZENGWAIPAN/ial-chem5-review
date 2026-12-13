@@ -1,0 +1,24 @@
+@S05|Which group reacts first?|20|groups|W18 W17|selective
+?An unknown contains a carboxylic acid and an isolated alkene. It decolourises bromine water. Have you learnt anything about the acid group from this alone?|No. The alkene can explain colour loss|Yes. The acid group must have been reduced|Cross out only what the observation excludes. A chemical test may respond to one part of a molecule while saying very little about the rest.
+#Make an inventory before choosing a reagent
+Take CH₃COCH₂COOCH₃. Mark the two carbonyls. One carbonyl carbon is bonded to two carbons and belongs to a ketone. The other is bonded to an oxygen that continues to a methyl group. That one belongs to an ester. Counting C=O bonds was a useful start. The neighbours decide the reactions.
+#Keep an eye on the group you want to retain
+In the standard course model NaBH₄ in a suitable aqueous alcoholic medium reduces an aldehyde or ketone to an alcohol while leaving an ordinary ester intact under mild conditions. LiAlH₄ in dry ether followed by work-up can reduce the ester as well. The more powerful reducing agent can be the wrong one.
+=CH₃COCH₂COOCH₃ + 2[H] → CH₃CH(OH)CH₂COOCH₃
+Do a balance check. The ester OCH₃ is still there. The reduced C now carries H and OH, so this carbon can be a new stereocentre. Attack at either face of a planar carbonyl in an achiral setting can give a racemic product when one stereocentre forms.
+#Interrogate a test result
+%Observation in a defined candidate set|Reasonable conclusion|What remains open
+%Gas with carbonate, verified as CO₂|A sufficiently acidic group is present.|A second group may still react with bromine.
+%Yellow-orange precipitate with 2,4-DNPH|An aldehyde or ketone in this set|Which one, and how many such groups?
+%Positive silver test under valid conditions|Supports an aldehyde in a simple aldehyde–ketone comparison.|Other reducing groups may interfere in a wider set.
+%Loss of bromine colour|Bromine has been consumed if transfer between layers is excluded.|An alkene and an activated aromatic ring can both do this.
+#A sequence can create its own problem
+Aqueous acid or base for hydrolysis can also change salts or another hydrolysable group. A reagent requiring dry conditions cannot be introduced straight into an aqueous mixture. Each arrow in a route has two questions. Which bond changes? Which other group or leftover reagent could stop that change?
+!A student uses disappearance of all C=O absorption to certify the selective reduction of CH₃COCH₂COOCH₃ to a hydroxy ester. Evaluate the proposed result and choose two better checks.
+>The target contains an ester. A carbonyl absorption must remain. Seeing a strong band after reduction could therefore be consistent with success.
+>Expect a new broad O–H signal in a suitably dry sample. A working 2,4-DNPH test should lose its positive response to the ketone if reduction is complete.
+>Use ¹³C NMR for an independent check. The ketone carbon signal disappears, a new C–OH environment appears and the ester carbonyl remains.
+<Use mild NaBH₄ reduction. The target retains the ester C=O. Loss of the ketone response to 2,4-DNPH together with retention of an ester carbonyl and formation of C–OH supports the intended change.
+:S05C1 S05W1 S05X1
+~Two groups share a feature|Name the groups from their neighbours. Predict the fate of both and select a measurement for the group that should survive.
++Now build a route long enough for the solvent from one step to interfere with the next.

@@ -1,0 +1,24 @@
+@S06|Can the next reagent survive this flask?|25|equilibrium|W18|sequence
+?A synthesis makes a primary alcohol in aqueous solution and needs an aldehyde next. Should you heat it under prolonged reflux with excess acidified dichromate?|No. Remove the aldehyde as it forms|Yes. Longer contact always improves the yield of the desired intermediate|The aldehyde is also oxidisable. Prolonged contact favours the carboxylic acid. The apparatus changes which compound you can collect.
+#Work backwards once
+Choose a target and point to its most informative bond. For an ester cut C(=O)–O and restore an acid and an alcohol. For an amide restore the amine and an activated acyl compound. For a Grignard alcohol cut a C–C bond at the carbon carrying OH. These are **disconnections**, pencil marks that suggest forward reactions. A cut through a bond on paper tells you which pieces to look for. It says nothing yet about how to bring them together.
+#Run the proposal forwards
+Every arrow needs a structure on each side, reagents, conditions and an operation that leaves the right material for the next arrow. Count carbons and trace any added atoms. Write aqueous and dry stages in separate boxes. Treat arrows for work-up as part of a transformation when the task groups them that way.
+%Desired change|Forward choice|Reason for the operation
+%Primary alcohol to aldehyde|Limited acidified dichromate(VI), warm and distil|Remove the volatile aldehyde to limit further oxidation.
+%Primary alcohol to acid|Excess acidified dichromate(VI), reflux|Return volatile material and allow further oxidation.
+%Primary halide to alcohol|Aqueous hydroxide, heat under reflux|Favour substitution. Hot concentrated ethanolic base favours elimination instead.
+%Acid plus alcohol to ester|Acid catalyst, heat under reflux|Allow time for equilibrium. Excess of one reactant can improve conversion.
+#Read a new reaction literally
+Suppose an information box states that reagent X selectively converts RCHO to RCOOH at room temperature and leaves an isolated C=C unchanged. Find the –CHO group in the intermediate before drawing an arrow. A ketone has no aldehyde H. The information gives no licence to apply X to that ketone.
+#Use the hazard data given
+For a volatile flammable solvent, avoid ignition sources and use suitable controlled heating in the specified ventilated setting. For a corrosive liquid, prevent contact and splashes with the stated handling controls and eye protection. A toxic vapour calls for effective containment or extraction. A hazard is a property. Risk also depends on exposure.
+!A draft claims that a four-transformation nitrile route to ethyl propanoate can use bromoethane as the only carbon source. Identify the missing source of carbon, then give a feasible route allowing that source and two portions of bromoethane.
+>Count the carbons in the ester. Two portions of bromoethane supply two carbons each. Where is carbon five? The nitrile route needs the carbon of a cyanide ion. That contradicts ‘only carbon source’. Allow this extra carbon for the rest of the question.
+>Branch A uses CH₃CH₂Br with aqueous NaOH under reflux to make CH₃CH₂OH. Keep some ethanol for esterification. Branch B uses a separate portion of CH₃CH₂Br with ethanolic KCN under reflux to form CH₃CH₂CN.
+>Take the isolated nitrile as the starting material for a separate step. Free cyanide must be kept away from acids. These are paper reactions for route planning. Hydrolysis of purified CH₃CH₂CN under reflux with dilute aqueous acid gives propanoic acid. The nitrile carbon becomes the carboxyl carbon of CH₃CH₂COOH. Isolate the acid before esterification. Carrying a large volume of water into the next stage would work against ester formation.
+>Heat this propanoic acid with the ethanol and an acid catalyst under reflux. Together the branches involve four transformations. The ester has three carbons on the acid side and two on the alcohol side.
+<The nitrile plan requires cyanide as a further carbon source. From two separate portions of bromoethane make ethanol using aqueous NaOH and propanenitrile using ethanolic KCN, both under reflux. Reflux the isolated nitrile with dilute acid to give propanoic acid. Reflux the isolated acid with ethanol and catalytic concentrated H₂SO₄ to give CH₃CH₂COOCH₂CH₃.
+:S06C1 S06N1 S06X1
+~A route looks complete on paper|Trace every product carbon back to a source and read the solvent at the end of one step against the first reagent of the next.
++Several arrows have said ‘isolate’. The next decision is which part of the apparatus actually contains the material you want.

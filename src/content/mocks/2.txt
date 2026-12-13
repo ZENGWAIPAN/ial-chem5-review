@@ -1,0 +1,217 @@
+@2|Paper 2|DBACCADBADCBBCADACDB
+#A|1|Nitrogen dioxide reacts with cold water in the model equation 2NO₂ + H₂O → HNO₂ + HNO₃. Consider the nitrogen atoms only.
+?a|R01|16.1 16.14|2|Deduce|What happens to the oxidation number of nitrogen?|Recognise simultaneous oxidation and reduction
+=+4 changes to +3 and +5~Two N atoms begin in the same oxidation state. One gains and one loses a single electron in the formal balance.|+2 changes to +1 and +3~O is −2 and there are two O atoms per NO₂, requiring +4.|+4 changes to +2 and +6~The hydrogen of each acid contributes +1. Include it in each oxidation-number sum.|+4 stays at +4 in each product~The mean remains +4 but the individual oxidation numbers differ.
+!I used the mean oxidation number for both products|Solve the two neutral formulae independently.
+?b|R01|16.1|2|Calculate|For 0.460 g NO₂ reacting in this way, how many moles of electrons are formally transferred from the oxidised nitrogen to the reduced nitrogen? Use N = 14 and O = 16.|+Relate mass to formal electron transfer
+=0.00500 mol~0.0100 mol NO₂ gives half that many moles of oxidised N, each donating one electron.|0.0100 mol~Only half of the NO₂ is oxidised. Counting each N as an electron donor doubles the transfer.|0.0200 mol~This counts two electrons per original molecule. Neither the redox step nor the stoichiometry supports that.|0.00250 mol~The factor of one half is applied only once when the starting amount is in mol of NO₂.
+!I counted a donated electron again when it was accepted|Choose either the oxidised half or the reduced half of the nitrogen.
+#A|2|A standard hydrogen electrode is on the left and a standard Ag⁺/Ag electrode is on the right. The cell is allowed to discharge through an external circuit.
+?a|R03|16.4 16.6|2|Identify|Which salt bridge material is appropriate for these solutions?|Choose an electrolyte which does not remove an ion
+=Paper soaked in aqueous KNO₃~These ions conduct without precipitating silver ions under the stated conditions.|Paper soaked in aqueous KCl~Chloride removes Ag⁺ as solid AgCl.|Paper soaked in aqueous K₂CO₃~Carbonate can consume H⁺ and form a sparingly soluble silver salt.|Dry filter paper~The bridge requires mobile ions.
+!I used a bridge ion that reacts with an electrode solution|Check both solutions for precipitation and acid–base reactions.
+?b|R05|16.9 16.4|3|Predict|The hydrogen pressure alone is increased at fixed [H⁺] and temperature. How does this affect the hydrogen reduction potential and the right-minus-left cell potential?|Connect a gas equilibrium to the sign of the cell response
+=Hydrogen potential falls and cell potential rises~More H₂ opposes further reduction of H⁺. The smaller hydrogen term is subtracted.|Both potentials fall~The hydrogen potential is the term being subtracted.|Hydrogen potential rises and cell potential falls~Hydrogen is a product in the reduction half-equation, so increasing its pressure lowers that reduction potential.|Neither changes as the reference electrode always reads zero~Only the standard hydrogen electrode is assigned zero under its standard conditions.
+!I kept the reference at zero after changing its conditions|Put H₂ on the product side of the reduction and check which term is subtracted.
+#A|3|An exhaust stream contains CO and NO. At the surface of a solid catalyst they react to give CO₂ and N₂ only. All quoted gas volumes refer to the same temperature and pressure.
+?a|M10|17.29(i) 17.29(ii) 17.27|1|Select|Which stage immediately makes occupied sites available to a new pair of reactants after the products form?|Identify a surface-releasing step
+=Desorption of CO₂ and N₂~Leaving the surface makes the sites accessible again.|Adsorption of CO and NO~Adsorption occupies sites with reactants.|Weakening the N–O bond~This helps reaction but does not by itself remove products.|Absorption of products into the bulk of the catalyst as a permanent store~The catalyst must release products for a continuing surface cycle.
+!I swapped adsorption and desorption|Ask whether the particle is arriving at the surface or leaving it.
+?b|M10|17.29(i)|2|Calculate|The inlet contains 14.0 cm³ CO and 10.0 cm³ NO with no other gases. After the limiting reactant is used up, what is the total gas volume?|+Balance the surface reaction and include unreacted gas
+=19.0 cm³~2CO + 2NO → 2CO₂ + N₂ leaves 4.0 cm³ CO with 10.0 cm³ CO₂ and 5.0 cm³ N₂.|15.0 cm³~This counts both products but omits excess CO.|17.0 cm³~This applies the contraction to all 14.0 cm³ of CO, although only 10.0 cm³ can react.|24.0 cm³~The atom count is conserved, but four gas molecules give three in the balanced reaction.
+!I totalled the products and forgot excess feed|Calculate how much of the larger feed remains before adding gas volumes.
+#A|4|An unknown aqueous cation is one of Zn²⁺, Cr³⁺, Fe³⁺ and Mn²⁺. It gives a white precipitate with a few drops of NaOH(aq) which dissolves in excess to give a colourless solution.
+?a|M08|17.22 17.23|2|Identify|Which species best represents the product in excess NaOH(aq)?|Combine amphoteric behaviour with the colour observation
+=[Zn(OH)₄]²⁻~Zinc hydroxide is white and amphoteric. Its complex in excess OH⁻ is colourless.|[Cr(OH)₆]³⁻~Chromium(III) hydroxide is amphoteric but the solution is coloured.|Fe(OH)₃~This is a brown precipitate which remains in excess hydroxide.|[Zn(NH₃)₄]²⁺~This colourless complex needs a source of ammonia.
+!I noticed dissolution but missed the colour and reagent|Use the appearance of both precipitate and final solution.
+?b|M04|17.9 17.2|2|Explain|A different colourless complex contains Cu⁺. Why does that ion have no d–d absorption in the visible region?|Relate a full d subshell to colour
+=All its 3d orbitals are filled~There is no vacancy in the 3d set into which a d electron can be promoted.|It has no 3d electrons~Cu⁺ has a 3d¹⁰ configuration.|It cannot form coordinate bonds~A colourless species can still coordinate ligands.|All ligands create exactly zero splitting round Cu⁺~Splitting can exist in a filled set. It does not provide an empty 3d state.
+!I assumed colourless meant d⁰ only|Check for both an electron and a vacancy in the split set.
+#A|5|Two solutions contain the octahedral complexes [Co(H₂O)₆]²⁺ and [Co(NH₃)₆]³⁺ respectively. Both contain cobalt. Consider the causes of colour differences.
+?a|M04|17.11(i) 17.11(ii) 17.11(iii)|2|Deduce|Which two features change between these complex ions?|Separate oxidation state and donor identity from coordination number
+=Oxidation state and ligand identity~All ligands are neutral. Co changes from +2 to +3 and the ligand changes from water to ammonia, with six donors throughout.|Coordination number and ligand identity~Both have six monodentate ligands, so their coordination numbers agree.|Oxidation state and coordination number~The charge changes, but six donor contacts remain.|Coordination number and overall geometry~Both are six-coordinate and octahedral.
+!I used the bracket charge to infer the number of ligands|Count donors and balance charge in separate steps.
+?b|M09|17.24(iii) 17.11(iii)|2|Predict|A high chloride concentration is established in a fresh portion of the first solution. Which description fits the main blue complex expected in the usual exchange model?|Predict charge and geometry after chloride exchange
+=[CoCl₄]²⁻, tetrahedral~Four chloride ligands with Co²⁺ give charge −2. The complex has four tetrahedrally arranged donors.|[CoCl₄]²⁻, square planar~The formula fits but this cobalt(II) chloride complex is tetrahedral.|[CoCl₄]⁻, tetrahedral~Chloride exchange does not require oxidation of cobalt to +3.|[CoCl₆]⁴⁻, octahedral~The specified blue species in this aqueous exchange has four chloride ligands.
+!I kept the original geometry after ligand exchange|Use the familiar blue cobalt chloride species and count the donors again.
+#A|6|A factory makes benzenesulfonic acid from benzene and converts some of the acid into its sodium salt, C₆H₅SO₃Na.
+?a|A03|18.4(iv)|2|Select|Which equation represents the net reaction with the reactive sulfur oxide in fuming sulfuric acid?|Select the sulfur electrophile and conserve atoms
+=C₆H₆ + SO₃ → C₆H₅SO₃H~SO₃ supplies the sulfur and three oxygens. One ring H is replaced and the product retains six H overall.|C₆H₆ + SO₂ → C₆H₅SO₃H~This lacks an oxygen atom.|C₆H₆ + SO₃ → C₆H₅SO₂H + O₂~The products contain four oxygens and a different acid group.|C₆H₆ + H₂S → C₆H₅SH + H₂~This would give a sulfur compound without the required oxygen atoms.
+!I chose the wrong sulfur oxide|Read the complete group on the product and check the oxygen count.
+?b|A03|18.4(iv) 20.1|2|Calculate|A pure sample of the dry sodium salt contains 0.640 g sulfur. What is the total mass of the phenyl fragments (C₆H₅) in the sample? Use C = 12, H = 1 and S = 32.|+Convert an element mass to the mass of a defined fragment
+=1.54 g~One mole of sulfur corresponds to one mole of C₆H₅. The mass is (0.640 / 32) × 77 g.|1.44 g~This counts C₆ without the five hydrogens.|1.56 g~This uses the mass of unsubstituted benzene, C₆H₆.|3.60 g~This is the whole salt mass using Na = 23 and O = 16, rather than the requested fragment.
+!I kept all six hydrogens after substitution|Underline exactly which atoms form the requested fragment.
+#A|7|An aromatic molecule has two primary amino groups. One is attached directly to a benzene ring. The other is at the end of a –CH₂CH₂NH₂ chain. Consider the two groups separately.
+?a|N05|19.6|2|Identify|Which group is the source of an arenediazonium ion in cold aqueous nitrous acid, and what is the usual temperature range for forming it?|Distinguish an aryl amine from a separated amino group
+=The directly attached group at 0–5 °C~The C–N bond to the ring is retained in the arenediazonium ion. Low temperature reduces its decomposition.|The directly attached group at 60–65 °C~Warming an aqueous arenediazonium salt encourages loss of nitrogen.|The side-chain group at 0–5 °C~There are two saturated carbons between that N and the ring, so it cannot give the required direct aryl–N link.|The side-chain group at 60–65 °C~This selects neither the appropriate connectivity nor the cold conditions.
+!I called every amine in an aromatic molecule an aryl amine|Look for the N directly bonded to a ring carbon.
+?b|N03|19.2(iv) 19.7|2|Calculate|Both original NH₂ groups are converted to –NHCOCH₃ groups using excess ethanoyl chloride in the presence of a separate base. By how much does the relative molecular mass of the neutral organic molecule increase? Use C = 12, H = 1 and O = 16.|+Calculate the net mass change for two substitutions
+=84~Each substitution adds C₂H₃O and removes H, a net increase of 42. There are two groups.|42~This includes only one of the two substitutions.|86~Both incoming acyl groups have been counted, but two H atoms must leave.|120~This adds two complete ethanoic acid molecules without allowing for the atoms lost.
+!I added an acyl group without removing a hydrogen|Compare NH₂ with NHCOCH₃ atom by atom for just one site.
+#A|8|A short section of an addition polymer is –CH₂–C(CH₃)(CONH₂)–CH₂–C(CH₃)(CONH₂)–. Assume head-to-tail addition of one monomer.
+?a|N07|19.9 19.8(ii)|2|Deduce|Which compound was polymerised?|Restore a double bond with two substituents on one carbon
+=CH₂=C(CH₃)CONH₂~The CH₂ and the carbon carrying both CH₃ and CONH₂ form the original C=C.|CH₃CH=CHCONH₂~Each backbone carbon would then retain one H.|CH₂=CHCH₂CONH₂~This would give an extra CH₂ in the side chain and no methyl branch at the backbone carbon.|CH₂=CHCONHCH₃~This puts CH₃ on N, leaving a backbone CH group.
+!I moved a side group when restoring the monomer|Keep all substituents fixed while converting one backbone C–C to C=C.
+?b|N07|19.9 20.3(i)|3|Predict|All –CONH₂ groups are hydrolysed to –COO⁻ in aqueous alkali without other reactions. Which property of an original chain is unchanged?|Distinguish side-group hydrolysis from backbone cleavage
+=Number of backbone carbon atoms~The hydrolysed links lie off the carbon backbone.|Number of nitrogen atoms bound to the chain~Hydrolysis removes nitrogen from the side groups.|Net charge on the chain~Carboxylate ions add negative charge.|Number of N–H hydrogen-bond donors on the chain~The –COO⁻ groups contain no N–H bonds.
+!I cut the backbone wherever I saw an amide|Trace the route through consecutive backbone atoms before removing any side group.
+#A|9|A colourless liquid has formula C₃H₆O₂. Consider only propanoic acid and methyl ethanoate as candidates. The ¹³C spectrum is proton-decoupled.
+?a|S02|20.1|2|Assess|Which observation does not distinguish the two candidates?|Test the discriminatory power of a carbon count
+=Three ¹³C signals~Both have three distinct carbon environments. The word “not” asks for a shared prediction.|Effervescence with aqueous hydrogencarbonate~Only the free acid gives this result under these conditions.|Two 3H singlets in the ¹H spectrum~These support the ester, which has two separate methyl groups without adjacent H.|A very broad O–H band extending down to 2500 cm⁻¹~This favours the acid because the ester lacks an O–H bond.
+!I answered a negative stem as if it asked for a distinguishing result|Read the qualifier, then test each observation against both structures.
+?b|S01|20.1|3|Deduce|An ester of this formula gives CH₃O⁺ by a direct cleavage. What is the nominal mass of the complementary neutral radical? Use C = 12, H = 1 and O = 16.|+Subtract fragment mass from a molecular mass
+=43~The molecular mass is 74 and the cation has mass 31. The remaining CH₃CO• has mass 43.|31~This is the observed cation, not the complementary neutral radical.|59~That would result from losing only CH₃• from the molecular ion.|42~Check that together the fragments retain all six H atoms.
+!I gave the measured ion instead of the lost radical|Find the molecular mass and subtract the ionic fragment.
+#A|10|A dry solution of propylmagnesium bromide, CH₃CH₂CH₂MgBr, is divided into two portions. The first reacts with a carbonyl compound. The second reacts with carbon dioxide. Both then undergo acid work-up.
+?a|S04|20.2|2|Identify|The first portion gives a secondary alcohol with six carbon atoms in its main chain. Which carbonyl compound was added?|Select a carbonyl partner from chain length and alcohol class
+=Propanal~The aldehyde brings three carbons and one hydrogen remains at the new alcohol centre.|Propanone~There are six carbons in total, but a ketone gives a tertiary alcohol and the main chain is shorter.|Butanal~This adds four carbons to three, producing a seven-carbon alcohol.|Methanal~This adds one carbon and gives a primary alcohol.
+!I matched carbon count but ignored the alcohol class|Ask how many hydrogens the carbonyl carbon must retain.
+?b|S04|20.2 20.3(i)|2|Predict|What organic ion forms when the isolated product of the second portion reacts with excess aqueous NaOH?|Trace a CO₂-derived carbon through a second reaction
+=CH₃CH₂CH₂COO⁻~The new carboxyl carbon comes from CO₂. The acid is neutralised to butanoate.|CH₃CH₂COO⁻~This has only three carbons and omits the carbon from CO₂.|CH₃CH₂CH₂CH₂O⁻~The product of carboxylation is an acid, not a primary alcohol. Ordinary alcohols also resist deprotonation by aqueous NaOH.|CH₃CH₂CH₂CO⁺~Neutralisation of a carboxylic acid gives a negative ion with two oxygens.
+!I treated CO₂ as if it were methanal|Identify both oxygens on the work-up product before adding the base.
+#B|11|A proposed apparatus for measuring a standard cell is shown. Both solutions are at 298 K. Each named metal ion has concentration 1.00 mol dm⁻³. The outer wires are insulated from the solutions. In the sketch A is a low-resistance ammeter. Both ends of the connecting strip dip into solution.|faultyMeter|12
+$a|R03|16.5(ii) 16.6 16.12|3|Assess|Give two changes involving the meter and the right-hand electrode needed for a valid measurement. Explain the effect of each fault.|6
+>Choose an appropriate meter|Use a high-resistance voltmeter in place of the ammeter.
+>Explain the electrical error|An ammeter allows appreciable current. The open-circuit e.m.f. is needed without significant discharge or voltage loss.
+>Choose an inert conductor|Replace the copper in the Fe³⁺/Fe²⁺ solution with platinum.
+>Explain the chemical error|Copper can reduce Fe³⁺, changing the composition and introducing another redox couple.
+<Use a high-resistance voltmeter so that negligible current flows. An ammeter permits discharge and does not measure the e.m.f. Platinum provides a conducting surface without the reduction of Fe³⁺ that copper could cause.
+!I treated a conducting metal as automatically inert|Check whether the right-hand metal has a feasible reaction with an ion in its own beaker.|Use a voltmeter and a different wire.|Accept a suitable inert graphite electrode in this system with a clear explanation. Replacing the left copper electrode is not appropriate.
+$b|R04|16.7 16.8 16.10|2|Write|For the corrected cell, write a conventional cell diagram and use the Data Booklet to calculate the standard reading with the positive terminal on the right. Give the net ionic equation on discharge.|5
+>Show phases and the external conductors|Cu(s) ¦ Cu²⁺(aq) ‖ Fe³⁺(aq), Fe²⁺(aq) ¦ Pt(s).
+>+Calculate the signed e.m.f.|+0.77 − 0.34 = +0.43 V.
+>Balance two electron transfers|Cu(s) + 2Fe³⁺(aq) → Cu²⁺(aq) + 2Fe²⁺(aq).
+<Cu(s) ¦ Cu²⁺(aq) ‖ Fe³⁺(aq), Fe²⁺(aq) ¦ Pt(s). The reading is +0.43 V. Cu + 2Fe³⁺ → Cu²⁺ + 2Fe²⁺.
+!I treated the two iron ions as separate phases|Keep both aqueous ions on the same side of the phase boundary.|Cu ¦ Cu²⁺ ‖ Fe³⁺ ¦ Fe²⁺ ¦ Fe.|Allow a consistent inert electrode and scaled coefficients in the overall equation. Scaling does not apply to E°.
+$c|R03|16.6 16.7 16.16|3|Determine|A different standard reduction couple X replaces the right-hand half-cell. A voltmeter now has its positive lead on the left copper electrode. Its readings are +0.58, +0.56 and +0.57 V. Use the mean to estimate E° for X. Give one limitation of using the spread to judge accuracy.|5
+>+Find the mean|The mean is +0.57 V.
+>+Rearrange for the right electrode|+0.57 = +0.34 − E°(X), so E°(X) = −0.23 V.
+>Distinguish precision from accuracy|A small spread cannot exclude a common bias such as meter zero error or an incorrect standard concentration.
+<The copper terminal is now positive. The mean gives 0.57 = 0.34 − E°(X), hence −0.23 V. The 0.02 V range describes repeatability but would not reveal a common calibration error.
+!I missed the reversal of the leads|Write the electrode touching the positive lead first.|E°(X) = 0.34 + 0.57 V.|A valid source of systematic error linked to the repeated values is sufficient.
+#B|12|Two 25.00 cm³ portions come from the same 250.0 cm³ stock of dissolved iron containing both Fe²⁺ and Fe³⁺. The iron came from 1.200 g of a mixed sample. The first portion in excess dilute sulfuric acid needs 12.40 cm³ of 0.02000 mol dm⁻³ KMnO₄ from a burette. For the second portion all Fe³⁺ is first reduced to Fe²⁺. Excess solid reductant is removed completely. Under the same titration conditions the second titre is 19.60 cm³. Only Fe²⁺ reacts with the manganate(VII). Use Fe = 55.8.||13a
+$a|R08|16.15 16.17(i)|2|Write|Write the balanced ionic equation for the titration and describe the end-point in this arrangement.|4
+>Balance acid and electron demand|MnO₄⁻ + 8H⁺ + 5Fe²⁺ → Mn²⁺ + 4H₂O + 5Fe³⁺.
+>Read the endpoint from the delivery arrangement|The first faint permanent pink remains in the flask after mixing.
+<MnO₄⁻ + 8H⁺ + 5Fe²⁺ → Mn²⁺ + 4H₂O + 5Fe³⁺. A very pale pink persists after swirling because the burette delivers the first excess MnO₄⁻.
+!I recalled an end-point without locating the burette|Write the formula of the first species added in excess.|The last pink disappears.|Accept a specified persistent pale pink after mixing, for example for about 30 s.
+$b|R10|16.15 16.17(i)|3|Calculate|Find the mass in grams of iron originally present as Fe³⁺ in the complete stock. Then calculate the percentage of the total number of dissolved iron ions originally present as Fe³⁺.|6
+>+Identify the differential titre|The extra titre is 19.60 − 12.40 = 7.20 cm³.
+>+Apply both amount ratios to the portion|0.00720 × 0.02000 × 5 = 7.20 × 10⁻⁴ mol Fe³⁺ in the original portion.
+>+Scale to a mass|The full stock contains 0.00720 mol of this iron, or 0.40176 g, about 0.402 g.
+>+Use total iron as denominator|100 × 7.20 / 19.60 = 36.7%.
+<The second titre represents total iron. Its excess over the first measures the original Fe³⁺. Its iron mass is 0.00720 × 0.02000 × 5 × 10 × 55.8 = 0.402 g. Of all iron ions, 36.7% were Fe³⁺.
+!I divided by the original Fe²⁺ instead of all iron ions|Assign the two titres to their original ion populations.|7.20 / 12.40 gives the fraction of iron(III).|A subtraction of separately calculated iron amounts is equivalent. The percentage is independent of a common scale-factor error.
+$c|R10|16.15 16.16|2|Calculate|A supplier claims the original mixed sample contained at least 90.0% iron by mass. Evaluate this claim from the second titre, assuming complete preparation and ignoring uncertainty for this part.|4
+>+Convert the total titre to an iron mass|0.01960 × 0.02000 × 5 × 10 × 55.8 = 1.09368 g.
+>+Apply the percentage criterion|100 × 1.09368 / 1.200 = 91.1%, consistent with the claim under these assumptions.
+<Total iron = 1.09368 g. The result of 91.1% exceeds 90.0% on this evidence.
+!I used the difference again for total iron|Identify the portion in which every iron ion could react.|The iron mass calculated in (b) is less than 90% of the sample.|Comparing the calculated mass with a minimum required 1.080 g also earns the evaluation.
+$d|R10|16.16 16.17(i)|3|Explain|Suppose some excess reductant remains and also reacts rapidly with MnO₄⁻. Explain the direction of error in the total iron result and in the percentage of ions calculated as Fe³⁺. The first titre is unaffected.|5p
+>Connect the extra reaction to reagent demand|Residual reductant consumes additional manganate(VII), so the second titre is high.
+>Predict the total result|It is all attributed to iron, so the calculated total mass is too high.
+>Justify the direction for the fraction|The reported fraction is 1 − first titre / second titre. A larger second titre makes the subtracted term smaller, so this fraction is high too.
+<The second titre rises because leftover reductant consumes MnO₄⁻. The total iron mass is therefore overestimated. The Fe³⁺ fraction is 1 − 12.40 / second titre. It increases even though its denominator also increases.
+!I assumed a larger denominator alone settles the bias|Express the difference divided by the total as one minus a fraction.|Both numerator and denominator rise so the fraction stays unchanged.|A worked comparison using a larger illustrative second titre with fixed first titre is sufficient if the direction is explained.
+#B|13|In a supervised preparation, aqueous ammonia is added to a copper(II) sulfate solution, first dropwise and then in excess. Ethanol is used to decrease the solubility of the product. The isolated crystalline salt has formula [Cu(NH₃)₄]SO₄·xH₂O.||14
+$a|M09|17.24(i) 17.23|2|Describe|Describe both visible stages as ammonia is added. Give the formula of the final six-coordinate copper-containing ion in solution.|4
+>Identify the first phase|A pale blue precipitate forms.
+>Describe the effect of excess|The precipitate dissolves to give a deep blue solution.
+>Write the six-coordinate solution species|[Cu(NH₃)₄(H₂O)₂]²⁺.
+<A pale blue precipitate forms. It dissolves in excess ammonia to give a deep blue solution of [Cu(NH₃)₄(H₂O)₂]²⁺.
+!I wrote the crystal formula for a dissolved ion|Count the two remaining water ligands in the aqueous model.|A blue solid is seen and it goes darker.|Accept an unambiguous distinction between light blue solid and much darker blue solution.
+$b|M11|17.33 17.6|3|Determine|A pure dry sample of the hydrated crystals has 25.87% Cu by mass. Use Cu = 63.5, H = 1, N = 14, O = 16 and S = 32. Deduce x and explain whether it can be read directly from the aqueous coordination number.|5
+>+Use mass fraction to find the formula mass|The relative formula mass of the salt is 63.5 / 0.2587 = 245.46 approximately.
+>+Isolate the hydration term|The given unit without xH₂O has mass 227.5. The difference divided by 18 gives x close to 1.
+>Distinguish crystal composition and solution coordination|x reports water per formula unit of the solid. It cannot be read from the count of donor atoms in the solution complex.
+<63.5 + 4 × 17 + 96 = 227.5. Then x = (63.5 / 0.2587 − 227.5) / 18 ≈ 1. The analytical formula is the monohydrate. Six-coordinate copper in solution does not imply two waters per formula unit in the isolated salt.
+!I equated water of crystallisation with water ligands in solution|Use the measured copper fraction to reconstruct the mass containing one Cu.|There are two H₂O in the solution ion so x must be 2.|Trying integer hydration numbers against the stated percentage is valid if the comparison is shown.
+$c|M11|17.33 20.5(iv) 20.3(iv)|2|Justify|Explain why a small amount of cold ethanol is appropriate for rinsing the collected crystals, give one control for the flammability of ethanol and explain why strong heating is unsuitable for drying this product.|5
+>Justify a selective rinse|Displace adhering mother liquor while keeping dissolution of product small in the cold poor solvent.
+>Control ignition|Keep flammable vapour away from ignition sources such as naked flames or sparks.
+>Protect the product composition|Excessive heat may drive off water of crystallisation or ammonia, changing composition and measured mass.
+<Cold ethanol removes adhering solution and dissolves little product. Keep it away from ignition sources. Dry gently under the specified conditions because strong heating could release ammonia or water from the crystals.
+!I tried to maximise drying temperature regardless of the product|Decide what should leave the surface and what must remain in the compound.|Use plenty of hot water to rinse and heat until no water remains.|An equivalent controlled non-flame method with a clear link to avoiding ignition is acceptable.
+#B|14|A student uses 1.380 g of pure 2-hydroxybenzoic acid and 0.800 cm³ of pure ethanoic anhydride of density 1.080 g cm⁻³. One molecule of each produces one molecule of aspirin and one molecule of ethanoic acid. Assume no other reaction uses ethanoic anhydride in the reaction stage. Molar masses in g mol⁻¹ are 138 for 2-hydroxybenzoic acid, 102 for ethanoic anhydride and 180 for aspirin.||16
+$a|S08|20.4 20.3(i)|2|Draw|Draw both organic products, showing the relative positions of groups on any ring.|5d
+>Locate the acetylated oxygen|Show adjacent COOH and O–C(=O)–CH₃ groups on the ring with no free phenolic OH.
+>Identify the small product|CH₃C(=O)OH.
+<Aspirin is 2-(ethanoyloxy)benzoic acid. Its acid group remains next to OCOCH₃. The second product is CH₃COOH.
+^aspirinPair
+!I acylated the acid group instead of the phenolic oxygen|Locate the O atom which will remain between ring and acetyl group.|CH₃COO is placed opposite COOH.|Accept either rotational orientation and any clear structural drawing of ethanoic acid.
+$b|S08|20.4|3|Calculate|The dry solid weighs 1.120 g. An independent assay gives 96.0% aspirin by mass. Determine the limiting reagent and calculate the percentage yield of pure aspirin to three significant figures.|6
+>+Calculate anhydride amount from volume and density|0.800 × 1.080 / 102 = 0.0084706 mol.
+>+Compare the stoichiometric amounts|The acid provides 1.380 / 138 = 0.01000 mol, so the anhydride limits.
+>+Obtain a theoretical mass|The theoretical mass of aspirin is 0.0084706 × 180 = 1.5247 g.
+>+Correct for purity and compare actual with theoretical|100 × 1.120 × 0.960 / 1.5247 = 70.5% to three significant figures.
+<The anhydride supplies only 8.47 mmol against 10.0 mmol of acid. Maximum aspirin mass = 1.5247 g. The actual mass is 1.0752 g, giving 70.5%.
+!I assumed that the liquid reagent must be in excess|Compare reactant moles before calculating the theoretical yield.|100 × 1.120 / 1.800 gives the yield.|Allow an equivalent amount ratio and subsequent valid method on a previously misidentified limiting reagent. Reserve the last mark for use of purity and appropriate precision.
+$c|S08|20.4 20.5(iv) 20.5(viii)|3|Evaluate|The crystals were rinsed with a large volume of warm solvent in which aspirin is appreciably soluble. The first melting range, taken rapidly, is 129–136 °C. A pure reference is listed at 134–136 °C. Propose two changes to the experiment, one to improve recovery and one to improve the melting measurement. Explain why the melting range alone does not establish the identity or exact amount of any impurity.|6p
+>Reduce wash losses|Use a small amount of suitable cold solvent, limiting the aspirin lost by dissolution.
+>Improve the measurement|Using a small dry powdered sample, heat slowly near melting and record first liquid and disappearance of the last solid to reduce thermal lag.
+>Compare the ranges|The sample starts melting lower and has a wider interval. This supports impurity but the rapid measurement might also distort the result.
+>Limit the inference|A range is not specific to an impurity or a quantitative assay. Independent evidence is needed for its identity and amount.
+<Use a small cold wash to limit dissolution. Repeat with a dry powdered sample, heating slowly near the melting point to reduce lag and recording both limits. The lower onset and wider range support impurity though technique may contribute. The range alone does not identify or measure the impurity. The 96.0% figure came from a separate assay.
+!I tried to read purity directly from the melting range|Compare the lower limit as well as the upper one and check the heating method.|The top temperature matches so the sample must be pure.|A properly explained calibration or mixed-melting comparison can support an identification. It would still not give the exact impurity mass from this single range.
+#B|15|A research group needs a dye formed from two different aromatic rings. One feed is nitrobenzene. The coupling partner is 3-methylphenol with OH at position 1 and CH₃ at position 3. Assume coupling takes place at position 4 relative to OH. Treat all reactions as paper schemes.
+$a|N04|19.5 19.2(ii)|2|Explain|Give the reagents and heating method needed to convert nitrobenzene to the corresponding aromatic amine in acidic solution. Explain why a further reagent is needed to obtain a sample of the free amine and give an ionic equation for that final change.|6
+>Specify the reductant and conditions|Heat nitrobenzene under reflux with tin and concentrated hydrochloric acid.
+>Identify the species in acid|The product in acidic solution is C₆H₅NH₃⁺.
+>Free the amine|Add sufficient aqueous NaOH, neutralising excess acid, to release phenylamine.
+>Balance the work-up|C₆H₅NH₃⁺ + OH⁻ → C₆H₅NH₂ + H₂O.
+<Reflux with Sn and concentrated HCl. The acid protonates phenylamine, giving phenylammonium ions. Excess aqueous alkali frees the amine. C₆H₅NH₃⁺ + OH⁻ → C₆H₅NH₂ + H₂O.
+!I isolated a salt when the target was the free amine|Draw the species favoured before and after changing pH.|Tin and acid give phenylamine which can simply be separated from the acid.|Another suitable strong aqueous alkali is acceptable. If using separate equations, ensure the final ionic equation is present.
+$b|N05|19.6 18.6 19.3|3|Explain|Starting from the free amine, explain how to make the dye, including the order of the reagents, temperature, changes of medium and electronic reasons for the coupling step. Draw the neutral dye. Make clear why warming or keeping the coupling mixture strongly acidic could reduce the yield.|11d
+>Generate the nitrosating reagent|Use NaNO₂ and dilute HCl with phenylamine at 0–5 °C.
+>Identify the intermediate|Show benzenediazonium ions, C₆H₅N₂⁺, with the positive charge.
+>Supply the coupling partner|Couple with cold alkaline 3-methylphenol, giving an appreciable concentration of phenoxide.
+>Locate the azo bridge|Ph–N=N–C₆H₃(CH₃)OH with OH at 1, CH₃ at 3 and the azo group at 4 on the second ring.
+>Explain the temperature requirement|Link warming to aqueous diazonium decomposition with loss of N₂, leaving less electrophile for coupling.
+>Explain the effect of medium on reactivity|Link phenoxide oxygen donation to higher ring electron density and attack on terminal diazonium N. Strong acid suppresses phenoxide formation.
+<In dilute HCl at 0–5 °C use sodium nitrite to generate nitrous acid and form C₆H₅N₂⁺. Warming can release N₂ as the diazonium ion reacts with water, leaving less electrophile. Couple with cold alkaline 3-methylphenol. Its phenoxide ion donates electron density into the ring, which attacks the terminal nitrogen. Strong acid suppresses phenoxide formation. In the neutral dye OH is opposite –N=N–C₆H₅ and CH₃ is next to that bridge.
+^methylColour
+!I kept the same pH for diazotisation and coupling|Write beside each arrow the reactive species that its conditions must supply.|Keep the mixture cold and add the phenol to give a dye.|The two linked explanations carry separate reasoning marks. Listing the conditions alone cannot earn them. Reversing the drawing of the complete molecule is fine if all positions agree.
+#C|16|**Giving a recovered solvent a second use**\nA coating works captures a used solvent stream containing a single alcohol L and a less volatile, unreactive liquid D. The two are miscible. At the working pressure L boils at 100 °C and D at 111 °C. Assume the vapour over a boiling mixture is richer in L than the liquid. Both liquids have flammable vapours. The works wants to recover L for conversion into a new solvent. The table shows measured masses and mass fractions. The rest of each material is D. No other volatile substances are present.
+%Material|Mass / kg|Mass fraction L
+%Feed|750|0.760
+%Main fraction|590|0.940
+%Residue|150|0.082
+$a|S03|20.1|3|Deduce|A purified analytical sample of L has formula C₄H₁₀O and gives four distinct ¹³C signals. Its IR spectrum has a broad band at 3350 cm⁻¹. Its ¹H spectrum includes a 3H triplet, a 3H doublet, two H in a complex region, a separate 1H multiplet near δ 3.8 and a broad 1H signal which disappears after exchange with D₂O. Deduce the structure and relate your answer to these data. Do not attempt to resolve the complex region.|7
+>Identify an alcohol|The O–H band and loss of one proton signal on exchange support an alcohol.
+>Use both methyl environments|The triplet indicates CH₃ next to CH₂ and the doublet indicates another CH₃ next to CH.
+>Connect the remaining positions|The 1H multiplet near δ 3.8 belongs to CH bonded to O. The CH₂ accounts for two H in the complex region.
+>Close the structural check|CH₃CH(OH)CH₂CH₃ has four inequivalent carbons and accounts for the formula and all proton signals.
+<Butan-2-ol, CH₃CH(OH)CH₂CH₃. OH explains the broad absorption and exchange. One terminal methyl is split by CH₂ into a triplet. The other is split by CH into a doublet. The CH bonded to O gives the downfield multiplet and the two CH₂ protons give the complex region. All four carbons differ.
+!I forced the CH₂ into a simple quartet|Identify the neighbours of each methyl group first.|The triplet proves a straight-chain primary alcohol.|An unambiguous structural or skeletal formula earns the structure mark. The two CH₂ protons need not have identical shifts in this chiral environment.
+$b|N06|19.11(ii) 20.3(i)|3|Assess|A purified sample of L gives zero rotation within experimental resolution. A colleague concludes that L cannot have an asymmetric carbon. Assess the conclusion and specify how a fair comparison could be made with a single enantiomer.|5
+>Identify four different substituents|The carbon bearing OH has H, OH, CH₃ and C₂H₅.
+>Distinguish a sample from a molecule|An equimolar pair of enantiomers gives equal and opposite rotations, so the inference is invalid.
+>Specify a controlled polarimetry comparison|Zero a polarimeter with the solvent. Compare using the same wavelength, path length, solvent, temperature and total concentration.
+<Each molecule can be chiral even when an equal mixture cancels its rotations. Here CH(OH) has four different groups. Compare with an enantiopure reference using a solvent blank and matched concentration, tube, monochromatic light and temperature.
+!I applied a bulk reading to each molecule|Ask how a mixture could give zero without either pure component giving zero.|It must have two identical groups because the reading is zero.|A small imbalance below the resolution of the instrument is also possible. The zero reading alone cannot establish an exact ratio.
+$c|S07|20.5(vi) 20.5(ix) 20.3(iv)|2|Explain|Choose a distillation method for enriching L. Explain how it improves separation, where to monitor temperature and one control appropriate to the stated hazard.|5p
+>Choose and justify fractionation|A fractionating column allows repeated vaporisation and condensation, enriching the lower-boiling L in the rising vapour.
+>Measure the appropriate temperature|Place the thermometer bulb at the side arm in the vapour entering the condenser. Collect a suitable stable lower-temperature fraction at the stated pressure.
+>Control the vapour hazard|Exclude flames and sparks and use a suitable controlled heat source with appropriate vapour control.
+<Use fractional distillation. Repeated equilibration in the column enriches the vapour in L. Monitor vapour temperature at the condenser entrance at constant pressure. Exclude ignition sources and use controlled non-flame heating suitable for flammable vapours.
+!I chose steam distillation for two miscible liquids|Read the miscibility statement and compare boiling temperatures.|Use a condenser and stop when the flask reaches 100 °C.|An equivalent industrial description using a fractionating column with monitored overhead vapour and appropriate ignition controls is acceptable.
+$d|S07|20.5(vi) 20.3(iii)|3|Calculate|Using the table, calculate the percentage of the original L recovered in the main fraction. Determine the mass of L missing from the two collected streams and assess whether all the unaccounted mass could be L. Use the displayed figures as exact for this audit.|6
+>+Calculate both input and useful output|Feed contains 750 × 0.760 = 570 kg L. Main fraction contains 590 × 0.940 = 554.6 kg L.
+>+Calculate recovery|100 × 554.6 / 570 = 97.3%.
+>+Reconcile missing L and total mass|Residue contains 150 × 0.082 = 12.3 kg L. Missing L = 3.1 kg, less than the 10 kg total shortfall, so 6.9 kg D is missing too.
+<L recovery is 97.3%, distinct from the 94.0% purity of the fraction. Only 570 − 554.6 − 12.3 = 3.1 kg of L is missing. The total discrepancy is 750 − 590 − 150 = 10 kg, so 6.9 kg must be D under this model.
+!I took purity in the product as recovery from the feed|Begin a mass balance for the alcohol alone, then repeat for total mass.|94.0% of the original alcohol has been recovered.|An independent balance on D giving the same shortfall is valid. Do not infer the location of the lost material without evidence.
+$e|S06|20.2 20.3(ii) 20.3(iii)|3|Devise|A proposed route uses L to make 3-methylpentan-3-ol. Stage 1 oxidises L to a carbonyl compound in water. Stage 2 uses an alkylmagnesium bromide and then acid work-up. Draw the intermediate and the target and give suitable reagents and conditions. Explain a separation required between stages. Account for the number of new carbon atoms.|7p
+>Choose the correct oxidation|Use heated acidified potassium dichromate(VI) to form CH₃COCH₂CH₃.
+>Choose the carbon partner|Prepare CH₃CH₂MgBr from bromoethane and Mg in dry ether to supply the two new carbons.
+>Preserve the organomagnesium reagent|Isolate and dry the ketone before addition. Water would protonate the carbon–magnesium reagent to give ethane.
+>Order the addition and work-up|Add under dry conditions then use dilute aqueous acid to obtain (CH₃CH₂)₂C(OH)CH₃.
+<Oxidise L with heated acidified K₂Cr₂O₇ to give butan-2-one. Isolate and dry the ketone because water destroys the Grignard reagent. Use C₂H₅MgBr from C₂H₅Br and Mg in dry ether to add two carbons. After addition, aqueous acid releases CH₃CH₂C(OH)(CH₃)CH₂CH₃.
+^solventRoute
+!I introduced water before the C–C bond formed|Compare the groups on the carbonyl carbon with those on the target C–OH.|Mix the aqueous product with ethylmagnesium bromide and acid.|A different suitable oxidation of the secondary alcohol is acceptable. The specified intermediate must come from L, so a pentan-3-one disconnection alone does not meet the brief.
+$f|S06|20.3(ii) 20.3(iv) 17.20|3|Evaluate|For an independent planning estimate the works can supply 6.00 kmol of dry ketone. The yield of the addition and work-up is 82.0% with excess reagent. The alcohol product has molar mass 102 kg kmol⁻¹. Calculate the isolated product mass. A proposal calls the route waste-free because it reuses solvent. Give two specific reasons why this claim requires further evidence.|5
+>+Convert the amount and yield to mass|6.00 × 0.820 × 102 = 502 kg to three significant figures.
+>Identify a quantified limitation|Only 82.0% of theoretical product is isolated or the table shows a 10 kg mass shortfall. Either needs a recovery or waste account.
+>Identify other matter entering waste streams|The oxidation produces chromium-containing material or work-up produces magnesium salts. The fate and treatment of these streams matter.
+<The expected mass is 501.84 kg, about 502 kg. The 18% shortfall requires investigation because material may be lost or recovered elsewhere. Magnesium salts arise at work-up and chromium compounds arise in the proposed oxidation. Reusing L cannot establish that these streams are waste-free.
+!I equated use of recovered feed with zero waste|Track atoms in the inorganic reagents and material missing from the isolated yield.|The process is green because a solvent is recycled.|Credit a specific alternative material balance, such as unrecovered ether losses, if explained. A hazard alone does not show how much waste is made.

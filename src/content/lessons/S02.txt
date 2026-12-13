@@ -1,0 +1,26 @@
+@S02|How can six hydrogens give one signal?|23|spectra|W17|isoNmr
+?In CH₃CH(OH)CH₃, could the two CH₃ groups give one proton signal between them?|Yes. They occupy equivalent environments in an ordinary achiral solvent|No. Each carbon must produce a separate proton signal|Exchange the two ends of the molecule in your drawing. Each methyl group still has exactly the same neighbours. The signal represents six equivalent protons.
+#Use infrared for bonds
+An infrared (IR) spectrum shows which frequencies of radiation the sample absorbs as bonds vibrate. The horizontal scale is **wavenumber**, the number of waves per centimetre, in cm⁻¹. The usual plot runs from higher wavenumbers on the left to lower ones on the right. A trough in transmittance means absorption. Look for a broad O–H absorption and a strong C=O absorption independently. In the booklet an alcohol or phenol O–H stretch commonly lies at 3750–3200 cm⁻¹. A carboxylic acid often gives a much broader 3300–2500 cm⁻¹ envelope together with a carbonyl band.
+A saturated ester C=O typically absorbs at 1750–1735 cm⁻¹. An alkyl ketone band is often at 1720–1700 cm⁻¹. Ranges can overlap. Water or a second component can introduce an extra band. Judge the whole pattern.
+^acidIR
+#Count carbon environments
+In **nuclear magnetic resonance** (NMR), nuclei in different chemical environments can absorb radio waves at slightly different frequencies in a magnetic field. For a ¹³C spectrum we usually remove the splitting caused by attached protons. This is called proton decoupling.
+A proton-decoupled ¹³C spectrum gives a signal for each distinguishable carbon environment, assuming adequate sensitivity and resolution. CH₃CH(OH)CH₃ has two environments. One signal represents both methyl carbons. The C bonded to oxygen gives the other. Routine ¹³C signal heights do not reliably count the carbons.
+#Give each proton signal three labels
+When you switch to ¹H NMR you are looking at hydrogen nuclei. Label each signal with its position, area and pattern. The position is the **chemical shift**, δ, given in parts per million (ppm) relative to a reference such as tetramethylsilane (TMS) at 0. Larger δ usually appears to the left. A proton on a carbon near oxygen often has a larger δ than one in an ordinary alkyl chain.
+**Integration** measures peak area and gives relative numbers of protons. **Splitting** arises when nearby, non-equivalent nuclei influence the magnetic field a proton experiences. This interaction through bonds is called spin–spin coupling. For one set of n equivalent neighbouring protons the simple first-order pattern has n + 1 lines. Equivalent protons in the same set do not split each other.
+%Group in propan-2-ol|Integral|Simple splitting
+%Two equivalent CH₃ groups|6H|Doublet from one neighbouring CH
+%CH bonded to O|1H|Septet from six equivalent neighbouring H
+%OH|1H if fully integrated|Often broad and unsplit through rapid exchange
+A doublet contains two lines. A triplet has three, a quartet four and a septet seven. In the propan-2-ol diagram d, s and sept stand for doublet, singlet and septet. Six protons can all contribute to the **same doublet**. Two lines do not mean two protons.
+Replacing the proton of OH by deuterium, ²H, takes that site out of the ordinary proton spectrum. Exchange with heavy water (D₂O) can remove an OH or NH signal from the ordinary ¹H spectrum. Its absence afterwards supports exchangeable H. Solvent, exchange rate and overlapping multiplets matter. Apply n + 1 only when the model fits.
+!A C₃H₈O liquid gives a broad band at 3350 cm⁻¹. Its carbon spectrum has three signals. The proton spectrum shows a 3H triplet, a 2H multiplet, a 2H triplet at δ 3.6 and an exchangeable signal. Identify it.
+>The IR and exchange evidence favour an alcohol over an ether. Draw propan-1-ol and propan-2-ol before assigning the multiplets.
+>Three carbon environments exclude the symmetrical alcohol. The OCH₂ group has two neighbours on the adjacent carbon and appears as a triplet at the larger shift.
+>The terminal CH₃ also sees two H, but integrates to three. The middle CH₂ sees non-equivalent sets of three and two neighbours. Describing it as a multiplet is safer than demanding exactly six lines.
+<CH₃CH₂CH₂OH accounts for three carbon environments, an OCH₂ triplet at δ 3.6, a CH₃ triplet, a central CH₂ multiplet and an exchangeable OH. The symmetrical alternative would give a 6H doublet and only two carbon signals.
+:S02C1 S02W1 S02X1
+~One signal appears to represent many atoms|Check symmetry. Use area for the number in the signal and splitting for the neighbours outside it.
++Suppose the IR band fits two candidates and even their molecular ions match. We now need a clue that changes the choice.

@@ -1,0 +1,28 @@
+@R09|Whose iodine are we counting?|19|moles|W06 W07|iodine|13b
+?An oxidant releases iodine from excess iodide. A little iodine escapes before titration. What happens to the calculated amount of oxidant?|It is underestimated|It is overestimated|The burette measures only the iodine still present. Less iodine means less thiosulfate and an underestimate of the original oxidant.
+#Draw a bridge of two equations
+The sample first oxidises iodide. Excess iodide helps the sample react completely and keeps iodine in solution through I₂ + I⁻ ⇌ I₃⁻. We count the iodine as I₂ equivalents. The thiosulfate then reduces that iodine back to iodide.
+=I₂(aq) + 2S₂O₃²⁻(aq) → 2I⁻(aq) + S₄O₆²⁻(aq)
+Two thiosulfate ions supply two electrons as they form tetrathionate. One I₂ takes those two electrons. If the question instead gives I₃⁻, include the extra iodide in the equation. The thiosulfate count per I₂ equivalent is unchanged.
+#Make the intermediate disappear on paper
+%First change|I₂ formed|S₂O₃²⁻ used per oxidant
+%2Cu²⁺ + 4I⁻ → 2CuI(s) + I₂|One per two Cu²⁺|One
+%ClO⁻ + 2I⁻ + 2H⁺ → Cl⁻ + I₂ + H₂O|One per ClO⁻|Two
+%IO₃⁻ + 5I⁻ + 6H⁺ → 3I₂ + 3H₂O|Three per IO₃⁻|Six
+%H₂O₂ + 2I⁻ + 2H⁺ → I₂ + 2H₂O|One per H₂O₂|Two
+%Cr₂O₇²⁻ + 14H⁺ + 6I⁻ → 2Cr³⁺ + 3I₂ + 7H₂O|Three per Cr₂O₇²⁻|Six
+In the standard potential comparison H₂O₂/H₂O and I₂(s)/I⁻ give +1.77 − 0.54 = +1.23 V. The solid is the standard form for that iodine value. In the titration you see dissolved iodine species. Do not copy the solution state into that standard couple.
+#What does a run with no sample tell you?
+A **blank** contains the reagents but no sample. Suppose they release a little iodine on their own. Your titre then includes iodine from the reagents as well as iodine released by the sample. Subtract the blank titre if the two runs use the same reagent quantities and the same thiosulfate concentration. A blank cannot correct an interference that comes from the sample itself.
+#Read the background as well as the indicator
+Near the end point iodine is pale straw yellow. Add starch then. A large amount of the iodine–starch complex formed too early can release iodine slowly and make the end point less sharp. With thiosulfate arriving, look for the blue-black colour to disappear. In a copper experiment **white CuI remains**. A colourless solution and an empty-looking flask are different observations.
+*Keep the sample description tied to a supervised procedure or supplied data. Never mix household bleach with acid. The example below is a calculation from a laboratory record.
+!A laboratory assay diluted 10.0 cm³ of stock hypochlorite to 250.0 cm³. Iodine released quantitatively by a 25.0 cm³ portion required 18.40 cm³ of 0.100 mol dm⁻³ thiosulfate. Determine the stock concentration of ClO⁻.
+>The burette delivered 0.100 × 0.01840 = 1.840 × 10⁻³ mol S₂O₃²⁻. Write that label. You have not measured ClO⁻ directly.
+>Two thiosulfates correspond to one I₂ and hence to one ClO⁻ in this assay. The portion contained 9.200 × 10⁻⁴ mol ClO⁻.
+>The 25.0 cm³ came from the same 250.0 cm³ flask. Multiply by ten to find 9.200 × 10⁻³ mol in the entire dilution.
+>Those particles all came from 10.0 cm³ of stock. Dividing by 0.2500 dm³ would report the diluted concentration. Use 0.0100 dm³ for the requested stock.
+<[ClO⁻]stock = (0.100 × 0.01840 / 2) × (250.0 / 25.0) / 0.0100 = 0.920 mol dm⁻³.
+:R09C1 R09N1 R09W1
+~An oxidant releases iodine before titration|Link the two equations through I₂. Keep any precipitate in the end-point description.
++The next burette measures what survived an earlier reaction. Your first line should tell you whether to add or subtract.

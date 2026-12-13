@@ -1,0 +1,26 @@
+@M08|Has the copper gone?|22|ions|W11|tubes
+?A little ammonia gives a pale blue solid in a copper(II) solution. More ammonia makes the solid disappear. What is left?|A deep blue solution containing copper(II)|A colourless solution because all the copper has gone|The colour belongs to a new complex in solution. The same copper atoms are still in the tube. Surrounding an ion differently can alter both solubility and colour.
+#Give the observation two lines
+“It turns blue” leaves me guessing. Was the blue material a solid or a solution? Which addition caused the change? Make one line for a few drops and one for excess. Start again with a **fresh portion** for the second reagent. Otherwise your second test is on the product of the first.
+#Watch a coordinated water molecule
+The positive metal ion pulls electron density towards itself. That polarises the O–H bonds of attached water molecules. A base can remove a proton. Two such transfers make a neutral, sparingly soluble copper species.
+=[Cu(H₂O)₆]²⁺ + 2OH⁻ → [Cu(H₂O)₄(OH)₂](s) + 2H₂O
+=[Cu(H₂O)₆]²⁺ + 2NH₃ → [Cu(H₂O)₄(OH)₂](s) + 2NH₄⁺
+In the second line nitrogen ends up in NH₄⁺. This is **deprotonation**. The oxygen donors already attached to copper can remain in place. Cr³⁺ and Fe³⁺ need three proton transfers to reach a neutral hydroxide.
+#Which solids can you bring back into solution?
+Excess ammonia can supply nitrogen donors to form a soluble ammine. Excess sodium hydroxide instead dissolves amphoteric hydroxides such as zinc hydroxide. **Amphoteric** means capable of reacting with both acids and bases. Demonstrate both directions.
+=Zn(OH)₂(s) + 2H⁺ → Zn²⁺ + 2H₂O
+=Zn(OH)₂(s) + 2OH⁻ → [Zn(OH)₄]²⁻
+^matrix
+*The bench follows the Pearson practical guide, printed pp. 29–31. Its chromium(III) row records a green solution with excess ammonia. In a short test a grey-green solid can persist and only slight dissolution may be seen. Record what the question shows. Use a fresh portion with excess NaOH to test amphoteric behaviour.
+#Let time count as a condition
+A fresh green Fe(OH)₂ precipitate browns as oxygen oxidises iron(II). Manganese(II) hydroxide also darkens in air. A blue cobalt precipitate in NaOH can turn pink on standing. With excess ammonia the cobalt solution can darken as the ammine oxidises in air. An equation for first precipitation cannot describe every later colour.
+!A green solution gives a green precipitate with either base. It remains in excess NaOH but gives a blue solution in excess ammonia. Distinguish Ni²⁺, Cr³⁺ and Fe²⁺ and account for the two ammonia stages.
+>Keep all three possibilities after the first green solid. Its colour alone is shared evidence.
+>Excess NaOH would dissolve chromium(III) hydroxide to a dark green solution. The solid here stays. That leaves nickel(II) and iron(II).
+>Excess NH₃ separates the last two. A soluble blue ammine is consistent with nickel(II). Iron(II) hydroxide would persist and brown in air.
+>Write the base step first. In excess, write a ligand exchange from the original aqua ion, or balance the change from the actual precipitate. Keep the two starting points distinct.
+<Ni²⁺ fits both results. [Ni(H₂O)₆]²⁺ + 2NH₃ → [Ni(H₂O)₄(OH)₂](s) + 2NH₄⁺. The green precipitate persists in excess NaOH. In excess ammonia, [Ni(H₂O)₄(OH)₂](s) + 6NH₃ ⇌ [Ni(NH₃)₆]²⁺ + 4H₂O + 2OH⁻, giving a blue solution.
+:M08C1 M08W1 M08X1
+~A precipitate appears and then disappears|Describe two observations and account for the base and ligand roles separately.
++Copper and cobalt give another useful clue. You can change the coordination number without changing the metal’s oxidation state.

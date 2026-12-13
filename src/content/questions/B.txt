@@ -1,0 +1,38 @@
+@R01C1|16.1|Identify|1|Chlorine converts Fe²⁺ to Fe³⁺. Which statement gives the correct agent and the change it undergoes?
+?Cl₂ is the oxidising agent and gains electrons~Each Cl atom ends up at −1. Chlorine accepts the electrons released by iron.|Fe²⁺ is the oxidising agent and loses electrons~The iron ion does lose electrons. That makes it the reducing agent.|Cl⁻ is the oxidising agent and gains electrons~Chloride is the product of electron gain. Look for the species present at the start.|Fe³⁺ is the reducing agent and gains electrons~Fe³⁺ is made during this change. It would accept electrons in the reverse reaction.
+!I confused the agent with the species oxidised|Track one iron ion from +2 to +3.|Write the ion that supplies the electron on the left of an oxidation half-equation.
+@R01W1|16.1|Write|2|In alkaline solution MnO₄⁻ is reduced to MnO₂. Write the half-equation using the smallest whole-number coefficients.
+&MnO₄⁻ + 2H₂O + 3e⁻ → MnO₂ + 4OH⁻|lowest
+>Mn falls from +7 to +4, so three electrons enter on the left.|Use two waters on the left and four hydroxide ions on the right. Each side has six O atoms, four H atoms and charge −4.
+<MnO₄⁻ + 2H₂O + 3e⁻ → MnO₂ + 4OH⁻
+!I balanced atoms but lost the charge|Compare manganese in the two given particles.|Neutralise any H⁺ in your provisional equation by adding equal amounts of OH⁻ to both sides.
+@R01C2|16.1|Deduce|2|A metal M is oxidised to M³⁺ while oxygen becomes O²⁻. With no other changes, how many M atoms supply the electrons for three O₂ molecules?
+?4~Six oxygen atoms each take two electrons. Four metal atoms supply twelve.|2~Three O₂ molecules contain six atoms. Count both atoms in each molecule.|6~There are six oxygen atoms, but each metal supplies three electrons.|12~That is the number of electrons transferred. Divide by the number supplied per atom.
+!I counted molecules instead of atoms|Draw three pairs of oxygen atoms.|Count the total electron demand before counting donor atoms.
+@R04C1|16.7 16.10|Predict|2|A standard Zn–Cu cell reads +1.10 V with red on Cu. Both beakers are moved, keeping each lead clipped to its original metal. What is the new reading and which metal would be oxidised through a load?|12
+?+1.10 V and Zn~The red terminal still samples the copper electrode. Zinc remains the electron donor.|−1.10 V and Zn~You kept the chemistry right. The leads travelled with their electrodes so the meter still subtracts zinc from copper.|−1.10 V and Cu~Moving the beakers changes neither the terminal contacts nor the two reduction potentials.|+1.10 V and Cu~The sign is right. A positive reading tells you which lead is at higher potential. It does not make the metal on the right the donor.
+!I treated left and right as electrode identities|Label the metal still attached to red.|Write red minus black, then separately identify the lower reduction potential.
+@R04N1|16.7 16.10|Calculate|2|Use E°(I₂(s)/I⁻) = +0.54 V and E°(Fe³⁺/Fe²⁺) = +0.77 V. Find the signed standard e.m.f. in V for solid iodine oxidising Fe²⁺.
+=-0.23|V|0.0005
+>The question asks I₂ to gain electrons, so start with +0.54 V.|Subtract the listed iron reduction potential once. A negative result counts against that direction under standard conditions.
+<E°cell = +0.54 − (+0.77) = −0.23 V.
+!I put the more positive value first automatically|Underline the proposed oxidant.|Keep the given direction even if the e.m.f. comes out negative.
+@R04W1|16.8 16.13|Draw|2|A cell uses chlorine gas and chloride ions on the left and Fe³⁺ and Fe²⁺ on the right. Write a complete cell diagram with state symbols, then the net equation in the direction specified by this diagram.
+>Pt makes electrical contact on the far left with Cl₂(g) and Cl⁻(aq) in distinct phases.|Use a salt bridge, then Fe³⁺(aq) and Fe²⁺(aq) in one phase. End with Pt(s).|Reduce Fe³⁺ on the right and oxidise two Cl⁻ ions on the left. Cancel the two electrons.
+<Pt(s) ¦ Cl₂(g) ¦ 2Cl⁻(aq) ‖ Fe³⁺(aq), Fe²⁺(aq) ¦ Pt(s). 2Cl⁻ + 2Fe³⁺ → Cl₂ + 2Fe²⁺.
+!I used a phase boundary between dissolved ions|Draw the two outer conductors first.|Use a comma when two solutes share the same solution.
+~I put Fe(s) at the end.|Fe would itself react. Replace that electrode with Pt.|Either order of the two dissolved iron ions is acceptable here. The formal left-hand order Pt(s) ¦ 2Cl⁻(aq) ¦ Cl₂(g) used in October 2023 Q18(b)(ii) is also accepted.
+@A01C1|18.1|Deduce|1|A report gives a C–C distance of 0.139 nm throughout benzene. The comparison values are 134 pm for C=C and 154 pm for C–C. Use 1 nm = 1000 pm. Which description fits the measurements?
+?The ring bonds are intermediate in length and closer to the C=C value~139 pm lies 5 pm above 134 pm and 15 pm below 154 pm. Intermediate does not mean exactly halfway.|Each ring bond lies exactly halfway between the two values~The arithmetic mean would be 144 pm. Delocalisation does not require a simple mean of the lengths.|All ring bonds are shorter than the comparison C=C~Convert 0.139 nm to 139 pm before comparing it with 134 pm.|Three bonds must be 134 pm and the other three 154 pm~The report gives the same length throughout. It does not give an average hiding a short and a long set.
+!I treated intermediate as the arithmetic mean|Put the three distances in the same unit.|Subtract the shortest distance from the measured value and compare the other gap.
+@A01N1|18.1|Calculate|2|A hypothetical reference diene with two independent C=C bonds has ΔH of hydrogenation −238 kJ mol⁻¹. In the same model a six-carbon ring with three such bonds would give cyclohexane. Benzene gives −207 kJ mol⁻¹. Estimate the positive stabilisation energy in kJ mol⁻¹.
+=150|kJ mol⁻¹|0.01
+>Divide the diene value by two before scaling to three bonds. The model predicts −357 kJ mol⁻¹.|Subtract the predicted change from the measured one. The common product places benzene lower in enthalpy.
+<−207 − (3 × −238 / 2) = +150 kJ mol⁻¹.
+!I used the wrong number of reference bonds|What does one mole of reference diene contain?|Find the estimate per double bond before you multiply by three.
+@A01W1|18.1 18.2|Explain|3|A student draws two alternating Kekulé structures and suggests that benzene switches between them so quickly that they look identical. Draw a better orbital model and explain how it accounts for equal bond lengths and greater stability.
+>Draw a planar hexagon with a p orbital perpendicular to the plane on each carbon.|Show sideways overlap extending round the ring both above and below. There are six π electrons in the whole system.|Every adjacent pair shares the delocalised system, giving equivalent bonds. The electron distribution lowers the enthalpy relative to three localised C=C bonds.
+<The six parallel p orbitals overlap continuously. Six π electrons are delocalised over the ring, making all six C–C bonds equivalent and stabilising the ring relative to a localised triene. The two drawings represent one electronic structure.
+^benzene
+!I treated the two drawings as rapidly changing molecules|Draw the p orbital on every carbon before adding overlap.|Trace a continuous path above the entire ring.
+~All bonds are equal because they resonate.|Name the parallel p orbitals and say where the electrons are spread.|Equivalent orbital sketches showing uninterrupted overlap are acceptable.

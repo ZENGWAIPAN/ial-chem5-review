@@ -1,0 +1,25 @@
+@M02|Three ligands, six bonds|19|pairs|W10|donor
+?An ion binds three molecules of H₂NCH₂CH₂NH₂ through both nitrogens on each. What is its coordination number?|Six|Three|Three counts molecules. Each molecule has two donor atoms attached to the metal. Six donor atoms make six coordinate bonds.
+#Follow one electron pair
+A **ligand** is a molecule or ion that donates a lone pair to a central metal atom or ion. In a coordinate or dative covalent bond both bonding electrons come from the same donor. Show the arrow from the donor lone pair towards the metal. Once formed, the bond is a shared pair.
+A **complex ion** consists of a central metal ion surrounded by bound ligands and has an overall charge. Square brackets tell you what is bound. Counter-ions outside them balance charge without entering that coordination sphere. Some complexes are neutral.
+%Ligand|Donor in this course|Charge|Typical number of contacts here
+%H₂O|O|0|1
+%OH⁻|O|−1|1
+%NH₃|N|0|1
+%Cl⁻|Cl|−1|1
+%H₂NCH₂CH₂NH₂, en|Both N|0|2
+%EDTA⁴⁻|Two N and one O from each of four carboxylate groups|−4|6
+#Make two counts on separate lines
+The **coordination number** counts atoms directly bonded to the metal. Denticity counts how many such donor sites a particular ligand uses at one metal. A monodentate ligand uses one. A bidentate ligand can close a ring through two attachment points. Hexadentate EDTA⁴⁻ can wrap around one metal through six.
+^edtaMap
+= [Co(en)₃]Cl₃   →   [Co(en)₃]³⁺ + 3Cl⁻
+The three chlorides outside the brackets are free in the idealised aqueous picture. The three neutral en molecules account for six Co–N bonds. The +3 charge here belongs to the whole complex ion and happens to equal the metal oxidation number because en is neutral.
+!For [Cr(H₂O)₄Cl₂]Cl·2H₂O, determine the oxidation number, the coordination number and the amount of immediately precipitable chloride per mole.
+>Cover everything outside the brackets. Inside, four waters and two chloride donors give six contacts.
+>Uncover the single external Cl⁻. The bracket must carry +1. If the chromium oxidation number is x, then x + 2(−1) = +1, so x = +3.
+>The two waters after the dot are crystal water. Count only the single outer chloride for an immediate Ag⁺ test, assuming no substitution during the test.
+<Cr is +3 and six-coordinate. There is 1 mol of free Cl⁻ per mole of compound, initially giving 1 mol AgCl with excess Ag⁺.
+:M02C1 M02N1 M02W1
+~There is a subscript outside a bracket|Separate free ions, ligand charge and the number of donor atoms.
++Six bonds give a strong clue to the shape. Four bonds leave a choice.

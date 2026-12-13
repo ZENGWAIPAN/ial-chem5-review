@@ -1,0 +1,24 @@
+@N07|Is that amide in the chain?|24|groups|W16|polymer
+?A polymer contains many –CONH₂ groups. Must it be a condensation polyamide?|No. The groups could hang from a carbon backbone|Yes. An amide anywhere establishes condensation|Trace the continuous chain with a pencil. In poly(propenamide) you can go from one end to the other without crossing a nitrogen atom.
+#Open one double bond
+Draw a box round the two carbons of CH₂=CHCONH₂. Change C=C to C–C. Give each of those carbons a new single bond out through the brackets. Keep CONH₂ attached to the same carbon. This is **addition polymerisation**. The repeat contains every atom of the monomer. In poly(propenamide), also called polyacrylamide, the amide groups hang from the chain. They can hydrogen-bond to water, so a suitable uncrosslinked sample can dissolve. One use is in water treatment, where long chains help suspended particles form larger clusters that are easier to separate.
+=n CH₂=CHCONH₂ → [–CH₂–CH(CONH₂)–]ₙ
+The same formal operation on CH₂=CHOH gives [–CH₂–CH(OH)–]ₙ, poly(ethenol). Ethenol readily changes to ethanal. In practice a polymer of ethenyl ethanoate is made first and its ester side groups are hydrolysed to reveal OH. The carbon backbone survives. Distinguish the formal addition monomer from the practical route.
+#Make the amide part of the backbone
+For nylon-6,6 one monomer has two amine groups and the other two carboxylic acid groups. Each adjacent pair can form –CO–NH– and lose H₂O. Count all six C atoms in hexanedioic acid, **including both carbonyls**. The diamine is H₂N(CH₂)₆NH₂.
+=HOOC(CH₂)₄COOH  +  H₂N(CH₂)₆NH₂
+=[–CO(CH₂)₄CO–NH(CH₂)₆NH–]ₙ
+The second line shows a repeat, with bonds continuing at both ends. An acyl chloride end instead of a COOH end releases HCl when it reacts with NH₂. An amino acid combines the two functions in one molecule. Its backbone pattern is –NH–CH(R)–CO–. In a protein the side chains and their order vary.
+#Recover the monomers
+Cut a polyamide at the **C(=O)–N** bond. Return H to N and OH to the carbonyl carbon for the acid route. For an addition polymer locate a two-carbon repeat, remove the extension bonds and restore C=C. Make sure the restored carbon is still attached to the correct side group.
+#Which partner forms the hydrogen bond?
+N–H on one polyamide chain can hydrogen-bond to C=O on another. Numerous interchain attractions make it harder for ordered chains to slide apart. This contributes to the strength of nylon fibres. To explain a property, name both partners in the attraction. Saying that a polymer forms hydrogen bonds leaves open who its neighbours are.
+In poly(ethenol), frequent OH groups can form hydrogen bonds with water as well as with each other. Water molecules can separate the chains in a suitable film. A soluble laundry bag lets staff put soiled linen into a machine without opening the bag. A detergent capsule holds the liquid until the film dissolves in the wash. The rate depends on temperature and the structure of the polymer.
+!Four diamines and four diacids form one open chain with no branches or rings. How many water molecules are released? A draft says eight because four repeats contain two amide links each.
+>Place eight separate boxes in a row. Every join reduces the number of separate molecules by one. Seven joins leave a single chain.
+>A repeat drawn between brackets extends in both directions. The finite chain has one free amino end and one free acid end. The last link across a repeat boundary is missing.
+>Each of the seven amide links formed from COOH and NH₂ releases one H₂O. The same chain made using diacyl chlorides would release seven HCl molecules.
+<Seven H₂O molecules are released. Eight monomer molecules make seven links in a single linear chain, with two unreacted ends.
+:N07C1 N07N1 N07X1
+~A polymer drawing contains an amide|Trace the main chain. Find out whether the amide joins two chain sections or hangs from a carbon backbone.
++The polymer puzzle began by excluding a tempting structure. We can choose a test for an unknown in exactly the same way.

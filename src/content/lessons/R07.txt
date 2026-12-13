@@ -1,0 +1,24 @@
+@R07|What crosses a fuel cell?|18|redox|W05|fuel
+?The electrolyte conducts hydroxide ions. From which electrode do those ions enter it?|The oxygen electrode|The hydrogen electrode|Reduction of oxygen in alkaline solution produces OH⁻. The hydroxide ions travel towards the electrode where hydrogen is oxidised.
+#Separate the two paths
+Hydrogen and oxygen can react to make water. A fuel cell separates oxidation from reduction. Electrons from the fuel reach oxygen through the external circuit, doing electrical work. Mobile ions in the electrolyte complete the charge path. A supply of reactants can maintain operation without recharging, although the voltage depends on conditions and load.
+#In acid, follow H⁺
+Negative electrode, oxidation of fuel. Write two hydrogen molecules so that the four electrons match the oxygen half-equation.
+=2H₂ → 4H⁺ + 4e⁻
+Positive electrode, reduction of oxygen. The protons arrive through the electrolyte and electrons through the external circuit.
+=O₂ + 4H⁺ + 4e⁻ → 2H₂O
+#In alkali, follow OH⁻ in the other direction
+The negative electrode consumes hydroxide. The positive electrode makes it. Do the two water totals look inconvenient? Write them both down before cancelling.
+=2H₂ + 4OH⁻ → 4H₂O + 4e⁻
+=O₂ + 2H₂O + 4e⁻ → 4OH⁻
+Both media therefore give 2H₂ + O₂ → 2H₂O. With water as liquid the standard e.m.f. is about +1.23 V at 298 K. It is the same net change with the same number of electrons.
+#Check the carbon before claiming clean exhaust
+Methanol and other hydrogen-rich fuels can be used. In a direct methanol cell the carbon reaches CO₂. Some systems process a fuel to release hydrogen first. In a hydrogen–oxygen cell the point-of-use product is water, yet hydrogen manufacture, compression and transport may involve emissions. Consider catalyst cost, storage and flammability as well as emissions.
+!Balance the acidic oxidation of methanol to CO₂ and decide whether a direct methanol cell can have the same exhaust claim as a hydrogen cell.
+>Write CH₃OH → CO₂. One oxygen is missing on the left. Add one H₂O there. Count all six H atoms and put 6H⁺ on the right.
+>Charge now requires six electrons on the right. Carbon rises from −2 to +4, independently confirming six.
+>For twelve electrons double the methanol equation and triple oxygen reduction. Cancel protons, electrons and water. The carbon remains in a gaseous product.
+<CH₃OH + H₂O → CO₂ + 6H⁺ + 6e⁻. Overall, 2CH₃OH + 3O₂ → 2CO₂ + 4H₂O. This cell releases CO₂ at the point of use.
+:R07C1 R07W1 R07X1
+~The electrolyte changes|Rebuild each half-equation with the permitted ion. Check the net water balance.
++Instead of measuring a voltage, you can measure how much of one solution reacts. The electron account still sets the ratio.

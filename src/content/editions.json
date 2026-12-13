@@ -1,0 +1,128 @@
+{
+  "J23": {
+    "name": "June 2023",
+    "qp": {
+      "url": "https://qualifications.pearson.com/content/dam/pdf/International-Advanced-Level/Chemistry/2018/Exam-materials/wch15-01-que-20230608.pdf",
+      "pages": 36,
+      "sha256": "408ade173ec0ee3a28b18268749004a5384cc23ec3e3e1c82d0cf8ed470f3f22"
+    },
+    "ms": {
+      "url": "https://qualifications.pearson.com/content/dam/pdf/International-Advanced-Level/Chemistry/2018/Exam-materials/wch15-01-rms-20230817.pdf",
+      "pages": 40,
+      "sha256": "2422462bbe150f41f4ab1f4df051d4298e0283488fa4e89ff2a2db8fdcb81b19"
+    },
+    "er": {
+      "url": "https://qualifications.pearson.com/content/dam/pdf/International-Advanced-Level/Chemistry/2018/Exam-materials/wch15-01-pef-20230817.pdf",
+      "pages": 75,
+      "sha256": "0533eb2ee6f0526a213190f0da148201318115151e59df3883fe77e6cfc8120a"
+    }
+  },
+  "W24": {
+    "name": "January 2024",
+    "qp": {
+      "url": "https://qualifications.pearson.com/content/dam/pdf/International-Advanced-Level/Chemistry/2018/Exam-materials/wch15-01-que-20240113.pdf",
+      "pages": 36,
+      "sha256": "aa04ef50fffe2f0e91222dd81558867ac060a964e22eee5c41a45bfdc9313ab2"
+    },
+    "ms": {
+      "url": "https://qualifications.pearson.com/content/dam/pdf/International-Advanced-Level/Chemistry/2018/Exam-materials/wch15-01-rms-20240307.pdf",
+      "pages": 41,
+      "sha256": "d458eaf62596210fed988ed55f679c4becdd187877448305486ddd637f344bfb"
+    },
+    "er": {
+      "url": "https://qualifications.pearson.com/content/dam/pdf/International-Advanced-Level/Chemistry/2018/Exam-materials/wch15-01-pef-20240307.pdf",
+      "pages": 9,
+      "sha256": "e370ac846236cb3de070c18ebd32460f5add8c03978b621f31bd5a6529f1d45c"
+    }
+  },
+  "J24": {
+    "name": "June 2024",
+    "qp": {
+      "url": "https://qualifications.pearson.com/content/dam/pdf/International-Advanced-Level/Chemistry/2018/Exam-materials/wch15-01-que-20240604.pdf",
+      "pages": 36,
+      "sha256": "92f5cf499e5c67566571699838262838b89738512e3aebf35de2f8442752a6a2"
+    },
+    "ms": {
+      "url": "https://qualifications.pearson.com/content/dam/pdf/International-Advanced-Level/Chemistry/2018/Exam-materials/wch15-01-rms-20240815.pdf",
+      "pages": 33,
+      "sha256": "dd037ba16929c7470e19f2490c73064e38e4998c8e7a9481bfdb4395aae7b6fe"
+    },
+    "er": {
+      "url": "https://qualifications.pearson.com/content/dam/pdf/International-Advanced-Level/Chemistry/2018/Exam-materials/wch15-01-pef-20240815.pdf",
+      "pages": 59,
+      "sha256": "b606bd1e6155506b98dfea0078df2b92fb0eb6c8ea7396b1613ba78961bc1f4a"
+    }
+  },
+  "J22": {
+    "name": "June 2022",
+    "qp": {
+      "url": "https://qualifications.pearson.com/content/dam/pdf/International%20Advanced%20Level/Chemistry/2018/Exam-materials/wch15-01-que-20220610.pdf",
+      "pages": 32,
+      "sha256": "2a1ee71562dde06b083df4510ec24b353e2bc68709934f69a9955ea39b2ffc80"
+    },
+    "ms": {
+      "url": "https://qualifications.pearson.com/content/dam/pdf/International%20Advanced%20Level/Chemistry/2018/Exam-materials/wch15-01-rms-20220818.pdf",
+      "pages": 37,
+      "sha256": "546cc70407646bf837734304ca8a814fc1fec1510bd5a448aa3983822bd882e7"
+    },
+    "er": {
+      "url": "https://qualifications.pearson.com/content/dam/pdf/International%20Advanced%20Level/Chemistry/2018/Exam-materials/wch15-01-pef-20220818.pdf",
+      "pages": 41,
+      "sha256": "7a42a7374eaf70f1af7c315b96783c915aa7c733762f198e5dcd56f712273e60"
+    }
+  },
+  "W23": {
+    "name": "January 2023",
+    "qp": {
+      "url": "https://qualifications.pearson.com/content/dam/pdf/International%20Advanced%20Level/Chemistry/2018/Exam-materials/wch15-01-que-20230113.pdf",
+      "pages": 32,
+      "sha256": "47653a8a6fd5955444b0ad5f4ae27529cc6e26d83075a602635659c05de154c4"
+    },
+    "ms": {
+      "url": "https://qualifications.pearson.com/content/dam/pdf/International%20Advanced%20Level/Chemistry/2018/Exam-materials/wch15-01-rms-20230302.pdf",
+      "pages": 39,
+      "sha256": "acafdf5d80a97b2529a9bdebf3e77c13ddacd204ff484010297aaa4b0845f2c3"
+    },
+    "er": {
+      "url": "https://qualifications.pearson.com/content/dam/pdf/International%20Advanced%20Level/Chemistry/2018/Exam-materials/wch15-01-pef-20230302.pdf",
+      "pages": 8,
+      "sha256": "63ec53e6c2de64066f1b17758b8329357e77b7f09994d6deb79ba43ba7448106"
+    }
+  },
+  "O23": {
+    "name": "October 2023",
+    "qp": {
+      "url": "https://qualifications.pearson.com/content/dam/pdf/International-Advanced-Level/Chemistry/2018/Exam-materials/wch15-01-que-20231025.pdf",
+      "pages": 32,
+      "sha256": "61ffbbdda399ac994955046053fee4c53f1ac79f503ff7c8e60902c564183176"
+    },
+    "ms": {
+      "url": "https://qualifications.pearson.com/content/dam/pdf/International-Advanced-Level/Chemistry/2018/Exam-materials/wch15-01-rms-20240118.pdf",
+      "pages": 38,
+      "sha256": "6bfc1f441b323bfd04b43c29c56a402afb1a65c4e9c90c97612d1771e9c6d16a"
+    },
+    "er": {
+      "url": "https://qualifications.pearson.com/content/dam/pdf/International-Advanced-Level/Chemistry/2018/Exam-materials/wch15-01-pef-20240118.pdf",
+      "pages": 8,
+      "sha256": "b1628c1c68043414bfe3d80ac540eef7e03763ec3455504614b17ef4b250f2e0"
+    }
+  },
+  "O25": {
+    "name": "October 2025",
+    "qp": {
+      "url": "https://qualifications.pearson.com/content/dam/pdf/International-Advanced-Level/Chemistry/2018/Exam-materials/wch15-01-que-20251025.pdf",
+      "pages": 36,
+      "sha256": "36b04ad032defcca5922605a9b9104e564f7f21a5ee96c9fd4b77281d056a446"
+    },
+    "ms": {
+      "url": "https://qualifications.pearson.com/content/dam/pdf/International-Advanced-Level/Chemistry/2018/Exam-materials/wch15-01-rms-20260122.pdf",
+      "pages": 34,
+      "sha256": "a52a7a3d999087667362cc5bbb5b0dd2ce60add5e89749059a19587fd428258e"
+    },
+    "er": {
+      "url": "https://qualifications.pearson.com/content/dam/pdf/International-Advanced-Level/Chemistry/2018/Exam-materials/wch15-01-pef-20260122.pdf",
+      "pages": 8,
+      "sha256": "ed03ff650dd7c9641c43f8af44d5cd74b56bf8bc9fc77ebb6bb8c229869bc618"
+    }
+  }
+}

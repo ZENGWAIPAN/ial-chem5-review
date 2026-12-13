@@ -1,0 +1,39 @@
+17.1|M01.1|W09|One suitable ion settles a positive case. Finding just one ion with a filled subshell cannot rule the element out.
+17.2|M01.2|W09|Check Cr and Cu before doing any subtraction. Each neutral atom has only one electron in 4s.
+17.3|M01.3|M01C3|Drawing the two energy levels close together is a start. Explain why losing a further electron need not require a jump to a much deeper shell.
+17.4|M02.1|W10|A neutral species can still have a non-bonding pair. Mark the pair itself on the atom that approaches the metal.
+17.5|M02.1|W10|Read your arrow backwards from the metal. Its tail should locate both electrons before the bond forms.
+17.6|M02.1|M02N1|Use the counter-ions to set a charge target for the bracket. Only then add the charges inside it.
+17.7|M04.1|W11|If two tubes start green, keep both candidates. Record what remains solid after the second addition.
+17.8|M04.2|W09|Label the arrow with the colour absorbed. Look at the light left over before naming the colour seen.
+17.9|M04.3|M04W1|A promotion needs both an electron and a place for it to go. Check those requirements independently.
+17.10|M02.2|W10|Make a dot at the metal end of every donor bond. One ligand can account for several dots.
+17.11(i)|M04.4|M06W1|Count O as −2 before assigning the oxidation number to V. The superscript belongs to the entire ion.
+17.11(ii)|M04.4|W10|Include the two waters still bound to Cu. Missing them can make an exchange look like a change in coordination number.
+17.11(iii)|M04.4|W10|For a fair comparison list everything that changed, including the arrangement of donors in space.
+17.12|M02.1|W10|Two lone pairs on a free H₂O molecule do not give two donor atoms. Circle the single atom making contact.
+17.13|M03.1|W10|Draw the square first. Place the last two sites on a line through the metal, perpendicular to that square.
+17.14|M03.2|W10|If your drawing has a straight Cl–Co–Cl line, test whether the wedge and dashed bond really show a tetrahedron.
+17.15|M03.3|M03W1|Keep your finger on one chloride while rotating the paper. No rotation can put its neighbour opposite it.
+17.16|M02.2|M02C2|For each carboxylate in the usual EDTA complex, count one attached O. The ligand charge alone cannot tell you how many sites it occupies.
+17.17|M05.2|M05W1|If you have displaced a whole ring, count the sites on the iron again. Oxygen uses just one of them.
+17.18|M06.1|W12|Write down the colours on either side of the green stage. Seeing blue before it or after it changes the interpretation.
+17.19|M06.2|M06C2|Treat each reduction as a new question. Compare the next vanadium value with the donor couple even if the earlier step had a large positive gap.
+17.20(i)|M07.2|P18|There are two chromium centres per dichromate. Check the extra electron needed by each centre after it reaches +3.
+17.20(ii)|M07.3|M07W1|Match the reduction potential to both the medium and the stated species. Acidifying the yellow solution changes the formula without changing Cr(VI).
+17.21|M07.1|W12|If your equation contains electrons, check both Cr oxidation numbers. The equilibrium responds directly to the removal of H⁺.
+17.22|M08.3|W11|The initial solid and the solution formed later are separate pieces of evidence. Start the second reagent on a fresh portion.
+17.23|M08.2|W11|Label the atom that takes each proton. In ligand exchange, trace the whole incoming ligand and the whole leaving ligand instead.
+17.24(i)|M09.1|W11|If your first equation already contains a Cu–N bond, account for the precipitate seen before the deep blue solution forms.
+17.24(ii)|M09.2|W10|A green solution need not contain a single green species. Check whether both sides of the equilibrium can still be present.
+17.24(iii)|M09.2|W10|Separate the metal charge from the complex charge. Four chloride ligands contribute −4 altogether.
+17.25|M05.1|M05X1|Count one mobile particle for a whole complex. Recount the separate ligands released into the solution.
+17.26|M10.1|M10W2|Compare the phase of the catalyst with that of each reactant. A liquid solvent and a solid surface can be in the same vessel yet in different phases.
+17.27|M10.1|M10C1|A larger mass helps only if reactants can reach more sites. Follow one site until it is free again.
+17.28|M10.2|M10N1|Follow one oxygen atom from the original oxide to SO₃. Then find which reagent replaces that atom.
+17.29(i)|M10.1|W12|Draw a line to the metal surface. Attachment changes the bonding in the reactant as well as bringing molecules together.
+17.29(ii)|M10.1|M10C1|Finish your account one step beyond forming the products. The next pair of molecules needs vacant sites.
+17.30|M10.3|M10W2|A catalyst and an intermediate can both disappear from the net equation. Ask which one you must have before the first step can occur.
+17.31|M10.3|M10W1|Track the iron charge through one turn. Begin with the oxidation state specified in the question and make sure it returns at the end.
+17.32|M10.4|M10X1|Label what the vertical axis measures. The rate can rise while the concentration of a reactant continues to fall.
+17.33|M11.2|CP14|Use the formula of the isolated salt to calculate the theoretical mass. A damp crystal can carry some of the surrounding solution onto the balance.

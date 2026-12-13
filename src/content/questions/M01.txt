@@ -1,0 +1,67 @@
+@M01C1|17.1|Identify|1|Which single statement establishes that copper is a transition metal?
+?As a d-block element it forms a stable Cu²⁺ ion with 3d⁹~The d subshell in that ion is incomplete.|The neutral atom has configuration [Ar] 3d¹⁰ 4s¹~The criterion requires a suitable stable ion.|Cu⁺ has ten d electrons~This ion alone cannot establish a partially filled d subshell.|Copper conducts electricity~That property is shared by metals outside the d block.
+!I tested the neutral atom instead of a stable ion|Underline the word ion in the definition.|One qualifying stable ion is enough.
+@M01N1|17.2|Determine|2|An ion X³⁺ has configuration [Ar] 3d⁴. Determine the atomic number of X. Give an integer.
+=25|1|0
+>There are 18 + 4 = 22 electrons in the cation.|Restore three electrons to reach the neutral atom. Atomic number is the proton count.
+<Z = 18 + 4 + 3 = 25.
+!I subtracted the ionic charge twice|Are you going from atom to ion or back?|A positive ion has fewer electrons than protons.
+@M01W1|17.2 17.3|Explain|2|Chromium and manganese each have five 3d electrons as neutral atoms. Write both atomic configurations and the two 2+ configurations. Explain why their starting d counts alone cannot predict identical chemistry.
+>Cr is [Ar] 3d⁵ 4s¹. Mn is [Ar] 3d⁵ 4s².|Remove 4s electrons first. Cr²⁺ is [Ar] 3d⁴ and Mn²⁺ is [Ar] 3d⁵.|The different numbers of 4s electrons give different ion configurations. Closely spaced 3d and 4s levels allow different numbers of electrons to participate.
+<Cr and Mn have 3d⁵ 4s¹ and 3d⁵ 4s² outside [Ar]. Loss of two electrons leaves 3d⁴ and 3d⁵ respectively. The close energies of 4s and 3d permit variable oxidation states, so the atom’s d count alone is insufficient.
+!I left an occupied 4s orbital in a 2+ ion|Check neutral chromium before removing electrons.|Count electrons once more using atomic numbers 24 and 25.
+~Both ions are d³ because each has lost two electrons.|Remove the occupied 4s electrons before removing any 3d electrons.|Full configurations in place of the argon core are valid.
+@M02C1|17.4 17.5 17.12|Select|1|Which description identifies the donor and the origin of the bonding electrons in a metal–ammonia coordinate bond?
+?Nitrogen supplies both electrons~The pair already occupies a nitrogen orbital before the bond forms.|The metal supplies both electrons~The metal centre accepts the ligand pair.|One electron comes from hydrogen and one from the metal~The ammonia donor is N and the pair begins together.|Nitrogen donates one electron and becomes NH₃⁺~Neutral ammonia forms a coordinate bond without that redox change.
+!I pointed a donation arrow towards the ligand|Find the non-bonding pair in NH₃.|Both electrons move from the same nitrogen orbital.
+@M02N1|17.6 17.10 17.16|Calculate|2|A salt has formula [M(en)₂Cl₂]₂SO₄. Both en ligands are neutral and bidentate. Find the oxidation number of M, including its sign.
+=3|1|0
+>One sulfate balances two complex ions. Each complex has charge +1.|Two chloride ligands contribute −2 inside each bracket. Solve x − 2 = +1.
+<The oxidation number is +3.
+!I confused bracket charge with oxidation number|Find one bracket’s charge before counting individual ligands.|The two en ligands change the coordination number but add zero charge.
+@M02W1|17.4 17.10 17.16|Draw|2|Oxalate, ⁻OOC–COO⁻, also called ethanedioate, binds a metal through one O at each end. Draw one such ligand attached to a metal. Deduce the charge and coordination number of a complex with three such ligands and Fe³⁺.
+>One oxygen on each carboxylate group donates a pair towards the same metal, closing a ring.|Three ligands give six Fe–O contacts.|The total charge is +3 + 3(−2) = −3.
+<Draw M bonded to O–C(=O)–C(=O)–O through the two terminal O atoms. [Fe(C₂O₄)₃]³⁻ has coordination number six.
+^oxalate
+!I counted ligands instead of donor atoms|Mark one donor at each end.|Use the ligand charge once per ligand and count both contacts for coordination.
+~Three ligands give coordination number three.|Each ligand attaches twice. Mark both donor atoms.|Either equivalent choice of O within each carboxylate is acceptable.
+@M03C1|17.13 17.14 17.15|Identify|1|An ideal four-coordinate complex has two donor atoms exactly opposite one another. Which statement follows for the two candidate geometries studied here?
+?It is square planar~This arrangement contains 180° pairs.|It is tetrahedral~No tetrahedral pair is at 180°.|It must be cisplatin~Many square planar complexes have opposite pairs. Ligand identities and relative positions are still needed.|It must contain chloride~Geometry alone does not identify a ligand.
+!I chose a shape from coordination number alone|Use the angle as an extra constraint.|Look for a straight line through the central ion.
+@M03N1|17.13|Determine|2|In an ideal octahedral complex, how many distinct unordered pairs of metal–ligand bonds meet at 90°? Count each pair once.
+=12|1|0
+>Each of six positions has four neighbours at 90°.|Each pair was counted from both ends. Divide 6 × 4 by two.
+<12 pairs. Equivalently, 15 total pairs minus three opposite pairs.
+!I counted each neighbouring pair twice|Start at just one donor position.|When you move to the next site you may count the same angle in reverse.
+@M03W1|17.14 17.15|Draw|2|Show the three diagrams needed to compare the shape of [CuCl₄]²⁻ with both geometrical isomers of [Pt(NH₃)₂Cl₂]. Identify the particular isomer used as cisplatin.
+>Give copper four chloride ligands with two in-plane lines, one wedge and one hashed bond. Add the 2− charge.|Draw a square planar Pt complex with adjacent chloride ligands and identify the cis form as cisplatin.|Draw a separate square planar arrangement with opposite chloride ligands for trans. Attach NH₃ through N.
+<Tetrachloridocuprate(II) is approximately tetrahedral. The two Pt complexes are square planar. The Cl–Pt–Cl angle is 90° in cisplatin and 180° in the trans isomer.
+^geometry
+!I treated a rotated square as a new isomer|Measure the angle between the two Cl bonds on Pt.|Check N, rather than H, is next to Pt.
+~Both are four-coordinate, so all the drawings are flat.|Use wedge and hashed bonds for tetrahedral copper and keep platinum planar.|Any rotated equivalent is valid.
+@M04C1|17.7 17.8|Interpret|1|An octahedral complex has one broad absorption band centred in the orange region. White light passes through it. Which interpretation is consistent?
+?Transmitted light is enriched in the complementary region~The orange component is preferentially removed by absorption.|The solution must look orange~This confuses the light removed with the light transmitted.|The complex creates blue photons as the only source of its colour~Selective absorption already accounts for the observation.|All five d orbitals must have equal energy~A non-zero d–d transition energy needs a splitting.
+!I reported the absorbed colour as the observed colour|Follow the light that reaches the observer.|Subtract the absorbed region from white light.
+@M04N1|17.8 17.11(ii)|Calculate|2|A ligand exchange increases a particular d-level separation by 25%. The original band centre is 600 nm. Use ΔE = hc/λ to calculate the new wavelength in nm.
+=480|nm|0.1
+>At fixed h and c the wavelength varies inversely with ΔE.|Use 600 / 1.25, then check the result is shorter.
+<λ = 600 / 1.25 = 480 nm.
+!I increased wavelength with energy|Rearrange to make wavelength the subject.|A 25% larger denominator means division by 1.25.
+@M04W1|17.9 17.11(i)|Explain|3|A student claims that every coloured compound of a d-block element proves that the ion has a partially filled d subshell. Use Zn²⁺ and MnO₄⁻ to assess the claim. Mn has Z = 25.
+>Zn²⁺ has 3d¹⁰. All d states in this subshell are occupied, preventing an ordinary d–d transition.|In MnO₄⁻, manganese has oxidation number +7 and is formally d⁰. No d electron can be promoted.|MnO₄⁻ is purple. Absorption can arise from charge transfer, so colour is not proof of a partially filled d subshell.
+<The claim fails. Zn²⁺ is d¹⁰ with no vacant d state. Mn(VII) in purple MnO₄⁻ is d⁰ with no d electron to excite. A different transition, here charge transfer, can give colour.
+!I treated every colour as a d–d transition|Determine the metal oxidation state inside the ion first.|Separate absence of a d–d transition from absence of all visible absorption.
+~Zn²⁺ has no d electrons.|It has ten. It lacks a vacant d state, whereas Mn(VII) lacks a d electron.|A reasoned counterexample based on another named d⁰ coloured ion also supports the general criticism.
+@M05C1|17.17|State|1|Which change describes carbon monoxide binding at an oxygenated haemoglobin site?
+?CO replaces O₂ at Fe(II)~The surrounding polydentate ligand remains attached.|CO removes the four surrounding N donors~This would disrupt the haem site rather than describe the exchange.|CO converts all iron into metallic Fe~The model is ligand replacement at an ion.|CO occupies a site on the free oxygen molecule~It competes for binding at the metal.
+!I displaced the polydentate ligand instead of oxygen|Identify the reversibly bound small molecule.|Keep the iron and its surrounding ring in place.
+@M05N1|17.25 17.16|Calculate|2|Six separate neutral ligands L around M are replaced by two neutral tridentate ligands T. The metal stays six-coordinate. Count the net increase in independently moving dissolved particles per substitution event, counting the complex on each side once.
+=4|1|0
+>One complex plus two T molecules gives three particles initially.|One new complex plus six released L molecules gives seven. The increase is four.
+<7 − 3 = 4 additional particles.
+!I counted coordinated ligands as free particles|Treat everything inside one bracket as one particle.|Include the incoming free ligands on the reactant side.
+@M05W1|17.25 17.17|Explain|3|A classmate says CO binds strongly to haemoglobin because CO is a chelating ligand and every strongly bound ligand increases particle number. Use HbO₂ + CO ⇌ HbCO + O₂ and a separate en substitution to assess both claims.
+>CO binds at one site. It replaces oxygen and is not chelating here.|The simplified exchange has two particles on each side. This count alone gives no basis for the claimed entropy advantage.|One substitution example is [Ni(NH₃)₆]²⁺ + 3en ⇌ [Ni(en)₃]²⁺ + 6NH₃.|The increase from four to seven particles favours the chelate through a positive entropy contribution. Strong binding can have other origins.
+<CO is monodentate here. It displaces O₂ without an increase in the particle count. In contrast, three en molecules replace six NH₃ around Ni²⁺. Four particles become seven, tending to raise ΔSsystem and favour chelation when other contributions are comparable.
+!I used the chelate effect to explain all strong binding|Count donor sites per incoming molecule.|Compare the particle totals in two balanced exchanges.
+~CO binds strongly because it releases oxygen.|One CO is also taken up. Show the two-to-two exchange.|Other balanced replacements of monodentate ligands by en are valid.

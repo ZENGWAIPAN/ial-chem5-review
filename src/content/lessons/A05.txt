@@ -1,0 +1,19 @@
+@A05|Why does phenol need no halogen carrier?|16|pairs|W14|phenol
+?A sample decolourises bromine water and gives a white precipitate. Does this alone prove that a non-aromatic C=C bond is present?|No. An activated aromatic ring can also consume Br₂|Yes. Only addition across an alkene can remove bromine colour|Phenol consumes bromine by substitution at room temperature. The solid supplies information that a report of colour loss alone would miss.
+#Trace a lone pair across one bond
+In phenol, C₆H₅OH, oxygen is directly attached to a ring carbon. One lone pair occupies an orbital that can overlap with the ring π system. Donation by delocalisation raises the ring electron density, especially at positions 2, 4 and 6 relative to OH. This makes the ring better able to polarise approaching Br₂.
+Oxygen also attracts electrons through σ bonds. Quoting electronegativity alone misses the effect that explains the rapid substitution here. Insert a CH₂ between ring and oxygen, as in C₆H₅CH₂OH, and the direct overlap is lost.
+#Write two separate observations
+The orange colour of bromine water disappears. A **white precipitate** of 2,4,6-tribromophenol forms with sufficient bromine water. No added halogen carrier is needed. The OH remains attached and three ring H atoms are replaced.
+=C₆H₅OH + 3Br₂ → C₆H₂Br₃OH + 3HBr
+Number the carbon bearing OH as 1. The immediate neighbours are 2 and 6. The opposite carbon is 4. On your drawing, follow the six ring edges with a pencil and count how many hydrogens remain attached to the ring. You should find two. A third H belongs to oxygen.
+#Move to a substituted ring
+A prediction based on activated positions needs one more check. Is a hydrogen actually present at each of those sites? Use the conditions and any selectivity rule supplied. Multiple substituents can compete, so numbers alone do not determine every product.
+!In a model reaction of 4-methylphenol, bromine water replaces every available ring H at positions 2, 4 and 6 relative to OH and no others. Draw the main product and work out the molar ratio.
+>Put OH at carbon 1 and CH₃ opposite it. Position 4 has no ring H to replace. Do not remove an entire methyl group to make the picture look familiar.
+>Positions 2 and 6 each have H. Put a Br at both. Leave the methyl C–H bonds untouched.
+>Every substitution consumes one Br₂ and forms one HBr. Check that the product still has two ring H atoms.
+<Under the stated rule, 4-methylphenol gives 2,6-dibromo-4-methylphenol. One mole of substrate reacts with two moles of Br₂, producing two moles of HBr.
+:A05C1 A05N1 A05W1
+~An activating group is already present|Mark all activated positions, then cross out those without a replaceable H.
++The oxygen lone pair activates the ring. What happens to the availability of a nitrogen lone pair when it is attached in the same way?

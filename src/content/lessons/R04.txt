@@ -1,0 +1,24 @@
+@R04|Three signs, one cell|21|sign|W01|cell
+?Write copper on the left and zinc on the right. Under standard conditions, is the reaction written with reduction on the right favourable?|No, its standard e.m.f. is negative|Yes, any working cell gives a positive answer|The diagram now asks zinc ions to gain electrons. Zinc metal still supplies electrons when this pair discharges. You have changed the question on paper.
+#Read the direction before the numbers
+The Data Booklet lists **reductions**. In each line the reactant that accepts electrons is on the left. A more positive potential means a greater thermodynamic tendency for that reduction relative to the reference. Read the actual particles. In the Zn²⁺/Zn line, Zn is the reducing agent you can put in a beaker. Zn²⁺ cannot donate the two electrons in that line.
+=E°cell = E°(right) − E°(left)
+This expression assigns reduction to the right and oxidation to the left. For Cu on the left and Zn on the right it gives (−0.76) − (+0.34) = −1.10 V. So the written direction is unfavourable under standard conditions. Swapping the two values to make a positive answer would test the reverse reaction.
+#What a vertical line says
+=Pt(s) | H₂(g) | 2H⁺(aq) ‖ Cu²⁺(aq) | Cu(s)
+Walk from the outside to the middle on either side. The outer conductor provides electrical contact. One vertical line marks a phase boundary. The central double line marks the junction through the salt bridge. Species in the same aqueous phase share a comma. Two different charges do not make two phases.
+=Pt(s) | Fe²⁺(aq), Fe³⁺(aq) ‖ [MnO₄⁻(aq) + 8H⁺(aq)], [Mn²⁺(aq) + 4H₂O(l)] | Pt(s)
+You may meet a shorter phase list with water omitted as solvent. For a WCH15 answer, keep the mole ratios within each half-equation. Group species in the same solution with commas or group the two sides separately as above. Keep electrons in your equations and out of the cell diagram. The 8 records a ratio. It does not set the concentration of H⁺ to 8 mol dm⁻³.
+*October 2023 Q18(b)(ii) required mole ratios. Its scheme allowed omission of solvent water, while the examiner report advised showing it. The worked guide in Past papers shows the exact convention used there.
+#Now touch the leads
+The meter reports the potential at the red lead minus the potential at the black lead. Reverse the leads and only this reading changes sign. A high-resistance meter takes almost no current. Connect a load and the lower-potential member of the pair supplies electrons in the external circuit, wherever it sits on the bench.
+*Try all three changes in the lab. First reverse the leads. Then move the half-cells. Finally connect the load. Each time, name the metal that would lose mass.
+!Can acidified manganate(VII) oxidise Fe²⁺? Use E° values +1.51 V and +0.77 V respectively. Write the net equation.
+>The proposed oxidant must gain electrons. Put the MnO₄⁻ reduction on the right. The value for oxidation is subtracted as a listed reduction potential.
+>E°cell = (+1.51) − (+0.77) = +0.74 V. A potential measures energy per charge. Balancing five electrons changes the amount of charge and energy together.
+>MnO₄⁻ + 8H⁺ + 5e⁻ → Mn²⁺ + 4H₂O. Reverse the iron reduction and multiply by five. Only electrons occur on both sides.
+>Both sides now carry +17. If you cancelled the acid as well, the left would have +9 and there would be no source for the hydrogen atoms.
+<The positive E°cell of +0.74 V makes oxidation of Fe²⁺ feasible under standard conditions. MnO₄⁻ + 8H⁺ + 5Fe²⁺ → Mn²⁺ + 4H₂O + 5Fe³⁺.
+:R04C1 R04N1 R04W1
+~The question specifies a direction|Keep that direction even if the answer is negative.
++Next, leave the leads where they are and dilute just one solution. The standard values stay in the book. The reading need not stay on the meter.

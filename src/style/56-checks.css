@@ -1,0 +1,20 @@
+.spec-point .spec-row{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:.4em 1em;border-top:1px solid var(--rule);padding:.8em 0;align-items:baseline}
+.spec-row b,.spec-row .read-passage{grid-column:1}
+.spec-row b{grid-column:1/-1}
+.spec-row .read-passage{margin:0}
+.spec-row .spec-check-link{grid-column:2;grid-row:1;align-self:start;font-weight:600}
+.spec-row b~.spec-check-link{grid-row:2}
+.checkpoint,.passage-here{scroll-margin-top:16px;outline-offset:6px}
+.checkpoint .tag{color:var(--copper)}
+.check-example .read-passage{display:block;margin:.5em 0}
+.checkpoint textarea{margin-bottom:.45em}
+.checkpoint details{padding:.15em 0;margin:0}
+.checkpoint .check-evidence{border-top:1px solid var(--rule)}
+.check-tip{padding:.25em .9em;border-left:3px solid var(--copper);font-size:.96em}
+.passage-here{margin-top:1.85em;border-left:3px solid var(--accent);padding-left:1rem}
+.passage-here h2{margin-top:.25em}
+@media(max-width:580px){
+ .spec-point .spec-row{display:flex;flex-direction:column;align-items:flex-start}
+ .spec-row a{padding:.3em 0}
+}
+.checkpoint h3.check-prompt{font:600 1.03rem/1.55 var(--sans);margin:.5em 0 1.05em;letter-spacing:normal}

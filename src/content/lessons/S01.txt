@@ -1,0 +1,24 @@
+@S01|Who supplied the oxygen?|21|mass|W17|massPattern
+?A liquid containing C, H and O is burnt in excess oxygen. Can you count the oxygen atoms in the liquid by adding up all the oxygen in CO₂ and H₂O?|No. Some came from the oxygen supply|Yes. Conservation of atoms makes that total exact|Conservation applies to the whole reaction. There are two sources of oxygen. There is only one source of carbon and one of hydrogen, so count those first.
+#Follow atoms into measured products
+For complete combustion with quantitative collection, every mole of CO₂ accounts for one mole of C atoms. Every mole of H₂O accounts for **two** moles of H atoms. Multiply those amounts by their atomic masses to find the masses in the sample. Only for a compound known to contain C, H and O alone can you assign the remaining mass to oxygen.
+=n(C) = m(CO₂) / 44.0
+=n(H) = 2m(H₂O) / 18.0
+=m(O) = m(sample) − m(C) − m(H)
+If given percentages instead, imagine a 100 g sample. A percentage by mass becomes a mass in grams. Divide each by the relevant atomic mass before comparing numbers of atoms. You now have exactly the same decision as in combustion analysis.
+#When a half matters
+Your first target is the **empirical formula**, the simplest whole-number ratio of atoms. Divide by the smallest non-zero amount to get a ratio. For 1.00 to 2.50 to 1.00, multiply **every** number by two. Rounding 2.50 to 3 would throw away information. If a ratio is nowhere near a small fraction, check the measurements and assumptions before forcing whole numbers.
+The **molecular formula** gives the actual number of each type of atom in one molecule. It must be a whole-number multiple of the empirical formula. To find that multiplier, divide the molecular mass by the empirical formula mass.
+#Which peak belongs to the molecule?
+In **mass spectrometry** (MS), ions are separated according to their mass-to-charge ratio, m/z. In electron-impact ionisation the molecule loses an electron. Its singly charged molecular ion M⁺· can give the molecular mass for the selected isotopes. The dot represents an unpaired electron. In these examples use whole-number masses for the most abundant isotopes. A single charge then makes the numerical value of m/z equal to the nominal molecular mass. The tallest peak, the base peak, is assigned 100% relative abundance. It may be a fragment. A weak molecular ion, an M+1 isotope peak or a missing parent ion makes ‘take the tallest’ and ‘take the last’ unreliable.
+Read the spectrum at the start of the lesson. The assigned molecular ion is at 88. A small signal at 89 can arise when one ¹³C atom takes the place of ¹²C. The large peak at 43 belongs to a fragment.
+A fragment at m/z 43 might be CH₃CO⁺ or C₃H₇⁺ at nominal mass. Only a charged fragment is detected. Compare its formula with the molecular formula and other evidence. A pair of molecular-ion peaks two units apart in a roughly 3 to 1 ratio suggests one Cl atom. Roughly equal heights suggest one Br in this simple model.
+!Complete combustion of 0.880 g of a compound containing only C, H and O gives 1.760 g CO₂ and 0.720 g H₂O. The base peak is at m/z 43 and the singly charged molecular ion is identified at 88. Determine the molecular formula.
+>Start with the two products. n(C) = 1.760 / 44.0 = 0.0400 mol. n(H) = 2 × 0.720 / 18.0 = 0.0800 mol.
+>The C and H masses are 0.480 and 0.0800 g. The remaining 0.320 g gives 0.0200 mol O. The atom ratio is 2 to 4 to 1.
+>C₂H₄O has formula mass 44. Use the assigned molecular ion at 88. A molecular mass of 43 would be smaller than the empirical formula mass.
+>88 / 44 = 2. Multiply all three subscripts. Check that four carbons, eight hydrogens and two oxygens total 88.
+<The empirical formula is C₂H₄O. The identified molecular ion gives a multiplier of two, so the molecular formula is C₄H₈O₂. The peak at 43 is a fragment and does not fix the structure.
+:S01C1 S01N1 S01X1
+~Mass is missing after counting C and H|Assign the remainder to oxygen only if all other elements are excluded. Use M⁺· to scale the atom ratio.
++The formula C₄H₈O₂ leaves many arrangements open. What can a signal tell us about neighbours rather than totals?

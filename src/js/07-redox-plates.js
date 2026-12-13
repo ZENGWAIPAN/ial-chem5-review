@@ -1,0 +1,16 @@
+figures.measure=()=>[cellArt(cell('H','Fe')),'Fig. R03   Left, H₂ at 100 kPa and 1.00 mol dm⁻³ H⁺. Right, both iron ions at 1.00 mol dm⁻³. Both electrodes are Pt at 298 K. The red lead is on the right.'];
+figures.she=()=>{
+ const s='<path d="M145 142H355V290H145Z" fill="#d5ecf1"/>'+line('M145 112V290H355V112',ink,2.5)+line('M205 246V60H295V246M295 88H404','#80a3ab',6)+line('M250 20V174',ink,4)+'<rect x="225" y="172" width="50" height="62" fill="#334346"/>'+
+ Array.from({length:25},(_,i)=>circ(230+(i%5)*10,179+11*Math.floor(i/5),2,'#a7b7b1')).join('')+
+ [0,1,2,3].map(i=>circ(195-6*(i%2),244-i*22,4,'#fff','#486869')).join('')+txt(250,15,'To meter',15)+txt(412,72,'H₂ at 100 kPa',17,teal)+txt(339,108,'←',22,teal)+txt(104,78,'298 K',17,copper)+txt(245,273,'1.00 mol dm⁻³ H⁺',17)+line('M270 203L375 176',ink,1.3)+txt(379,173,'Pt black',17,ink,'start')+txt(379,195,'on Pt foil',16,ink,'start')+line('M86 180H178',ink,1.2)+txt(86,168,'Gas exits',16);
+ return [svg(500,307,'Standard hydrogen electrode. Gas inlet at 100 kPa, platinised platinum connected to a meter in 1.00 mol dm⁻³ H⁺ at 298 K.',s),'Fig. R02   Hydrogen meets the acidic solution at a conducting platinum surface. The second half-cell is needed for a reading.']
+};
+figures.barrier=()=>[svg(520,243,'The catalysed route has a lower activation barrier but the same start and finish.',line('M48 15V210H500')+line('M54 127H114C180 127 177 34 240 34S305 178 400 178H486',copper,3)+line('M114 127C173 127 191 95 239 95S333 178 400 178',teal,3,'stroke-dasharray="7 5"')+txt(60,23,'Enthalpy',16,ink,'start')+txt(392,233,'Reaction progress',16)+txt(82,117,'Reactants',13)+txt(441,168,'Products',13)+txt(317,70,'Lower barrier',15,teal,'start')+line('M310 70L259 95',teal,1.5)),'Fig. R05   Illustrative exothermic profile. The dashed route is catalysed. Standard potential alone cannot determine the height of the barrier or even the sign of ΔH.'];
+figures.split=()=>[svg(520,192,'Two copper(I) ions take opposite paths, one to metal and one to copper(II).',circ(81,85,41,'#f2d6c3')+circ(260,85,42,'#ece7c9')+circ(439,85,41,'#b2dee8')+txt(81,92,'Cu',22)+txt(260,92,'Cu⁺',22)+txt(439,92,'Cu²⁺',22)+txt(170,93,'←',34,teal)+txt(350,93,'→',34,teal)+txt(170,43,'Gains e⁻',17)+txt(350,43,'Loses e⁻',17)+txt(81,162,'0',18)+txt(260,162,'+1',18)+txt(439,162,'+2',18)),'Fig. R06   Oxidation numbers are shown below each species. Two ions of the same kind are needed.'];
+function fuelArt(alk){
+ let id='fuel'+ ++serial;
+ return svg(540,245,'Electrons pass from hydrogen through the load to oxygen. '+(alk?'OH⁻ travels towards hydrogen.':'H⁺ travels towards oxygen.'),marker(id,teal)+
+ '<rect x="153" y="92" width="234" height="126" fill="#dcece7"/>'+
+ line('M139 119V45H221l10-15 20 30 20-30 20 30 20-30 10 15H401V119',ink,3)+line('M139 96V215M401 96V215',ink,22)+txt(270,18,'Load',15)+ar('M158 32H205',id)+ar('M340 32H386',id)+txt(180,19,'e⁻',16,teal)+txt(361,19,'e⁻',16,teal)+txt(65,145,'H₂  →',24)+txt(479,145,'←  O₂',24)+txt(65,177,'Oxidation',15)+txt(478,177,'Reduction',15)+txt(270,133,alk?'OH⁻':'H⁺',23,teal)+ar(alk?'M359 152H187':'M182 152H353',id,teal,3)+txt(270,192,'Electrolyte',17)+txt(112,86,'−',26,copper,'middle',650)+txt(428,86,'+',26,teal,'middle',650))
+}
+figures.fuel=()=>[fuelArt(false),'Fig. R07   Acidic electrolyte. The signs refer to the electrodes during discharge.'];

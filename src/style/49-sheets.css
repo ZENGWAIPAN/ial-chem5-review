@@ -1,0 +1,17 @@
+.revision{margin-top:1.7rem}.revision .between{border-bottom:2px solid var(--accent);padding-bottom:.6em}
+.revision h1{font-size:2.55rem;margin:.5em 0}.revision h2{font-size:1.38rem;line-height:1.14;margin:0 0 .5em;text-wrap:pretty}
+.sheetLead,.sheetGrid{display:grid;grid-template-columns:1fr 1fr;gap:1.5rem}.sheetLead{align-items:center;margin-bottom:1.5rem}.sheetLead .plate{margin:0}.sheetGrid section{border-top:1px solid var(--edge);padding-top:.9rem}
+.sheetGrid h2 span{color:var(--copper);font:700 .76em var(--sans);margin-right:.25rem;vertical-align:.07em}
+.revision p{margin:0;font-size:.96rem;line-height:1.52}
+.sheetRecall{margin-top:1.6rem;padding:1rem 1.2rem;background:var(--wash);border-top:2px solid var(--accent)}.sheetRecall p+p{border-top:1px dashed var(--edge);margin-top:.6rem;padding-top:.6rem}
+@media screen and (max-width:730px){.sheetLead,.sheetGrid{display:block}.sheetLead .plate,.sheetGrid section{margin:1rem 0}.revision h1{font-size:2.12rem}}
+@media print{
+ .revision{margin:0}.revision .between{padding-bottom:1mm}.revision .tag{font-size:8.6pt}
+ .revision h1{margin:2.7mm 0 3mm}.revision h2{font-size:13.9pt;line-height:1.1;margin-bottom:1.7mm}
+ .revision p{font-size:11.65pt;line-height:1.42}
+ .sheetGrid,.sheetLead{gap:5.8mm 10mm}.sheetLead{margin-bottom:4mm}
+ .sheetGrid section{break-inside:avoid;padding-top:3mm}
+ .sheetLead .plate{margin:0;width:100%}.sheetLead .diagram{max-height:39mm}
+ .sheetRecall{background:transparent;margin-top:5mm;padding:3.5mm 0 0;break-inside:avoid}
+ .sheetRecall p+p{margin-top:1.7mm;padding-top:1.7mm}
+}

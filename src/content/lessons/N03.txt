@@ -1,0 +1,26 @@
+@N03|What has the lone pair bonded to?|22|pairs|W15 W10|amineRoles
+?A flask contains ethanoyl chloride and two equivalents of butylamine. Only one butyl group appears in the amide. Where can the second amine go?|Into a butylammonium salt|Into the carbonyl as a second butyl group|After substitution a proton needs an acceptor. A second molecule of amine can accept it. Count both nitrogen atoms in the products.
+#Keep a single label for the rest of the molecule
+Use R = CH₃CH₂CH₂CH₂– for butylamine and R = C₆H₅– for phenylamine. Both have N bonded to one organic group. For each reaction, trace the nitrogen lone pair to its partner.
+#A proton makes a salt
+=RNH₂ + H₂O ⇌ RNH₃⁺ + OH⁻
+=RNH₂ + HCl → RNH₃⁺Cl⁻
+The first equilibrium makes the solution alkaline. It lies further left for phenylamine than for butylamine at the same dissolved concentration. Hydrochloric acid supplies protons to form butylammonium chloride or phenylammonium chloride. Nitrogen now has four bonds and a positive charge. The chloride is a separate ion.
+#An electrophilic carbon gives two possibilities
+With a primary halogenoalkane such as bromoethane, the amine is a **nucleophile**. Its pair forms a bond to the carbon attached to Br. Br⁻ leaves. In an ethanolic mixture on heating, excess amine also helps remove a proton from the first ammonium product. Further substitution is possible.
+=CH₃CH₂Br + 2RNH₂ → CH₃CH₂NHR + RNH₃⁺Br⁻
+With ethanoyl chloride the electron-poor carbon is part of C=O. Addition followed by elimination gives an amide, usually readily at room temperature. Excess amine captures the acid. Using excess ammonia instead gives ethanamide and ammonium chloride.
+=CH₃COCl + 2RNH₂ → CH₃CONHR + RNH₃⁺Cl⁻
+=CH₃COCl + 2NH₃ → CH₃CONH₂ + NH₄Cl
+#A metal centre accepts the pair
+A neutral amine can donate a pair to copper(II). Butylamine can first act as a base and give a pale blue hydroxide precipitate. With excess amine a deep blue complex forms. The net exchange in the four-amine model is
+=[Cu(H₂O)₆]²⁺ + 4RNH₂ ⇌ [Cu(RNH₂)₄(H₂O)₂]²⁺ + 4H₂O
+Phenylamine can also bind through N. Its lower water solubility and less available lone pair make it unsafe to transfer every butylamine observation to a phenylamine mixture. Use the coordination stated in the question. A protonated amine has no available lone pair.
+!Two colourless organic products contain phenyl and a newly added two-carbon group. One came from CH₃CH₂Br and the other from CH₃COCl, each with excess phenylamine. Identify them and explain which N is less basic.
+>Write Ph for C₆H₅. In both cases keep Ph–N and replace one N–H by a bond to the electrophilic carbon. Keep a carbonyl only when the reagent contains one.
+>Write PhNHCH₂CH₃ and PhNHCOCH₃. In both equations a second PhNH₂ can form PhNH₃⁺ with the appropriate counter-ion.
+>Both N atoms are attached to phenyl. Only the amide N is bonded directly to a carbonyl carbon. Its lone pair is strongly delocalised towards C=O.
+<CH₃CH₂Br gives N-ethylphenylamine and CH₃COCl gives N-phenylethanamide. The amide nitrogen is less basic because its lone pair is delocalised into the carbonyl system.
+:N03C1 N03N1 N03W1
+~A primary amine meets a new partner|Identify H⁺, an electrophilic carbon or a metal ion. Account for the second amine if acid is formed.
++If halogenoalkanes react again with the product amine, how can we favour making a primary amine in the first place?

@@ -1,0 +1,30 @@
+@N06|Zero charge, or no charges?|23|stereo|W15 W16|polarimeter
+?A glycine particle has no net charge in a particular solution. Does it have to be H₂NCH₂COOH?|No. Opposite local charges can cancel|Yes. A zero total means every group is uncharged|Count +1 on NH₃⁺ and −1 on COO⁻. The total is zero, although the particle contains two charged groups. This is a zwitterion.
+#Remove one proton at a time
+Find COOH first. The carbon next to it is the **α-carbon**. In an α-amino acid it carries the amino group. Start with the positive ion in strongly acidic solution. As pH rises, COOH loses a proton first. At higher pH NH₃⁺ loses another. Use a side chain R with no additional ionising group.
+%Region|Predominant form in the simple model|Net charge
+%Strongly acidic|H₃N⁺–CH(R)–COOH|+1
+%Near neutral pH for glycine or alanine|H₃N⁺–CH(R)–COO⁻|0
+%Strongly alkaline|H₂N–CH(R)–COO⁻|−1
+Look at the middle row. Cover the COO⁻ end and you can still see a positive charge. Uncover it and the charges balance. A particle like this, with a positive and a negative group but no overall charge, is a **zwitterion**. Zero net charge does not mean the groups have both lost their charges.
+Compare portions of amino acid solution with water controls as measured amounts of dilute acid or alkali are added. A pH probe shows smaller changes where the amino acid takes up added H⁺ or neutralises OH⁻. COO⁻ accepts H⁺. NH₃⁺ supplies H⁺ to OH⁻, forming water. This tests acid and base behaviour. Exact proportions require equilibrium data.
+#Turn the analyser
+In glycine R is H, so the α-carbon has two identical H atoms. In alanine R is CH₃. Its α-carbon has four different groups. It is a **chiral centre**. The two mirror images of alanine cannot be superimposed. The two molecules are called **enantiomers**.
+^mirrorAla
+Imagine replacing the CH₃ on each drawing by H. The two lower groups would then be identical. Turning one glycine molecule would let you match it with the other. That small change removes the chiral centre.
+Look back at the instrument at the start of this lesson. Use **monochromatic light**, light of one wavelength. The polariser restricts the light’s electric field to one plane. An optically active solution rotates that plane. The second filter is the analyser.
+First fill the tube with the solvent alone. This is the blank. Note the analyser angle at which the field is darkest. Now put the sample solution in a tube of the same length. Keep the wavelength and temperature fixed. Turn the analyser back to the darkest position. Record the size and direction of the turn from the blank reading.
+At equal concentrations under the same conditions, pure enantiomers give rotations of equal size in opposite directions. Glycine gives no rotation. An equal mixture of the two alanine enantiomers, a **racemic mixture**, also gives zero because their effects cancel. A zero reading alone cannot establish that a molecule is achiral.
+#Join two different amino acids
+For the condensation drawing use the neutral formulae. Remove OH from one COOH and H from the other NH₂. Link the carbonyl carbon to N. The new C–N single bond in –C(=O)–NH– is the **peptide bond**. A repeated sequence gives a polypeptide. This accounts for atoms, without implying that a cold aqueous mixture spontaneously gives a protein.
+=H₂NCH₂COOH + H₂NCH(CH₃)COOH → H₂NCH₂CONHCH(CH₃)COOH + H₂O
+^neutralPair
+In a school investigation a biuret test can compare a solution containing many peptide bonds with free amino acids. A violet copper complex in alkaline conditions supports the presence of multiple peptide bonds. For a fair comparison use matched sample volumes, the same reagent and a known polypeptide as a positive control. Free amino acids do not give the violet colour. A single peptide bond in a dipeptide is insufficient for the usual positive test.
+!A tube labelled ‘alanine’ gives no rotation. Suggest a composition consistent with that label. Show how this amino acid would form the dipeptide Ala–Gly and find its charge in excess acid.
+>Check the α-carbon. Alanine is chiral. Equal amounts of opposite enantiomers give cancelling rotations. Test the instrument with the solvent alone and a solution known to rotate the plane of polarisation.
+>Write alanine at the free amino end. Join its COOH to the N of glycine and remove H₂O. Putting glycine first would give a different molecule.
+>In strong acid protonate the terminal amino group and keep terminal COOH. The peptide nitrogen is an amide and is treated as neutral here.
+<A racemic sample of alanine is consistent with zero rotation. Ala–Gly is H₂NCH(CH₃)CONHCH₂COOH. In acid H₃N⁺CH(CH₃)CONHCH₂COOH has net charge +1.
+:N06C1 N06N1 N06W1
+~A polarimeter reads zero|Test both explanations, achiral molecules and cancellation by a racemate. Check the blank too.
++Write another peptide bond after the first. Which atoms are now part of a chain, and which ones hang from it?

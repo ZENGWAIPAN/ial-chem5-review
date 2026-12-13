@@ -1,0 +1,35 @@
+svg.inspectable{cursor:zoom-in}
+button.diagram-open{font-weight:600;padding:.35rem .55rem;white-space:nowrap;float:none;margin:.28em auto .65em;display:flex}
+figcaption .diagram-open{float:right;margin:-.36em 0 .1em .7em}
+figcaption:has(.diagram-open){display:flow-root}
+dialog:has(#detail-frame){width:min(98vw,1160px);max-width:98vw;max-height:98dvh;padding:.65rem clamp(.62rem,2vw,1.3rem);overflow-x:hidden}
+dialog:has(#detail-frame) h2{margin:.35em 0;font-size:1.36rem}
+dialog:has(#detail-frame) .caption{margin:.4em auto .25em;text-align:center;font-size:.81rem}
+#detail-frame{width:100%;height:clamp(122px,calc(96dvh - 176px),740px);border-block:1px solid var(--rule);background:var(--paper);touch-action:none;user-select:none;overscroll-behavior:contain}
+#detail-frame:focus-visible{outline-offset:-2px;outline-width:2px}
+#detail-frame[data-large=yes]{cursor:grab}
+#detail-frame[data-large=yes]:active{cursor:grabbing}
+#detail-frame .detail-canvas{display:block;width:100%;height:100%;overflow:hidden;font-family:var(--sans);pointer-events:none}
+.view-strip,.view-strip>div{display:flex;align-items:center;justify-content:center;gap:.23rem}
+.view-strip{gap:.4rem 1.1rem;flex-wrap:wrap;margin-top:.7rem}
+.view-strip button{min-width:44px;min-height:44px;font:600 1.04rem/1 var(--sans);padding:.32em .4em}
+.view-strip button[aria-disabled=true]{color:var(--muted);background:var(--faint);border-color:transparent;cursor:default}
+#detail-scale{font-size:.9rem;width:3.65em;text-align:center}
+@media(max-width:650px){
+ #detail-frame{height:clamp(146px,calc(96dvh - 262px),560px)}
+ .view-strip{gap:.45rem .6rem}
+ .view-strip button{font-size:1rem}
+}
+@media(max-width:360px){.view-strip{gap:.4rem .3rem}.view-strip>div{gap:.12rem}.view-strip button{min-width:42px}}
+@media print{.diagram-open{display:none!important}}
+button.diagram-open{-webkit-tap-highlight-color:transparent}
+button.diagram-open:active{background:var(--wash)}
+.heroart .between{gap:.3rem;padding-bottom:.35rem;margin-top:-.4rem}
+.heroart .instrument-state{margin-left:auto}
+.heroart button.diagram-open{margin:0 -.35rem 0 0;color:var(--accent);padding:0}
+@media(max-width:385px){.topbar .book{width:44px}.heroart .between{font-size:.74rem}}
+.view-step{display:flex;flex-shrink:0;gap:.28rem}
+.view-step button{font-size:1.7rem;line-height:1;width:44px;height:44px;padding:0}
+#detail-frame .pin circle{pointer-events:none}
+#detail-frame .pin.recorded circle{stroke:var(--accent);stroke-width:2.5;stroke-dasharray:none;fill:#00847316}
+@media(max-width:390px){dialog:has(.view-step) .between{gap:.3rem}dialog:has(.view-step) h2{font-size:1.15rem}}

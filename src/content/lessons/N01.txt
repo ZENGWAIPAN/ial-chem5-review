@@ -1,0 +1,23 @@
+@N01|Which carbon belongs to the name?|17|groups|W15|names
+?CH₃CONHCH₃ has three carbons. Is the parent amide propanamide?|No. One methyl group is attached to N|Yes. Count all three carbons in a single chain|Start at the carbonyl carbon and follow C–C bonds. You reach one further carbon. The other methyl group is across a nitrogen and needs the locant N.
+#Read the bond next to N
+The letters NH₂ can be misleading. In CH₃CH₂NH₂, nitrogen is attached to an alkyl group. It is an **amine**. In CH₃CONH₂ the same letters follow a carbonyl carbon, making an **amide**. In H₂NCH₂COOH the two groups are on different carbons. That molecule is an **amino acid**.
+%Structure|Name|Decision
+%CH₃CH₂CH₂CH₂NH₂|Butan-1-amine, also called butylamine here|Number from the end giving NH₂ the lower number.
+%CH₃CH(NH₂)CH₃|Propan-2-amine|N is bonded to one carbon. This is a primary amine even though the middle carbon has two carbon neighbours.
+%CH₃CONH₂|Ethanamide|The carbon of C=O is part of the parent.
+%CH₃CON(CH₃)₂|N,N-dimethylethanamide|Both methyl substituents are on N. No N–H bond remains.
+%CH₃CH(NH₂)COOH|2-Aminopropanoic acid, alanine|The acid carbon is carbon 1. Amino gives the other group and its position.
+#Switch representations
+In a **displayed formula** show every atom and bond. In a **structural formula** such as CH₃CH(NH₂)COOH, brackets locate a branch. A **skeletal formula** hides ordinary carbon labels and hydrogens attached to carbon. An unlabelled end or corner is a carbon. Write heteroatoms such as O and N, including any H attached to them.
+*If a line ends at NH₂, that endpoint is nitrogen. Adding an invisible carbon there makes the chain one atom too long. If you turn a structure round, write H₂N– on the left so the bond leaves N.
+#A valency check that catches naming errors
+For an uncharged amine or amide here, expect three bonds at N and a lone pair. A neutral carbon needs four bonds, counting a double bond twice. Add up the missing hydrogens after every conversion. A neutral amino acid drawing is useful for naming. In water we will need its ionic forms.
+!Someone has named this structure N,N-diethylethanamide. The molecular formula matches. Is the name right?
+>Put your pencil on the carbonyl carbon. Follow the carbon chain to the left. The bend and the free end give you two more carbons. That makes the parent propanamide.
+>Now start again at N. The line downwards gives a methyl group. The bend and free end on the right give an ethyl group. There are three bonds to N already, so there is no N–H bond.
+>List the two substituents in alphabetical order, with N before each. Compare CH₃CH₂CON(CH₃)CH₂CH₃ with CH₃CON(CH₂CH₃)₂. Both sum to C₆H₁₃NO, but moving a carbon across N has changed the connections.
+<The structure is N-ethyl-N-methylpropanamide, CH₃CH₂CON(CH₃)CH₂CH₃. The suggested name puts two ethyl groups on nitrogen and gives the parent amide only two carbons.
+:N01C1 N01W1 N01X1
+~NH₂ appears in a structure|Inspect the atom bonded directly to N. Keep C=O inside the parent chain for an amide.
++Now put a lone pair above each nitrogen. Which one can accept a proton most readily?

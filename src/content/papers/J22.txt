@@ -1,0 +1,72 @@
+@P26|A|R10|16.16|Calculate|One volume from two readings|I used one reading for a delivered volume|A single word in the stem decides which absolute uncertainty belongs in the calculation.|13a|1
+!Box **each** beside the instrument uncertainty. Write titre = final reading − initial reading. How many opportunities for a reading error are there?
+?Use both absolute reading uncertainties and divide by the fractional uncertainty.|Use one reading uncertainty because the question asks for one titre.|The two readings can differ from the true readings in opposite directions, making the worst-case error in their difference larger.
+:Write how a titre is measured.|For an upper bound, add the two absolute uncertainties.|Express the given percentage as a fraction and rearrange fraction = absolute uncertainty / titre.
+>A amounts to dividing 0.32 by 0.05. It treats the percentage as a volume and loses the second reading. B is close to 0.05 / 0.0032, a plausible value for just one reading.
+>For C the maximum absolute uncertainty is 0.05 + 0.05 = 0.10 cm³. So the titre is 0.10 / 0.0032 = 31.25 cm³.
+>D is numerically close. But multiplying 0.32 by 100 cannot supply a volume. Checking 0.10 / 32.00 × 100 gives 0.3125%, which rounds to 0.31%.
+<C. Two readings give ±0.10 cm³, so 0.10 × 100 / 0.32 = 31.25 cm³.
+=Select C.
++The paper awards the single mark for the choice. The calculation is a quick way to reject the two nearby volumes.
+~Calculate|A digital dispenser reports the volume delivered directly, with an absolute uncertainty of ±0.06 cm³ per delivery. An analyst wants at most 0.25% for this contribution. Find the smallest single delivery. Would two separate 12.0 cm³ deliveries meet the same limit using maximum uncertainties?|The display already reports the difference. Count separate operations, then add their absolute limits.
+}A single delivery must be at least 0.06 / 0.0025 = 24.0 cm³. Two deliveries give a total uncertainty of ±0.12 cm³ in 24.0 cm³, or 0.50%, so they fail the limit.
+#Use one ±0.06 cm³ for the single delivery.|Find the minimum of 24.0 cm³.|Combine both separate limits and compare 0.50% with the target.
+$Every delivery needs two readings, so the minimum is 48 cm³.|The instrument reports the delivered volume directly with its uncertainty.|The inequality 100 × 0.06 / V ≤ 0.25 is equivalent.
+/I doubled an uncertainty already quoted per delivery|Read the noun after the uncertainty.|How many independent deliveries does each plan require?
+
+@P27|B|A04|18.5 18.4(v)|Justify|An arrow can be wrong in two ways|I named the wrong arrow without explaining electron movement|A small change at the tip changes the number of electrons shown.
+-On page 14 inspect the proposed mechanism below the synthesis. The written justification continues on page 15.
+!Distinguish **circle** from **justify**. Look at the tail, the point and the number of barbs of each arrow. Make two precise marks on the diagram before starting the second part.
+?Check the source of the first pair and the number of electrons returned to the ring.|Circle the positively charged methyl species and the broken ring, since these look unstable.|A mechanism can contain short-lived species. The question is whether the arrows account for the pairs moving between them.
+:Which part has electrons available before the first bond forms?|A full curly head represents two electrons. How many does a fish-hook represent?|Explain what supplies the two electrons for each movement and what each pair achieves.
+>Circle the arrow that points from the methyl cation to the ring. Reverse it. The electron-rich π system supplies a pair to the electron-deficient carbon, forming the C–C bond.
+>Circle the half-headed arrow from the C–H bond. Its tail is in a sensible place, but it must have a full head. Both electrons return to the ring as H⁺ leaves, restoring delocalisation.
+>Check the corrected drawing below against the two specific pieces of the original. Circling all the structures makes it hard to tell which features you meant.
+<Reverse the first arrow because the ring supplies the electron pair and CH₃⁺ accepts it. Use a full curly arrow from the C–H bond back into the ring because both electrons are needed to restore delocalisation.
+^methylation
+=Circle the reversed first arrow.|Circle the single-electron arrow in the intermediate.|Reverse the first arrow and justify the electron source or acceptor.|Correct the arrowhead and justify movement of two electrons.
++For (ii), if neither justified correction earns credit, two correct changes without justification can together earn one mark. Count that once in place of the two justification marks. An accurate drawing helps but the question also asks why.
+*The report notes that the half-arrow was easy to overlook and that identifying faults alone often replaced justification.
+~Justify|Inspect the two stages proposed for ethylation of benzene. The formal electrophile is CH₃–CH₂⁺. Identify and justify two corrections to the drawing. Then show the electron movement needed to finish the substitution and name the product.|This time the arrow direction and number of barbs look plausible. Check the carbon at the tip and the bonding in the intermediate.|ethylErrors
+}Point the first arrow at CH₂⁺. That carbon accepts the pair. CH₃ already has four bonds. Replace the circle by an interrupted arc with the gap facing the carbon bearing H and CH₂CH₃. Its four σ bonds prevent continuous p overlap. Return the C–H pair to the ring as H⁺ leaves, giving ethylbenzene.
+#Redirect the arrow to CH₂⁺ and justify using charge or valency.|Break the circle at the tetrahedral carbon and explain the loss of continuous p overlap.|Use a full curly arrow from C–H to the ring, releasing H⁺.|Identify ethylbenzene.
+$Point the first arrow halfway along the C–C bond because the whole species is positive.|The end of the arrow specifies which atom will form a new bond. An additional bond to CH₃ would require five bonds to that carbon.|A reversed drawing of the ethyl group counts if the actual bond goes to CH₂ and the arrow ends there.
+/I accepted any carbon in a positive electrophile|Count the bonds to each carbon of the supplied cation.|Which carbon in the ring can no longer contribute a p orbital to the continuous system?
+&ethylation
+
+@P28|B|M08|17.22 17.23 17.10|Compare|When ammonia changes its job|I described the blue solution but left the other tube behind|The comparison needs a partner for each observation, including a tube that stops changing.||3
+-Use the full instruction on page 18. The following page is additional writing space.
+!Write **a little** and **excess** as two headings. Put the two reagents side by side under each. The first sentence can compare both at once.
+?Start with the shared green precipitate, then contrast the tubes in excess.|Explain all the ammonia chemistry and add that sodium hydroxide is also a base.|A description of one tube does not establish the difference. Say what remains when excess sodium hydroxide is added.
+:Which observation do the reagents share?|Write a coordinated water becoming coordinated OH⁻. Where does the removed proton go in each tube?|At high ammonia concentration try N donors in place of the O donors and check the complex charge.
+>Both bases remove protons from water ligands, leaving a neutral green solid. With hydroxide, [Ni(H₂O)₆]²⁺ + 2OH⁻ → [Ni(H₂O)₄(OH)₂] + 2H₂O.
+>Ammonia initially accepts protons. [Ni(H₂O)₆]²⁺ + 2NH₃ → [Ni(H₂O)₄(OH)₂] + 2NH₄⁺. Write (OH)₂ carefully. OH₂ would describe water.
+>The green solid remains in excess NaOH. In excess NH₃ it dissolves to give a blue solution. Ammonia now acts as a ligand. The overall exchange from the original solution is [Ni(H₂O)₆]²⁺ + 6NH₃ ⇌ [Ni(NH₃)₆]²⁺ + 6H₂O.
+<Both give a green precipitate by deprotonation. [Ni(H₂O)₆]²⁺ + 2OH⁻ → [Ni(H₂O)₄(OH)₂] + 2H₂O. [Ni(H₂O)₆]²⁺ + 2NH₃ → [Ni(H₂O)₄(OH)₂] + 2NH₄⁺. The precipitate remains in excess NaOH but dissolves in excess NH₃ to give a blue solution by ligand exchange. Overall, [Ni(H₂O)₆]²⁺ + 6NH₃ ⇌ [Ni(NH₃)₆]²⁺ + 6H₂O.
+=Give the initial green precipitate for both.|Give an accepted initial formation equation.|Identify deprotonation or an acid–base process.|Contrast the blue solution in excess ammonia with persistence of the solid in excess NaOH.|Give an accepted equation for the ammine formation.|Identify ligand exchange with excess ammonia.
++The initial equation can use the hydrated complex or the appropriate simplified hydroxide form. Writing both routes makes the comparison clear. Describe the final solution as blue for this paper. The scheme accepts the overall exchange from the hydrated ion or a balanced equation from the solid. The usual guide is 5–6, 3–4 or 0–2 ideas for 2, 1 or 0 reasoning marks. Judge whether the comparison makes chemical sense throughout. This scheme gives a guide to the usual scores, without a separate fixed penalty for a chemical slip.
+*The report highlights missing comparisons with excess NaOH and brackets that turn hydroxide ligands back into water on paper.
+%star|The green solid dissolves to give a blue solution. Ammonia is a ligand.|Add that both bases first deprotonate coordinated water. Contrast persistence in excess NaOH with dissolution by ligand exchange in excess ammonia, then put each equation beside the change it accounts for.
+~Deduce|A colourless solution contains either Zn²⁺ or Al³⁺. A little NaOH gives a white solid which dissolves in excess. Explain why this is inconclusive. Predict the result of adding aqueous ammonia in stages to a fresh portion in each case. Write an equation for the zinc precipitate dissolving in ammonia.|Both white solids now dissolve in excess hydroxide. One different ligand can separate the possibilities.
+}Both hydroxides are amphoteric and dissolve in excess NaOH. A little ammonia precipitates white hydroxides in both samples. The aluminium solid remains in excess NH₃. The zinc solid dissolves to give a colourless solution. Zn(OH)₂ + 4NH₃ ⇌ [Zn(NH₃)₄]²⁺ + 2OH⁻.
+#Explain the shared amphoteric behaviour.|Predict both initial white solids.|Contrast persistence with dissolution and give the final zinc solution colour.|Balance the zinc exchange with charge conserved.
+$The solid dissolves so it must be zinc.|Aluminium also forms a soluble hydroxo complex. Try excess ammonia on a fresh portion.|An equation starting from a hydrated zinc hydroxide is valid if the water is balanced.
+/I treated a shared amphoteric result as unique evidence|Keep both candidates until an observation differs.|Compare their responses to excess ammonia.
+
+@P29|C|R05|16.12 16.10 16.13|Explain|The less favourable step happens first|I changed the sign to fit the observation|The experiment appears to contradict both predictions. A different limitation matters at each stage.||3
+-Read the copper chemistry in (a) on page 27, then use the table on page 28. No alloy calculation is needed for this task.
+!Mark **both thermodynamic and kinetic**. Write the two reductions in the order specified even though one standard value will come out negative.
+?Keep the donor fixed and test both standard predictions against the observations.|Write positive differences for both stages, then attribute everything to activation energy.|Choosing signs to fit the observations loses the puzzle. You need to decide which non-standard conditions could alter a thermodynamic prediction and which barrier could slow a favourable process.
+:Which species supplies electrons in both comparisons?|Subtract the same donor potential from each copper value, keeping the given direction.|Compare the size of the first difference with zero. Then ask what a positive second difference cannot tell you about the rate.
+>For Cu²⁺ → Cu⁺, E°cell = 0.15 − 0.17 = −0.02 V. For Cu⁺ → Cu, E°cell = 0.52 − 0.17 = +0.35 V. The standard predictions are the reverse of the observed sequence.
+>The first difference is tiny. The actual concentrations need not be standard. Low initial Cu⁺ relative to Cu²⁺, for example, can favour production of Cu⁺. You can explain the possibility without claiming a measured concentration.
+>For the second step a favourable standard value says nothing about the time needed. A high activation energy could make the change too slow to observe. This is the kinetic explanation sought in this part.
+<With HSO₃⁻ as donor the standard differences are −0.02 V for Cu²⁺ to Cu⁺ and +0.35 V for Cu⁺ to Cu. The first is so close to zero that non-standard concentrations can make reduction feasible. The second is thermodynamically favourable under standard conditions but may be kinetically hindered by a high activation energy.
+=Give both standard predictions or the two correct signed differences.|Explain the first observation through non-standard conditions and the closeness of the potentials.|Explain the second observation through a kinetic barrier or very slow reaction.
++The two standard predictions share one mark. A statement that conditions differ needs the small gap. A sign change alone cannot explain the second observation in the requested kinetic terms.
+*The report identifies reversed signs for both differences as a frequent obstacle to interpreting the results.
+~Assess|At the concentrations used, a cell gives +0.08 V in the direction X + Y → products, although E°cell is −0.01 V. No appreciable change is seen in a minute. A catalyst then produces a rapid change. Assess the assertion that the catalyst made the reaction feasible and increased K.|An actual potential is now available. The catalyst gives evidence about a barrier while temperature stays constant.
+}At these concentrations the measured positive voltage already favours the forward reaction. Non-standard composition can reverse a small standard prediction. The catalyst offers a lower activation energy pathway and increases rate. At fixed temperature it changes neither K nor the equilibrium position.
+#Interpret the measured positive potential before catalysis.|Reconcile the two signs using the different concentrations.|Connect a lower activation energy to faster reaction.|Keep K and equilibrium position unchanged at fixed temperature.
+$The catalyst raised the voltage from −0.01 V to +0.08 V.|One reading is standard and the other was measured before adding the catalyst.|A valid reaction quotient argument also explains the different signs.
+/I credited a catalyst with changing equilibrium|When was the positive voltage measured?|Separate the effects of composition from the kinetic role of the catalyst.

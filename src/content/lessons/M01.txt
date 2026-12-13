@@ -1,0 +1,24 @@
+@M01|Which ion decides whether a metal qualifies?|18|config|W09|orbital
+?A copper atom has a full 3d subshell. Does that exclude copper from the transition metals?|No. Look at Cu²⁺ as well|Yes. A 3d¹⁰ atom can never qualify|A transition metal must form at least one stable ion with an incompletely filled d subshell. Cu²⁺ has 3d⁹. One example is enough.
+#Location and behaviour answer different questions
+The d block is a region of the periodic table. For a **transition metal**, look for a d-block element forming at least one stable ion with a partly filled d subshell. Sc³⁺ has 3d⁰ and Zn²⁺ has 3d¹⁰. In the usual chemistry of this period neither element meets the definition. Cu⁺ is also d¹⁰, but Cu²⁺ settles the case for copper.
+#Build the neutral atom first
+Argon accounts for 18 electrons. The remainder occupy 3d and 4s. For most neutral atoms in this row put two in 4s. Keep chromium and copper as the two important exceptions. The energies are close enough that a fixed filling order is too crude.
+%Atom|Z|Beyond [Ar]|Atom|Z|Beyond [Ar]
+%Sc|21|3d¹ 4s²|Fe|26|3d⁶ 4s²
+%Ti|22|3d² 4s²|Co|27|3d⁷ 4s²
+%V|23|3d³ 4s²|Ni|28|3d⁸ 4s²
+%Cr|24|3d⁵ 4s¹|Cu|29|3d¹⁰ 4s¹
+%Mn|25|3d⁵ 4s²|Zn|30|3d¹⁰ 4s²
+#For a cation remove occupied 4s electrons first
+The orbital energies change with occupancy and ionisation. In these atoms, removing 4s electrons before 3d gives the familiar ions. Check the electron total against Z minus the positive charge. A lost electron and an empty orbital are different things.
+=Fe  [Ar] 3d⁶ 4s²   →   Fe²⁺  [Ar] 3d⁶   →   Fe³⁺  [Ar] 3d⁵
+Because the 3d and 4s energies are close, different numbers of electrons can participate in bonding or be removed. Other energy changes, such as hydration, help determine which oxidation states are stable in a particular environment. A d count alone cannot settle that question.
+!Chromium has atomic number 24. A student writes Cr³⁺ as [Ar] 3d¹ 4s². The total is correct. Find the first incorrect decision.
+>Recover the atom. Six electrons follow argon, with 3d⁵ 4s¹ in neutral Cr.
+>The first electron leaves 4s. Two more must come from 3d to make the 3+ charge. Write [Ar] 3d³.
+>The proposed answer passes a count of electrons but leaves 4s occupied. Always check both the number and the subshell.
+<Cr³⁺ is [Ar] 3d³. The 4s electron is removed before two 3d electrons. This stable d³ ion establishes chromium as a transition metal.
+:M01C1 M01N1 M01W1
+~A d-block atom becomes a cation|Remove occupied 4s electrons before counting the remaining 3d electrons.
++An ion in water is surrounded by particles. To describe the arrangement, start by locating the atom that supplies each bond.

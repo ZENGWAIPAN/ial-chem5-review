@@ -1,0 +1,20 @@
+19.1|N01.2|N01W1|Read each line that ends at N from the other end. If you inserted a carbon just before the N label, count the carbons again.
+19.2(i)|N03.2|W15|A proton has changed hands. Look for the species left from water and check that the charges still total zero.
+19.2(ii)|N03.2|N03W2|A chloride ion balances charge in a salt. It does not need another covalent bond to nitrogen.
+19.2(iii)|N03.3|N03W1|Follow the carbon that originally held Br. Then account for the proton that must leave N to give a neutral secondary amine.
+19.2(iv)|N03.3|N03N1|Keep the C=O group on the page. The first amine supplies the product nitrogen. Another molecule can take up H⁺.
+19.2(v)|N03.4|N03W2|Count four amine donors and the remaining O donors separately. A neutral amine changes the ligand set without changing the charge of the ion.
+19.3|N02.2|W15|A nitrogen lone pair can explain how an amine bonds to H⁺ or interacts with water. The rest of the molecule matters in both comparisons.
+19.4(i)|N04.1|W18|Ask what the freshly formed amine could do if it met more halogenoalkane. That competing reaction explains the choice of excess reagent.
+19.4(ii)|N04.2|N04W1|Mark the nitrile carbon before counting. The reduction changes its bonds and adds hydrogen. It contributes no further carbon.
+19.5|N04.3|N04X1|At the end of the reflux the nitrogen is in an acidic mixture. Count its bonds before deciding whether you have the free amine.
+19.6|N05.1|P31|Label the two nitrogen atoms before drawing either ring. The outer diazonium nitrogen forms the second ring–nitrogen bond.
+19.7|N03.3|N03C2|Locate the carbonyl before replacing Cl. Then count the N–H bonds in the amide and separately in the salt.
+19.8(i)|N07.2|W16|Trace the backbone through the amide. If you can follow only C–C bonds from one end to the other, the amide you see may be a side group.
+19.8(ii)|N07.1|W16|Put a finger on each carbon of the original C=C bond. Both need continuation bonds. The side group stays on its original carbon.
+19.9|N07.3|N07W1|Make the join between the repeats visible. Both outer ends must have a bond ready to continue into another repeat.
+19.10|N07.4|P24|Label the two partners in each hydrogen bond. A bond between chains resists separation. A bond to water can favour mixing.
+19.11(i)|N06.1|W15|Give the charges on the groups before adding them. A zero total can hide two charged ends.
+19.11(ii)|N06.2|N06W1|A blank sets the reference reading. It cannot tell you whether a sample has no chiral centre or contains cancelling enantiomers.
+19.11(iii)|N06.3|W16|Read from the free amino end. Exchanging the order of residues changes the molecule, even though the same atoms are present.
+19.12|N08.1|CP15|Try to predict the result for the rival candidate before choosing your test. A shared result cannot settle the choice.

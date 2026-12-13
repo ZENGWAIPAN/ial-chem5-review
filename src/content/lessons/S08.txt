@@ -1,0 +1,23 @@
+@S08|How much aspirin, and how pure?|22|mass|W19|aspirin|16
+?The mass falls from 2.64 g to 1.91 g after recrystallisation. Does this show that 0.73 g of impurity was removed?|No. Product can remain in the mother liquor too|Yes. Every gram lost must have been impurity|The balance cannot distinguish aspirin from solvent, unreacted starting material or a soluble impurity. Use a second type of measurement.
+#Keep one OH and change the other
+2-Hydroxybenzoic acid, also called salicylic acid, has a phenolic OH and a COOH group on adjacent ring carbons. In aspirin the oxygen of the phenolic group has acquired CH₃CO–. The carboxylic acid remains. The new ester belongs to 2-(ethanoyloxy)benzoic acid.
+=HOC₆H₄COOH + (CH₃CO)₂O → CH₃COOC₆H₄COOH + CH₃COOH
+Ethanoic anhydride transfers one ethanoyl group per molecule. The other part becomes ethanoic acid. A suitable acid catalyst and controlled warming help the acylation. Water too early hydrolyses the anhydride. In the supervised preparation, controlled addition of water after reaction can consume residual anhydride. Cooling reduces aspirin’s solubility and helps crystals separate.
+#Weigh a defensible sample
+Collect crude crystals, then recrystallise using minimum hot solvent as specified. Ethanol is volatile and flammable, so the school method uses controlled heating away from flames. Cool, filter by suction, rinse sparingly with cold solvent and dry. Prolonged heating in water can hydrolyse the ester. A carbonate wash can remove aspirin itself because it still has COOH.
+#Ask three different questions
+%Quantity|Calculation or observation|What it tells you
+%Percentage yield|Dry mass obtained divided by theoretical mass, times 100|Recovery relative to the limiting reagent, assuming purity
+%Atom economy|Stoichiometric mass of desired product divided by total stoichiometric reactant mass, times 100|How much of a balanced reaction’s input mass belongs in the target
+%Melting range|First liquid to disappearance of the last crystal|Evidence about purity and identity when compared with a suitable reference
+A coloured complex with iron(III) can indicate residual salicylic acid because its phenolic group remains free. Compare with a known sample and a blank under identical conditions. Hydrolysis can regenerate that group. A positive test alone cannot say whether it survived the reaction or formed later.
+!A batch used 2.00 g of salicylic acid with excess anhydride. A dry product of 1.91 g melted from 133 to 135 °C against a reference of 134–136 °C. Use molar masses of 138, 102 and 180 g mol⁻¹ for salicylic acid, anhydride and aspirin. Find the yield and atom economy and interpret the range.
+>The acid limits a one-to-one reaction. Its amount is 2.00 / 138 = 0.01449 mol. The theoretical product mass is 2.6087 g. Keep unrounded numbers in the next line.
+>The dry mass gives 1.91 / 2.6087 × 100 = 73.2%. A calculation using the anhydride mass would be invalid because that reagent was in excess.
+>Atom economy uses the balanced equation. 180 / (138 + 102) × 100 = 75.0%. The amount physically recovered has no role here.
+>The narrow interval overlaps the reference but starts a degree lower. Small amounts of impurity or measurement uncertainty are possible. The range cannot give a percentage purity on its own.
+<The percentage yield is 73.2% and the atom economy is 75.0%. The narrow, slightly lower melting range is consistent with fairly pure aspirin, but cannot establish its purity quantitatively.
+:S08C1 S08N1 S08W1
+~A product mass changes during purification|Calculate yield from dry material, recovery from the two sample masses and atom economy from the equation. Use separate evidence for purity.
++Try an unseen route with the labels hidden. Track atoms, test a competing explanation and decide which result you would trust.

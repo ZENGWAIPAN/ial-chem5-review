@@ -1,0 +1,77 @@
+@12|R03|Can you trust the sign on the meter?|cp12|W01 W03 W19|Measure the e.m.f. of a cell, test a reversed reading and separate a change of wiring from a change of concentration.
+#Choose the connection
+The meter has high resistance so very little current flows. This limits voltage loss across internal resistance and changes in composition. A strip of filter paper soaked in potassium nitrate solution provides mobile ions to maintain electrical neutrality while limiting bulk mixing. This is the salt bridge. A wire in its place cannot carry ions.
+For Zn²⁺/Zn and Cu²⁺/Cu use clean metal strips in their own ion solutions. Remove oxide or grease to expose the surface and rinse to avoid transferring solution. An Fe³⁺/Fe²⁺ mixture needs a conducting surface such as Pt because both forms are aqueous. A gas electrode also needs a conductor in contact with the gas and solution.
+#Raw readings at 298 K
+The sample solutions start at 1.00 mol dm⁻³. The red terminal is on Cu except where stated. The last digit of this meter represents 0.01 V. Wait for a stable reading and record the sign. The display resolution alone is not an accuracy specification.
+%Record|Condition|Reading / V
+%A|Initial|+1.09
+%B|Repeat with fresh bridge|+1.10
+%C|Leads exchanged|−1.10
+%D|Leads restored, only Cu²⁺ diluted|+1.06
+#Process comparable readings
+Use A and B as repeats. Their mean is +1.095 V, reported here as about +1.10 V at the display resolution. C checks polarity. Including it in the mean would make no chemical sense. D is a different cell condition. Lower [Cu²⁺] lowers the Cu²⁺/Cu reduction potential at fixed temperature in this model.
+=E°cell = +0.34 − (−0.76) = +1.10 V
+#Challenge the method
+A wet strip carrying a different metal ion could change the surface. A dry bridge can give an unstable reading. Replace one component at a time and retain the same leads. In a concentration series keep temperature, Zn²⁺ concentration and electrode material fixed. Repeat each concentration.
+*The supplied hazard card identifies copper salt solution as harmful to aquatic life. Use small quantities in a tray, protect eyes and collect metal-containing waste separately under the school procedure. Keep electrical connections dry.
+!A cell gives −0.76 V with the red lead on Zn and the black lead on a standard hydrogen electrode. A report calls the result impossible because zinc supplies electrons on discharge. Evaluate the sign. Predict the new reading after the leads are exchanged and the direction of electron flow if the cell is then allowed to discharge.
+>The meter gives the potential of the red terminal relative to black. −0.76 − 0.00 = −0.76 V.
+>On exchanging leads the display becomes +0.76 V and the red connection now belongs to Pt at the hydrogen electrode.
+>The favoured chemical reaction is unchanged. Under discharge, Zn is oxidised and electrons travel from Zn to the hydrogen electrode.
+<The reading agrees with the stated connections. Swapping the leads changes the displayed polarity and which terminal samples each potential. It leaves zinc as the electron source on discharge.
+@13a|R08|Standardise before measuring iron|cp13a|W06 W07 W08 W19|Use standardised manganate(VII) to measure iron(II). Separate end-point error from changes to the sample before titration.
+#Name the solution in each vessel
+A weighed portion of KMnO₄ is unreliable as a primary standard because impurities such as MnO₂ can affect the active amount. A primary standard is sufficiently pure and stable for its measured mass to give a reliable amount. To **standardise** a solution, find its exact concentration using a reference of known amount. The reference here is hydrated iron(II) ammonium sulfate, (NH₄)₂Fe(SO₄)₂·6H₂O. Dissolved oxygen can oxidise Fe²⁺. Fresh solutions and previously boiled, cooled dilute sulfuric acid limit this effect.
+Condition the pipette with the iron solution and the burette with its titrant. Water in either would dilute that reagent. A conical flask can be rinsed with distilled water because the pipette fixes the Fe²⁺ amount. Remove the filling funnel, check the jet is filled and read the dark meniscus consistently at eye level.
+#Choose the acidic conditions
+Use excess dilute sulfuric acid. Insufficient H⁺ can lead to brown MnO₂ and a different ratio. Chloride can consume oxidant and nitric acid can oxidise Fe²⁺. Swirl and add dropwise near the end, judging on a white tile. The first persistent pale pink indicates slight excess MnO₄⁻. There is no separate indicator.
+=MnO₄⁻ + 8H⁺ + 5Fe²⁺ → Mn²⁺ + 4H₂O + 5Fe³⁺
+#First run · find the titrant concentration
+In a separate calibration, 0.980 g of the hydrated reference salt, molar mass 392 g mol⁻¹, supplied 0.00250 mol of Fe²⁺. The mean titre for that portion was 25.00 cm³.
+=Amount of MnO₄⁻ = 0.00250 / 5 = 0.000500 mol
+=Concentration of MnO₄⁻ = 0.000500 / 0.02500 = 0.0200 mol dm⁻³
+You now know the concentration in the burette. Change the contents of the flask to the unknown iron(II) solution. Which way will the factor of five go this time?
+#Raw readings for the unknown
+The 25.0 cm³ iron(II) aliquot receives 0.0200 mol dm⁻³ manganate(VII). For this record read to the nearest 0.05 cm³, write two decimal places and accept accurate titres within 0.10 cm³ of one another. Treat the rough as a guide only.
+%Run|Initial / cm³|Final / cm³|Delivered / cm³
+%Rough|0.00|25.20|25.20
+%1|0.35|25.25|24.90
+%2|1.20|26.20|25.00
+%3|0.10|25.05|24.95
+#Turn the mean into an amount
+=Mean titre = (24.90 + 25.00 + 24.95) / 3 = 24.95 cm³
+=n(MnO₄⁻) = 0.0200 × 0.02495 = 4.990 × 10⁻⁴ mol
+=c(Fe²⁺) = 5 × 4.990 × 10⁻⁴ / 0.0250 = 0.0998 mol dm⁻³
+If each burette reading has a maximum uncertainty of ±0.05 cm³, the maximum for the difference is ±0.10 cm³, about 0.401% of this titre. A consistently overshot end point can give concordant but high estimates. Approach the last drop more slowly. Repeats alone cannot reveal a consistent overshoot.
+*The card identifies acid as a splash hazard and manganate(VII) as an oxidant. Use suitable eye protection and a pipette filler, keep oxidant away from incompatible materials and collect waste as directed.
+!A bubble trapped in the burette jet at the initial reading has disappeared by the final reading. Explain the bias. Compare it with leaving the iron sample exposed to air for a long time before pipetting.
+>Some solution recorded as delivered filled the jet instead of reaching the flask. The recorded titre is too large.
+>The calculated Fe²⁺ concentration is therefore too high. Check the filled tip before the initial reading and repeat the run.
+>Air can oxidise Fe²⁺ before titration. Less Fe²⁺ remains, giving a smaller titre and an underestimate of the initial Fe²⁺ concentration.
+<The disappearing bubble makes the calculated amount too large. Air oxidation produces the opposite effect by consuming analyte before measurement. These errors could partly cancel without making the method sound.
+@13b|R09|An end point with a solid still present|cp13b|W06 W07 W08 W19|Estimate Cu²⁺ by the iodine it releases. Explain why a white solid at the end is compatible with complete loss of the indicator colour.
+#Follow copper through iodine
+Excess iodide reduces Cu²⁺ to Cu⁺ and precipitates CuI. The iodine released dissolves better in excess iodide as I₃⁻. The equations count I₂ equivalents. The fixed copper aliquot is 25.0 cm³ and standard 0.100 mol dm⁻³ sodium thiosulfate is in the burette.
+=2Cu²⁺ + 4I⁻ → 2CuI(s) + I₂
+=I₂ + 2S₂O₃²⁻ → 2I⁻ + S₄O₆²⁻
+Two Cu²⁺ produce one I₂, which uses two thiosulfates. Copper and thiosulfate therefore have equal amounts in this indirect determination.
+#Make the last change visible
+Use a clean conical flask for swirling. Record both burette readings at eye level from the bottom of the clear meniscus. Titrate the liberated iodine promptly, limiting exposure to light and evaporative losses. As brown fades towards pale yellow, add fresh starch. Adding it in concentrated iodine can give slow release from a strongly bound complex and a sluggish end point.
+Swirl on a white tile and judge when blue-black disappears. White CuI remains in the suspension. Do not wait for a transparent flask. Iodine retained on a precipitate can complicate end-point judgement. Use consistent mixing and compare controlled repeats.
+#Raw readings and calculation
+The following teaching record uses a 0.05 cm³ reading interval and a maximum spread of 0.10 cm³ for the selected accurate titres.
+%Run|Initial / cm³|Final / cm³|Delivered / cm³
+%Rough|0.00|19.10|19.10
+%1|0.40|19.10|18.70
+%2|1.30|20.05|18.75
+%3|0.15|19.20|19.05
+Runs 1 and 2 agree. Run 3 lies outside the pair. Keep it in the record and repeat to investigate the difference. For the provisional estimate, (18.70 + 18.75) / 2 = 18.725 cm³. Retain that number in the calculation and report a mean of 18.73 cm³ to two decimal places.
+=c(Cu²⁺) = 0.100 × 0.018725 / 0.0250 = 0.0749 mol dm⁻³
+Report the concentration to three significant figures, matching the thiosulfate concentration and the pipetted volume. Extra digits in the mean help the calculation but cannot improve the measurements.
+*The card identifies iodine vapour as irritating and copper waste as an environmental hazard. Use suitable ventilation, protect eyes and collect copper residues separately. A stoppered vessel limits iodine loss while the mixture stands before titration.
+!The same mean titre is obtained for an unknown 25.0 cm³ iodate solution using the same thiosulfate concentration. In acid IO₃⁻ + 5I⁻ + 6H⁺ → 3I₂ + 3H₂O. Find its concentration. Predict the effect of iodine escaping before titration.
+>Each iodate produces three iodine molecules. Each iodine molecule reacts with two thiosulfate ions, so the thiosulfate amount must be divided by six.
+>0.100 × 0.018725 / (6 × 0.0250) = 0.0125 mol dm⁻³ to three significant figures.
+>Loss of iodine reduces the titre. The inferred concentration of iodate is too low.
+<The iodate concentration is 0.0125 mol dm⁻³. The copper one-to-one shortcut no longer applies. Iodine loss would bias the estimate low.

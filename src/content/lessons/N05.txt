@@ -1,0 +1,21 @@
+@N05|Why does the medium change halfway?|17|electrophile|W15|azo
+?You have two condition labels for making a dye from phenylamine and phenol. Where does cold alkali belong?|With the phenol in the coupling stage|With the nitrite in the first stage|The first stage needs nitrous acid, so it needs acid. The second stage benefits from a phenoxide ion, which alkali can supply.
+#Build the nitrogen pair
+Write Ph for C₆H₅ and mark the N in PhNH₂. The final dye contains two nitrogens between the rings. The other nitrogen comes from nitrous acid, HNO₂. This unstable acid is generated in the cold reaction mixture from a nitrite and a dilute acid.
+=NaNO₂ + HCl → HNO₂ + NaCl
+=PhNH₂ + HNO₂ + HCl → PhN₂⁺Cl⁻ + 2H₂O
+In the acidic mixture much of the amine is present as its salt. The equation starting with free phenylamine includes the extra acid needed to account for chloride and protons. The product ion, **benzenediazonium**, is written [Ph–N≡N]⁺. If showing a local formal charge, put + on the N bonded to the phenyl group.
+#Keep the diazonium solution cold
+Use about 0–5 °C for diazotisation. On warming in water a benzenediazonium ion can lose N₂ and form phenol. Losing those two nitrogens would remove the link we are trying to make. Treat this as a supervised sequence in solution. Diazonium salts are kept cold in solution and never isolated dry in this school model.
+#Change the role of the second ring
+Cold alkaline phenol contains phenoxide ions. The negative oxygen donates electron density into the ring, making it particularly reactive towards the diazonium electrophile. The ring forms a bond to the **terminal N**, usually at the position opposite O when it is free. Loss of a ring proton restores aromaticity.
+=PhN₂⁺ + C₆H₅O⁻ → Ph–N=N–C₆H₄–OH
+This is a net equation for the neutral dye after proton transfer. In alkaline solution the phenolic group can be deprotonated. Keep the N=N link and both aromatic rings when drawing either form. Extended delocalisation allows absorption in the visible region. A yellow to orange colour is typical here and can depend on pH.
+!A draft shows Ph–NH–NH–O–Ph and gives warm dilute acid as the coupling condition. Which two features would you change first?
+>Trace the nitrogen atoms from [Ph–N≡N]⁺. They remain neighbours. Coupling gives an azo group, –N=N–. There are no N–H bonds in this neutral azo structure.
+>Join the outer nitrogen to a ring carbon opposite OH on the phenol ring. Retain the C–O bond at its original site.
+>Keep the diazonium mixture cold and bring it into contact with cold alkaline phenol. Acid belongs in the preceding stage. Warming risks loss of N₂.
+<Generate benzenediazonium ions using NaNO₂ and dilute HCl at 0–5 °C. Couple with cold alkaline phenol to give Ph–N=N–C₆H₄–OH, with OH opposite the azo group in the main product.
+:N05C1 N05W1 N05X1
+~The second ring is ready to couple|Keep both N atoms, change the N–N bond order and join the terminal N to a ring carbon.
++In an amino acid a proton can move between two functional groups. What survives when their charges add to zero?

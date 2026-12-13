@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; img-src data:; base-uri 'none'">
+<link rel="icon" href="data:,">
+<title>Print library · Reaction Notes</title>
+<style>
+:root{--paper:#f9f8f3;--ink:#182f33;--muted:#475f61;--teal:#00675c;--copper:#97431f;--rule:#c4d0cc;font:18px/1.5 "Segoe UI",Arial,sans-serif;background:var(--paper);color:var(--ink)}
+*{box-sizing:border-box;min-width:0}
+body{max-width:1280px;padding:0 clamp(1rem,4vw,4rem);margin:auto}
+h1,h2,h3,b{font:normal 2rem/1.13 Georgia,"Times New Roman",serif;letter-spacing:-.025em;margin:0}
+header,nav,footer,.pdf,section h3{display:flex;align-items:center;justify-content:space-between;gap:.65em;flex-wrap:wrap}
+header{padding-block:.86rem;border-bottom:1px solid var(--rule)}
+header b{font-size:1.46rem;font-weight:bold;display:flex;align-items:center;gap:.43em}
+a,summary{color:var(--teal);text-underline-offset:.18em;font-size:.9rem;font-weight:600}
+a:focus-visible,summary:focus-visible{outline:3px solid #a24622;outline-offset:3px}
+a:hover,summary:hover{text-decoration:underline}
+nav{gap:1.4em}
+nav a,footer a,summary{min-height:44px;display:flex;align-items:center}
+nav a{text-decoration:none}
+h1{font-size:clamp(2.2rem,5.2vw,4.4rem)}
+h2{font-size:1.85rem;margin-bottom:.46em}
+h3{font-size:1.42rem}
+h3 small{letter-spacing:0;font:500 .86rem/1.4 "Segoe UI",Arial,sans-serif}
+.intro{margin:2.6rem 0 2.4rem}
+.intro p{font-size:.77em;text-transform:uppercase;font-weight:700;letter-spacing:.11em;color:var(--copper);margin:0 0 .55rem}
+main{display:grid;grid-template-columns:minmax(0,1.95fr) minmax(304px,1fr);gap:clamp(2rem,5vw,4rem)}
+main>div,aside{border-top:2px solid var(--ink);padding-top:1.15rem;scroll-margin-top:1em}
+p{margin:.55em 0}
+.lead,footer{color:var(--muted);max-width:62ch}
+.lead{margin-bottom:1.25em}
+article{display:grid;grid-template-columns:2.1em minmax(0,1fr) auto;align-items:start;gap:.75em}
+article,section{border-top:1px solid var(--rule);padding:1.2rem 0 .82rem}
+article b{color:var(--copper);font-size:1.55rem;font-style:italic}
+article p{max-width:50ch}
+.pdf{background:#fffefa;padding:.57em .8em;min-height:46px;gap:.55em;text-decoration:none;border:1px solid var(--teal);border-radius:.24em;flex-wrap:nowrap;justify-content:start}
+.pdf:hover{background:#e6f1ec}
+.pdf small{margin-left:auto;font-size:.85em;white-space:nowrap;font-weight:400}
+article .pdf{flex-wrap:wrap;max-width:10em;row-gap:.12em}
+article .pdf small{width:100%;margin-left:2em}
+section .pdf{margin:.8rem 0 .34rem}
+section>.pdf{background:var(--teal);color:white}
+section>.pdf:hover{background:#004e46}
+summary{list-style:none;cursor:pointer;gap:.52em}
+summary::-webkit-details-marker{display:none}
+summary::before{content:"";width:.42em;height:.42em;flex:none;border:solid currentColor;border-width:0 2px 2px 0;transform:rotate(-45deg);margin-left:2px}
+details[open]>summary::before{transform:rotate(45deg)}
+details:not([open])>:not(summary){display:none}
+details p{padding:.58rem .86rem;margin:0 0 .4rem;border-left:2px solid var(--teal);background:#e6f1ec}
+sub{font-size:.72em;line-height:0}
+footer{max-width:none;margin:1.5rem 0;padding-top:.75rem;border-top:1px solid var(--rule);font-size:.88rem}
+aside .note{font-size:.92rem;color:var(--muted)}
+@media(max-width:1110px){article{grid-template-columns:2em 1fr;row-gap:.26em}article .pdf{grid-column:2;max-width:none;justify-self:start}article .pdf small{width:auto;margin-left:.4em}}
+@media(max-width:815px){:root{font-size:17px}main{grid-template-columns:1fr}article{grid-template-columns:1.75em 1fr}section>.pdf,details .pdf{max-width:23rem}}
+@media(max-width:530px){:root{font-size:16px}nav{gap:1.1em}header{gap:.15em}header b{font-size:1.34rem}header a,footer a,summary,.pdf{font-size:1rem}.intro{margin:1.6em 0}article{gap:.35em .55em}article p{margin:.4rem 0}article .pdf{justify-self:stretch}article .pdf small{margin-left:auto}footer{align-items:start}}
+@media print{nav,summary,footer,.pdf{display:none}main{display:block}article,section{break-inside:avoid}.intro{margin:1rem 0}body{font-size:11pt}}
+</style>
+</head>
+<body id="top">
+<header><b><svg width="32" height="27" viewBox="0 0 32 27" aria-hidden="true" fill="none" stroke-width="2.1"><path d="M2 10H28L20 3" stroke="#00675c"/><path d="M30 17H4L12 24" stroke="#97431f"/></svg>Reaction Notes</b><nav><a href="#sheets">Review sheets</a><a href="#papers">Mock papers</a></nav></header>
+<div class="intro"><p>WCH15/01 · Independent study</p><h1>Print library</h1></div>
+<main>
+<div id="sheets"><h2>One page per topic</h2>
+<p class="lead">Try the question from memory. Check your reasoning, then open the sheet to see how it fits into the chapter.</p>
+<article><b>16</b><div><h3>Redox equilibria</h3><p>Can Cu⁺ disproportionate? Use +0.52&nbsp;V for Cu⁺/Cu and +0.15&nbsp;V for Cu²⁺/Cu⁺.</p><details><summary>Check my reasoning</summary><p>2Cu⁺ → Cu²⁺ + Cu. E°<sub>cell</sub> = +0.37&nbsp;V. The reverse has −0.37&nbsp;V.</p></details></div><a class="pdf" href="Topic-16-Review.pdf" aria-label="Redox equilibria · Review sheet PDF, 1 page"><svg aria-hidden="true" width="18" height="19" viewBox="0 0 18 19" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="1.35"><path d="M3 1h7l5 5v12H3zM10 1v5h5M6 10h6m-6 4h5"/></svg><span>Review sheet</span><small>1 page</small></a></article>
+<article><b>17</b><div><h3>Transition metals</h3><p>Why do three ethane-1,2-diamine (en) ligands give the same coordination number as six NH₃?</p><details><summary>Check my reasoning</summary><p>Each en donates two lone pairs from different N atoms. Both complexes have six donor bonds.</p></details></div><a class="pdf" href="Topic-17-Review.pdf" aria-label="Transition metals · Review sheet PDF, 1 page"><svg aria-hidden="true" width="18" height="19" viewBox="0 0 18 19" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="1.35"><path d="M3 1h7l5 5v12H3zM10 1v5h5M6 10h6m-6 4h5"/></svg><span>Review sheet</span><small>1 page</small></a></article>
+<article><b>18</b><div><h3>Arenes</h3><p>A ring loses H⁺ after bonding to Br. Where does the arrow that closes the gap start?</p><details><summary>Check my reasoning</summary><p>At the C–H bond. Its pair goes into the gap in the ring. H⁺ takes no electrons.</p></details></div><a class="pdf" href="Topic-18-Review.pdf" aria-label="Arenes · Review sheet PDF, 1 page"><svg aria-hidden="true" width="18" height="19" viewBox="0 0 18 19" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="1.35"><path d="M3 1h7l5 5v12H3zM10 1v5h5M6 10h6m-6 4h5"/></svg><span>Review sheet</span><small>1 page</small></a></article>
+<article><b>19</b><div><h3>Organic nitrogen</h3><p>Why is glycine optically inactive even if it carries charge?</p><details><summary>Check my reasoning</summary><p>The α-carbon has two H atoms. It needs four different groups to be a chiral centre.</p></details></div><a class="pdf" href="Topic-19-Review.pdf" aria-label="Organic nitrogen · Review sheet PDF, 1 page"><svg aria-hidden="true" width="18" height="19" viewBox="0 0 18 19" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="1.35"><path d="M3 1h7l5 5v12H3zM10 1v5h5M6 10h6m-6 4h5"/></svg><span>Review sheet</span><small>1 page</small></a></article>
+<article><b>20</b><div><h3>Organic synthesis</h3><p>An ester has a sharp C=O absorption. Does that alone establish its identity?</p><details><summary>Check my reasoning</summary><p>No. Several groups contain C=O. Use the full IR pattern, molecular formula and NMR environments together.</p></details></div><a class="pdf" href="Topic-20-Review.pdf" aria-label="Organic synthesis · Review sheet PDF, 1 page"><svg aria-hidden="true" width="18" height="19" viewBox="0 0 18 19" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="1.35"><path d="M3 1h7l5 5v12H3zM10 1v5h5M6 10h6m-6 4h5"/></svg><span>Review sheet</span><small>1 page</small></a></article>
+</div>
+<aside id="papers"><h2>Original mock papers</h2>
+<p class="lead">Allow 105 minutes per paper. Answer all three sections. The last two pages contain reference data.</p>
+<section><h3>Paper 1 <small>90 marks</small></h3><a class="pdf" href="Mock-1-Candidate.pdf" aria-label="Paper 1 · Candidate paper PDF, 19 pages"><svg aria-hidden="true" width="18" height="19" viewBox="0 0 18 19" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="1.35"><path d="M3 1h7l5 5v12H3zM10 1v5h5M6 10h6m-6 4h5"/></svg><span>Candidate paper</span><small>19 pages</small></a><details><summary>Finished? Open the marking guide</summary><a class="pdf" href="Mock-1-Marking.pdf" aria-label="Paper 1 · Marking guide PDF, 21 pages"><svg aria-hidden="true" width="18" height="19" viewBox="0 0 18 19" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="1.35"><path d="M3 1h7l5 5v12H3zM10 1v5h5M6 10h6m-6 4h5"/></svg><span>Marking guide</span><small>21 pages</small></a></details></section>
+<section><h3>Paper 2 <small>90 marks</small></h3><a class="pdf" href="Mock-2-Candidate.pdf" aria-label="Paper 2 · Candidate paper PDF, 18 pages"><svg aria-hidden="true" width="18" height="19" viewBox="0 0 18 19" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="1.35"><path d="M3 1h7l5 5v12H3zM10 1v5h5M6 10h6m-6 4h5"/></svg><span>Candidate paper</span><small>18 pages</small></a><details><summary>Finished? Open the marking guide</summary><a class="pdf" href="Mock-2-Marking.pdf" aria-label="Paper 2 · Marking guide PDF, 22 pages"><svg aria-hidden="true" width="18" height="19" viewBox="0 0 18 19" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="1.35"><path d="M3 1h7l5 5v12H3zM10 1v5h5M6 10h6m-6 4h5"/></svg><span>Marking guide</span><small>22 pages</small></a></details></section>
+<p class="note">Mark one question at a time. Where you lost a mark, underline the first line you would change. Cover the guide and try that decision again.</p>
+</aside>
+</main>
+<footer><span>All nine PDFs are in this folder. For interactive study, open START_HERE.html.</span><a href="#top">Back to top</a></footer>
+</body>
+</html>

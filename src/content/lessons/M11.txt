@@ -1,0 +1,18 @@
+@M11|What did the balance weigh?|19|mass|W19|filtration|14
+?A group reports 106% yield of blue crystals. Which observation should you ask for first?|Whether the mass had stopped falling during drying|Whether a more concentrated blue solution would look darker|Mass includes any retained liquid or soluble impurities. Colour alone cannot establish the mass of pure product.
+#Read two different formulae
+The deep blue aqueous copper ammine is usually written [Cu(NH₃)₄(H₂O)₂]²⁺. In this preparation the isolated product is tetraamminecopper(II) sulfate monohydrate, [Cu(NH₃)₄]SO₄·H₂O. The formula of the salt you weigh includes sulfate and one water of crystallisation. Do not transfer two coordinated waters from the aqueous model into its molar mass.
+#Separate formation from recovery
+In the supervised preparation a copper(II) sulfate solution gives the characteristic precipitate and then deep blue solution with increasing ammonia. Ethanol reduces the solubility of the product in the mixture. Cooling allows crystals to separate. The solution left after crystallisation is the **mother liquor**. Some product remains in it.
+Collecting crystals on a suction filter separates them from dissolved impurities. A small cold rinse removes adhering solution while limiting dissolution. Dry the crystals under the specified mild conditions. Strong heating can change a hydrate or drive off ammonia. Loss of solvent from the surface and loss of bound water are different changes.
+#Which calculation belongs here?
+Each formula unit of starting copper sulfate supplies one Cu. Provided ammonia is in excess, one mole of the copper salt can yield one mole of product. If given a hydrate, include its waters in the starting mass calculation. Divide the dry recovered mass by the maximum mass and multiply by 100.
+*Even a plausible percentage yield is weak evidence of purity. A low recovery might mean good removal of impurities, high solubility in the wash or incomplete conversion. Test these explanations separately.
+!The starting material was 2.495 g CuSO₄·5H₂O. Product masses after successive drying periods were 2.35, 2.13 and 2.13 g. Take molar masses of 249.5 and 245.5 g mol⁻¹ respectively. Calculate yield and evaluate the first weighing.
+>Divide 2.495 by 249.5 to find 0.01000 mol Cu. Even though ammonia enters the complex four times, there is only one copper per formula unit.
+>The theoretical product mass is 0.01000 × 245.5 = 2.455 g. Choose the constant mass of 2.13 g, assuming the product is stable under those conditions.
+>2.13 / 2.455 × 100 = 86.8%. The first mass would give 95.7%, a plausible figure that includes an extra 0.22 g of material lost on drying.
+<The yield is 86.8% using the constant mass. The initial mass was probably raised by adhering solvent. Reaching constant mass improves the weighing but does not exclude non-volatile impurities.
+:M11C1 M11N1 M11W1
+~A hydrate or damp crystal is weighed|Use the formula of the solid specified. Compare masses after suitable drying.
++Colour has given us clues about electronic structure. In benzene, we will ask whether three different measurements agree with the same drawing.

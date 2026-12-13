@@ -1,0 +1,8 @@
+.settings>section{padding:1rem 0 1.8rem;border-top:1px solid var(--rule)}
+.settings>section h2{margin-top:.55rem}
+.filePicker input{max-width:100%;padding:.65rem}
+.filePicker input::file-selector-button{font:inherit;min-height:44px;border-radius:5px;background:var(--white);border:1px solid var(--accent);color:var(--accent);cursor:pointer;padding:.4rem .75rem}
+button.danger{color:var(--red);border-color:var(--red)}
+button.danger:hover{background:#faece5}
+.objective{display:flex;gap:.8rem;align-items:baseline;justify-content:space-between;border-top:1px solid var(--rule);padding:.6rem 0}
+.objective .tick{margin:0}

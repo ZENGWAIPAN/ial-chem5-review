@@ -1,0 +1,24 @@
+@A04|Where does that arrow begin?|25|electrophile|W14|mechanism
+?A hydrogen leaves the ring as H⁺. Should the curly arrow returning electrons to the ring start on that H?|No. Start on the C–H bond|Yes. The H is leaving so the arrow must follow it|A full curly arrow follows an electron pair. H⁺ takes neither electron from the C–H bond. Both electrons return to the ring system.
+#Choose the atom at the arrowhead
+Read a **curly arrow** from tail to head. The tail shows the source of an electron pair. That could be a bond, a lone pair or the delocalised π system. The head shows where the pair will be used.
+Look at NO₂⁺. Which atom will be attached directly to the ring in nitrobenzene? N, so that is where the first arrow must end. In acylation the electrophile is an **acylium ion**, such as CH₃CO⁺. Aim at its carbonyl carbon. An arrow to O would make a different bond.
+%Substitution|Generating the electrophile in the exam model|Regeneration after the ring loses H⁺
+%Bromination|Br₂ + FeBr₃ → Br⁺ + FeBr₄⁻|FeBr₄⁻ + H⁺ → FeBr₃ + HBr
+%Nitration|HNO₃ + H₂SO₄ → NO₂⁺ + HSO₄⁻ + H₂O|HSO₄⁻ + H⁺ → H₂SO₄
+%Alkylation|CH₃Cl + AlCl₃ → CH₃⁺ + AlCl₄⁻|AlCl₄⁻ + H⁺ → AlCl₃ + HCl
+%Acylation|CH₃COCl + AlCl₃ → CH₃CO⁺ + AlCl₄⁻|AlCl₄⁻ + H⁺ → AlCl₃ + HCl
+The table uses formal Br⁺ and CH₃⁺ to show which group the ring gains. A **Lewis acid** accepts an electron pair. When a halogen in the reagent interacts with FeBr₃ or AlCl₃, the bond to that halogen becomes strongly polarised. The ring can react with that species. You need not imagine free CH₃⁺ moving through the flask. In practical acylation the ketone can bind AlCl₃ until work-up. Distinguish that detail from the formal catalytic cycle.
+#Inspect the interrupted circle
+Call the incoming group E. Draw one arrow from the ring π system to the electrophile. At the carbon forming the new bond, draw **both E and H**. Count the two bonds to neighbouring ring carbons as well. All four are σ bonds. There is no longer a p orbital on this carbon available for continuous overlap around the ring. Leave the gap beside it. Show the positive charge in the remaining delocalised region. This short-lived cation is the σ intermediate.
+#Restore the ring
+A base accepts the proton. Draw the return arrow from the C–H bond into the interrupted ring. If you draw the base explicitly, add an arrow from the pair on the base to H. Draw the aromatic circle again in the neutral product. For a fully displayed NO₂ group show N⁺ bonded to one O⁻ and double-bonded to the other. The condensed group is neutral overall.
+*Use the workshop in stages. Watch one demonstration, turn off a guide, redraw from a blank ring and repair an arrow with a plausible but wrong tail. On paper use each of the four electrophiles once.
+!An acylation sketch shows a ring arrow pointing to O in CH₃CO⁺. Its intermediate has an intact circle and H on the substituted carbon. The second arrow begins on H. Which details can stay?
+>The H should stay on that carbon in the intermediate. Correct the first arrowhead to the electrophilic carbon of CH₃–C⁺=O. Drawing this contributor makes the new bond easy to see.
+>The attacked ring carbon has four single bonds. Break the circle beside that carbon and show a positive charge spread over the remaining system.
+>Start the return arrow on the C–H bond. Show the restored ring in PhCOCH₃. Pair the proton with AlCl₄⁻ to account for HCl and AlCl₃.
+<The ring donates a π pair to the carbon of CH₃CO⁺. The resulting positive σ intermediate bears H and COCH₃ on one carbon. The C–H pair restores delocalisation as H⁺ is removed. AlCl₄⁻ + H⁺ → AlCl₃ + HCl.
+:A04C1 A04W1 A04X1
+~A curly arrow looks convincing|Cover its head. Name the two electrons at the tail. Then check what new bond or delocalised region they enter.
++If the ring were richer in electrons before any catalyst arrived, would it still need help polarising bromine?

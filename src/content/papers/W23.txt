@@ -1,0 +1,72 @@
+@P30|A|N06|19.11(iii) 19.8|Calculate|Which line is zero?|I measured back from the solvent front|This is a synoptic chromatography skill in the context of amino acids obtained by hydrolysis. The two horizontal lines play different roles.||1
+!Mark **X** on your own sketch. Put a zero on the baseline and a one at the solvent front. Use the centre of the labelled spot.
+?Measure both distances up from the baseline.|Measure how far X is below the solvent front as a fraction of the run.|That gives the fraction still to travel. The retention factor uses the distance already travelled from the start.
+:Which line marks where the mixture was first placed?|The solvent travelled the entire distance between the two marked lines.|Is the centre of X slightly above or slightly below halfway up that distance?
+>The baseline is above the bottom edge. The front is below the top edge. Use only the distance between the marked lines.
+>A belongs roughly to the lowest spot. B looks plausible if you measure downwards from the front. X is a little more than halfway up, so C, about 0.6, is the best estimate.
+>D is closer to the top spot. A zoomed image changes every measured length by the same factor, leaving the ratio unchanged.
+<C. Rf = distance from baseline to centre of X / distance from baseline to solvent front ≈ 0.6.
+=Select C.
++The nearest estimate is sufficient. The retention factor is a ratio and has no unit.
+~Assess|On a fresh plate the baseline is 12 mm above the lower edge. The front is 72 mm and an amino-acid spot 36 mm above that same edge. A reference on this plate has Rf = 0.40. Calculate the sample Rf and decide whether the match proves identity. Suggest a useful check.|The readings now share a ruler origin away from the baseline. Correct both lengths and judge the strength of the match.
+}Rf = (36 − 12) / (72 − 12) = 0.40. The match supports the identity but different amino acids can travel together. Re-run both in a different solvent system to seek separation.
+#Correct both distances to the baseline.|Calculate 0.40.|Explain the possible co-migration.|Propose a different separation condition or independent identification.
+$36 / 72 = 0.50, so it cannot match.|Subtract the start position from both ruler readings first.|A second chromatographic dimension with a different solvent is suitable.
+/I used ruler readings as distances travelled|Mark the origin on the plate.|Subtract the baseline offset twice, once in each distance.
+
+@P31|A|N05|19.6|Identify|Cold first, alkaline later|I carried the first medium into the coupling step|The two stages test reagent identity, temperature, ring connectivity and pH in only two choices.
+-Inspect the product on page 10 before comparing the drawings on page 11.
+!Split the arrow sequence into **make the diazonium ion** and **couple it**. For the second part cover the –N=N– group and follow the surviving OH around the fused rings.
+?Choose the anion and temperature first. Then match the OH position to the fusion and decide the new medium.|Keep the acid from the first step and choose the structure whose OH points upwards on the page.|A rotation can move the OH on the page. It cannot change its position relative to the shared edge. The phenol derivative needs a different medium for coupling.
+:Which reagent gives nitrous acid when acidified?|A cold diazonium solution needs a coupling partner with an activated aromatic ring.|Distinguish an OH on the carbon next to the ring junction from one a carbon further away.
+>In (a), A supplies nitrite and acid at 5 °C. These generate nitrous acid while keeping the diazonium species cold. B uses nitrate. C uses the right salt but warms the unstable system to 50 °C. D combines both mistakes.
+>In (b), the product needs the 2-naphthol arrangement. A and B have this connectivity. Base forms the more electron-rich naphthoxide, which can couple with the diazonium electrophile. That selects B and eliminates acidic A.
+>C has the wrong OH position and medium. D supplies alkali but gives the 1-naphthol arrangement. Trace the junction again if rotating the drawing seemed to interchange those two.
+<(a) A, NaNO₂ and HCl at 5 °C. (b) B, 2-naphthol in alkaline solution.
+=Select A in (a).|Select B in (b).
++Each decision is marked independently. The second choice has to match both the isomer and the medium.
+*The report includes part (b) among the more challenging multiple-choice items in this series.
+~Deduce|A dye was made by coupling an arenediazonium ion with phenol in alkali. A test cuts only N=N and converts each half of Ar–N=N–Ar′ into an aromatic amine, Ar–NH₂ or Ar′–NH₂. The products are 4-methylphenylamine and 4-aminophenol. Draw the neutral dye, identify the amine used to make the diazonium ion and explain the purpose of alkali in the coupling.|The test cuts the central bond. Both C–N bonds survive and tell you where the rings were joined.
+}Join the two nitrogen atoms as 4-CH₃C₆H₄–N=N–C₆H₄OH-4′. Both substituents are para to the azo bridge. The diazonium precursor was 4-methylphenylamine, since phenol supplied the OH-bearing ring. Alkali converts phenol into phenoxide, increasing electron density in the ring for electrophilic coupling.
+#Reconnect the two aryl groups through C–N=N–C.|Keep both CH₃ and OH para to their respective ring–N bonds.|Identify 4-methylphenylamine as the precursor to the diazonium ion.|Link phenoxide formation in alkali to increased ring electron density.
+$4-Aminophenol must have supplied the diazonium ion because it has nitrogen.|Both fragments acquire NH₂ in the test. The known phenol partner already accounts for the hydroxyl group.|A rotated skeletal formula with both para relationships and the name p-toluidine for the amine is acceptable.
+/I lost the position of a substituent when reconnecting a dye|Mark each carbon that is still bonded to N after cleavage.|Keep both C–N bonds and rejoin the two nitrogen atoms.
+&methylAzo
+
+@P32|B|S02|20.1|Draw|Six carbon signals and two possible structures|I labelled only one member of an equivalent pair|Two different types of compound survive both clues. The scheme accepts either with a complete map.
+-Take the formula from the first line of (b) on page 14, then use the separate evidence for F at the top of page 15.
+!Write **C₉H₁₂O**, then cross off C₆H₅. Draw a ring with a single side chain. Its symmetry spends four of your six environment labels before you decide where the O goes.
+?Leave two labels for three side-chain carbons. Look for an equivalent pair.|Give each ring carbon its own label and conclude that all the remaining carbons must overlap with ring peaks.|Two ring carbons sit one bond from the substituted carbon and another two sit two bonds away. You have to include those equivalences before counting the side chain.
+:Reflect the ring in a line through the substituent and the opposite carbon.|The side chain has three carbons but only two environments. Which two groups could be equivalent?|Try a central carbon bearing OH and two identical methyl groups. Then see if an ether can satisfy the evidence too.
+>Give the substituted carbon label 1. Label both neighbours 2, the next two 3 and the opposite carbon 4. Six atoms have used just four labels.
+>C₆H₅C(OH)(CH₃)₂ has no hydrogen on the carbon bearing OH. It resists the stated oxidation. Use label 5 there and 6 on both methyl groups.
+>C₆H₅OCH(CH₃)₂ is an ether satisfying the same evidence. The CH gives one environment and the two equivalent methyl groups another. Six signals alone do not prove the presence of OH.
+<One valid answer is C₆H₅C(OH)(CH₃)₂. I would label every carbon as in the first diagram. Both methyl groups are equivalent, giving two side-chain and four ring environments.
+^twoSixSets
+=Give a compatible structure, including the allowed ether alternative.|Identify all carbon environments consistently on the structure.
++The labelling mark depends on an acceptable or extremely close structure. Letters, numbers or other clear labels are fine. The two drawings illustrate alternative answers. Only one is requested.
+*The report mentions a small number of valid ether answers and difficulties with incomplete ring labelling.
+~Deduce|Two bottles contain C₆H₅C(OH)(CH₃)₂ and C₆H₅OCH(CH₃)₂, one in each. Both give six ¹³C signals. In sample Y a 6H doublet and a 1H septet share the same coupling constant. Identify Y, explain both splittings and predict an independent IR difference.|Carbon equivalence agrees for both. Look instead at the H attached to the central side-chain carbon.
+}Y is C₆H₅OCH(CH₃)₂. The single CH proton splits six equivalent methyl protons into a doublet. The six methyl protons split the CH signal into seven lines. Only the tertiary alcohol should show a broad O–H stretch in a dry sample.
+#Choose the ether.|Assign the doublet by counting one neighbouring H.|Assign the septet by counting six equivalent neighbours.|Predict the broad O–H absorption for the other sample.
+$Six identical methyl protons would give a singlet.|Equivalent protons need not split one another. Check the adjacent CH as well.|Explaining the absence of the broad O–H band in the ether is equivalent.
+/I counted protons in the group rather than on its neighbours|Find the carbon bearing only one H.|Apply the neighbour rule in both directions.
+
+@P33|C|M10|17.32 17.26|Explain|Why does one curve start almost flat?|I described a catalyst without explaining either slope|The same reaction produces the catalyst in both flasks. Only one has it from the start.
+-Use both axes and the two experiment descriptions on page 29.
+!The vertical axis is **reactant concentration**. Put a short tangent at the beginning of each curve. A steeper downward tangent means a faster disappearance of that reactant.
+?Find a product already present at time zero in one experiment.|Explain the faster start by the surface area of the added solid.|The sulfate had dissolved before the reaction began. Look at the ions now present and match one to a product in the equation.
+:What differs before manganate(VII) is added?|Which product of the reaction is supplied by dissolving manganese(II) sulfate?|Explain why the magnitude of the first slope increases even though reactants are being consumed.
+>Mn²⁺ is a product and catalyses the reaction that forms it. This is autocatalysis. It acts in solution in both experiments.
+>In experiment 1 there is initially no added Mn²⁺. The slow start supplies some, making the fall steeper as more catalyst accumulates. Eventually the falling reactant concentration dominates and the curve levels out.
+>Experiment 2 already contains dissolved Mn²⁺, so the steepest fall comes at the start. The rate then falls as reactants are used up. It is the initial presence of the catalyst that removes the delay.
+<Mn²⁺ produced by the reaction acts as an autocatalyst. In experiment 1 none is initially present, so the rate starts low and rises as Mn²⁺ forms. In experiment 2 Mn²⁺ is present from the start, so the initial rate is high and then falls as reactants are consumed.
+=Identify product Mn²⁺ as the catalyst.|Explain the slow start and subsequent acceleration in experiment 1.|Explain the fast initial reaction in experiment 2 through Mn²⁺ already being present.
++The identity can be given once if it clearly applies to both curves. A general definition of catalysis does not explain the contrast.
+*The report describes answers which missed the word dissolved, discussed surface area or treated Mn²⁺ as a catalyst in only one flask.
+~Explain|A slow reaction produces a dissolved catalyst C that strongly accelerates the reaction as it builds up. A second product is a gas, collected in a gas syringe at constant temperature and pressure. Runs A and B use identical reactant solutions and volumes. A trace of C is added only in run B. Sketch cumulative gas volume against time for both runs, assuming complete reaction and negligible gas solubility. Explain the initial slopes and final levels.|You now follow accumulation instead of disappearance. The catalyst changes the time profile without changing the amount of limiting reagent.
+}Both curves rise from zero. A starts gently and steepens as C accumulates before flattening. B rises more steeply at the start as C is already present. Both approach the same gas volume because the same amount of limiting reagent reacts completely.
+#Draw two rising curves with labelled axes.|Link acceleration in A to accumulation of C.|Show and explain the steeper start in B.|Explain the equal final volumes by limiting reagent and completion.
+$The catalysed mixture must make more gas.|Separate how quickly the plateau is reached from its height.|Different time scales are acceptable if the qualitative shapes and common final level are clear.
+/I reversed the sign of the slope when the measured species changed|Does your vertical quantity appear or disappear?|Sketch the plateau first, then decide how each run reaches it.
+&gasAuto

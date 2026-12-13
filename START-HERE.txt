@@ -1,0 +1,21 @@
+REACTION NOTES     /     IAL CHEMISTRY UNIT 5     /     v1.0.0
+
+1. Extract the entire ZIP.
+2. Open START_HERE.html in a modern browser with JavaScript enabled.
+3. Predict the direction of electron flow. Choose Start with the cell.
+
+No installation, local server, account or API key is needed.
+If a preview shows only code, use Open with and choose your browser.
+
+PRINT
+Open print/index.html for five revision sheets and two original mock
+papers. Keep the marking guides closed until you finish.
+
+RETURNING
+Use the same browser and file. Before moving either, choose Progress
+& backup and Download progress. If you see Memory only, save a copy
+before closing the tab. Keep the exported answers and notes private.
+
+The dist folder contains an alternative three-file static edition.
+Progress may be separate. Only external references such as original
+Pearson papers need an internet connection. See NOTICE.md.

@@ -1,0 +1,21 @@
+@A01|Is 152 a fact to memorise?|20|enthalpy|W13|benzene
+?One ordinary C=C bond releases 118 kJ mol⁻¹ on hydrogenation. What would three independent bonds predict for the change in enthalpy?|−354 kJ mol⁻¹|+354 kJ mol⁻¹|You need three releases of energy. Enthalpy falls in each release, so write the minus sign before multiplying. This is the prediction for a model we are about to test.
+#Give the old model a fair trial
+Draw a six-carbon ring with alternating single and double bonds. Read those lines literally for a moment. Three ordinary double bonds ought to release about three times as much energy on hydrogenation as one in cyclohexene. This is an estimate based on independent bonds. It gives us a comparison we can test.
+#Work backwards from a common finish
+Both the hypothetical ring and benzene take up three H₂ to form cyclohexane. Fix that finishing level on the page. The route that releases **less** energy must have started closer to it. It is the starting molecule that is more stable, even though its hydrogenation has the less negative value.
+#Two other ways to question the drawing
+Diffraction gives six equal C–C distances of about 0.139 nm, intermediate between typical single and double bonds. A literal alternating model predicts two distinct lengths. A regular outline on paper would never have told us that.
+Compare the IR evidence with page 7 of the booklet. An isolated alkene commonly absorbs at 1645–1669 cm⁻¹. Aromatic ring vibrations give a different pattern, including bands near 1600 and 1500 cm⁻¹. Use the pattern supplied. A missing line alone cannot locate every atom or measure stabilisation.
+#Where do the six electrons go?
+Each carbon uses three directions in a plane for σ bonds, two to carbon and one to hydrogen. Its remaining p orbital stands perpendicular to the plane. All six p orbitals are parallel and overlap sideways with both neighbours. Six π electrons are delocalised above and below the ring. The two regions together contain six electrons.
+*The circle is shorthand. A drawing with alternating bonds can also show where an electron pair moves in a mechanism. That drawing does not imply alternating measured lengths.
+!A cyclohexene value of −118 kJ mol⁻¹ is supplied. Hydrogenating benzene gives −205 kJ mol⁻¹. What does the difference establish?
+>Both comparisons use one mole of six-carbon ring. Count the three C=C bonds in the hypothetical localised structure.
+>Three independent additions would give 3 × (−118) = −354 kJ mol⁻¹. Keep the sign on the measured change as well.
+>Measured minus predicted gives −205 − (−354) = +149 kJ mol⁻¹. This is a difference between two changes. Neither hydrogenation is endothermic.
+>Use cyclohexane as the common reference to locate the starting levels. Without that step the numbers alone have not explained stability.
+<Hydrogenation of benzene is 149 kJ mol⁻¹ less exothermic than the −354 kJ mol⁻¹ predicted for three localised C=C bonds. Both give cyclohexane. Benzene therefore starts at lower enthalpy, consistent with stabilisation by delocalisation.
+:A01C1 A01N1 A01W1
+~Different reference data are supplied|Rebuild the localised prediction. Compare both changes to the same product.
++If the ring is stabilised, why does it react at all? Watch what happens to bromine beside a localised double bond first.

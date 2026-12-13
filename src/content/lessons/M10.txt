@@ -1,0 +1,28 @@
+@M10|What cancels from a catalytic cycle?|25|entropy|W12|rate
+?A species cancels when two equations are added. Is that enough to identify a catalyst?|No. An intermediate can cancel too|Yes. Every species that cancels is a catalyst|Read the order of events. A catalyst is used and regenerated. An intermediate is formed and then used. Both disappear from the net equation.
+#Part one · A surface changes the route
+A catalyst provides an alternative route with lower activation energy and is regenerated overall. A **heterogeneous** catalyst is in a different phase from the reactants. The action occurs at its surface. Adsorption means attachment there. Absorption means entry into the bulk material.
+An **active site** is a place on the catalyst where reactants can attach and react. In a catalytic converter CO and NO adsorb at such sites on a metal such as rhodium or platinum. Interactions with the surface weaken bonds and bring reactants together. When the bonds rearrange, CO₂ and N₂ form. They **desorb**, leaving the surface and freeing sites for the next reaction. Strong adsorption can help bond breaking but excessively strong binding blocks sites.
+=2CO + 2NO → 2CO₂ + N₂
+^catalystSites
+#Contact process · Follow the oxygen
+=V₂O₅ + SO₂ → V₂O₄ + SO₃
+=2V₂O₄ + O₂ → 2V₂O₅
+In the first stage the oxidation number of vanadium falls from +5 to +4 and that of sulfur rises from +4 to +6. Oxygen restores V(V) in the second. Double the first line before adding. Both vanadium oxides then cancel, leaving 2SO₂ + O₂ → 2SO₃. The oxide is solid and the reactants are gaseous. These equations model the redox cycle.
+*Pause here and reconstruct both surface examples without looking. For the next part switch from an occupied surface site to an intermediate dissolved in the same phase as the reactants.
+#Part two · A dissolved carrier
+In **homogeneous** catalysis the catalyst and reactants are in the same phase. Consider iodide ions, I⁻, and peroxodisulfate ions, S₂O₈²⁻, in water. You may also see S₂O₈²⁻ called persulfate. Both reactant ions are negative, so they repel one another. Fe²⁺ offers a different sequence of encounters, involving oppositely charged ions and a lower activation barrier. A change of oxidation state makes the two stages possible.
+=S₂O₈²⁻ + 2Fe²⁺ → 2SO₄²⁻ + 2Fe³⁺
+=2Fe³⁺ + 2I⁻ → 2Fe²⁺ + I₂
+#When a product helps make more of itself
+Acidified MnO₄⁻ reacts slowly with ethanedioate at first. The Mn²⁺ produced acts as a catalyst. As more Mn²⁺ forms, the reaction speeds up. Eventually there is so little reactant left that the rate falls again. This is **autocatalysis**. Go back to the graph at the top of the page. The steeper the downward slope, the faster MnO₄⁻ is disappearing. The dashed curve represents a **seeded** run, with some Mn²⁺ present from the start. It has a shorter slow initial period.
+=2MnO₄⁻ + 16H⁺ + 5C₂O₄²⁻ → 2Mn²⁺ + 8H₂O + 10CO₂
+One formal model uses Mn³⁺ as an intermediate. MnO₄⁻ + 8H⁺ + 4Mn²⁺ → 5Mn³⁺ + 4H₂O followed by 2Mn³⁺ + C₂O₄²⁻ → 2Mn²⁺ + 2CO₂. These are balancing steps for the cycle, not a claim that each is a single collision.
+!In a mixture of peroxodisulfate and iodide, Fe²⁺ first reduces S₂O₈²⁻ to sulfate. The resulting Fe³⁺ oxidises I⁻ to iodine. Find the catalyst and intermediate, derive the net equation and show why the reaction can speed up.
+>Peroxodisulfate needs two electrons to form two sulfate ions. Each Fe²⁺ supplies one electron and becomes Fe³⁺, so the first stage uses two Fe²⁺ ions.
+>Two Fe³⁺ ions then oxidise two iodide ions to I₂. Both iron ions return to Fe²⁺. Cross out only identical particles in equal amounts on opposite sides.
+>The net left charge is −4 and the sulfate products total −4. The two iron species have different roles despite both cancelling.
+<Fe²⁺ is regenerated and Fe³⁺ is the intermediate. S₂O₈²⁻ + 2I⁻ → 2SO₄²⁻ + I₂. A lower-activation-energy route involving oppositely charged ions avoids the direct encounter of two anions.
+:M10C1 M10W1 M10X1
+~Two species disappear on adding equations|Check which was present first and which was produced during the route.
++The last task in this chapter takes a dissolved complex out of solution. What will the balance actually weigh?

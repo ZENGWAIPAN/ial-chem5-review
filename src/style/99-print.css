@@ -1,0 +1,69 @@
+@page{size:A4;margin:16mm 16mm 17mm}
+@media print{
+ :root,body{background:white;color:#111;font-size:11.3pt;line-height:1.45;print-color-adjust:exact;-webkit-print-color-adjust:exact}
+ header,footer,#notice,dialog,.skip,.print-tools,.no-print,.lesson-layout aside,.stepsnav,.stepfoot,button,.btn{display:none!important}
+ main,.printing,.reading,.wide,.lesson-layout,.lesson,.home{display:block!important;width:100%;margin:0;padding:0;max-width:none}
+ .longlesson{border:0;margin:0;padding:0}
+ h1{font-size:24pt!important}h2{font-size:17pt}h3{font-size:14pt}
+ h1,h2,h3,h4,.tag,.between,.paper-q>p:first-of-type{break-after:avoid}
+ .question,.paper-q,.plate,figure,.diagram,.steps li,.markbox,blockquote,tr,.equation,.note,.checkpoint,.space{break-inside:avoid}
+ .table-wrap{overflow:visible}table{font-size:10pt;table-layout:fixed}td,th{overflow-wrap:anywhere}thead{display:table-header-group}
+ .plate .diagram,.diagram{max-height:76mm;max-width:155mm;margin-inline:auto}
+ a{color:inherit;text-decoration:none}
+ .question,.worked,.checkpoint,.markbox{padding-top:3mm;margin:4mm 0}
+ .full-check:has(.check-drawings figure+figure){break-inside:auto}
+ .longlesson+.longlesson{break-before:page}
+ .note,.final-line{background:white;color:black;border-color:#333}
+ .space{border-bottom:1px solid #aaa}
+ .caption,figcaption,.tag,small,.mark,.smalltext{color:#373737}
+ details[open]>summary{list-style:none}
+ .answer h3,.answer h4{break-after:avoid}
+ p,li{orphans:2;widows:2}
+}
+
+.subparts p{padding-left:1.7em;text-indent:-1.7em}
+.subparts b:last-child{white-space:nowrap}
+.question:has(.subparts) .stem{font-size:1.05rem;line-height:1.58}
+.paper-q .answerBubbles{margin-block:1.1em}
+@media print{
+ .paper-q .subparts p{margin:.45em 0}
+ .paper-q .answerBubbles li+li,.paper-q .reasons li+li{margin-top:.23em}
+ .paper-q .reasons li{padding:.32em 0}
+ .paper-q li{break-inside:avoid}
+ .paper-q:has(.answer):has(.subparts){break-inside:auto}
+ .paper-q .answer>ol,.practical-end,.paper-q .subparts{break-inside:avoid}
+ .paper-q>.subparts+.answer h3{break-before:avoid}
+ .paper-q .answer p:has(+figure){break-after:avoid}
+ .table-wrap[data-wide]::before{display:none}
+ .practical-end h2{margin-top:4mm}
+ .paper-q .answer>h3{break-after:avoid}
+ .paper-q .answer p,.paper-q .answer blockquote{orphans:3;widows:3}
+ .paper-q>.between,.paper-q>.subparts{break-after:avoid}
+ .lesson-set .paper-q{padding-top:2.6mm}
+ .lesson-set h1{margin-top:2mm;font-size:20pt!important;break-after:avoid}
+ .lesson-set>p{break-after:avoid}
+}
+
+@media print{
+ .sr,#spoken{display:none!important}
+ .printing>:last-child,.printing>:last-child>:last-child,.practical-end>:last-child,.paper-q:last-child,.paper-q:last-child .answer>:last-child{margin-bottom:0;padding-bottom:0}
+ .printing:has(.practical-end) p{margin-block:.59em}
+ .practical-end .writeBlank>div{height:7.2mm}
+ .paper-q .plate:has(svg+svg) .diagram{max-height:56mm}
+ .paper-q .answer>p:first-of-type{break-inside:avoid}
+}
+
+@media print{
+ .paper-q:has(.answer){line-height:1.4}
+ .paper-q:has(.answer) p{margin-block:.48em}
+ .paper-q .answer h3{margin:.8em 0 .32em}
+ .paper-q .answer h4{margin:.8em 0 .3em}
+ .paper-q .answer .plate,.longlesson .full-check .plate{margin:.72em auto .85em}
+ .paper-q .answer blockquote,.paper-q .answer p:has(+.caption){break-after:avoid}
+ .longlesson .full-check{padding-bottom:0;margin-bottom:.45em;line-height:1.4}
+ .longlesson .full-check p{margin:.52em 0}
+ .longlesson .full-check h3{margin:.55em 0 .35em}
+ .longlesson>p:last-child{break-before:avoid;break-inside:avoid;margin-top:.45em}
+ .longlesson .full-check:last-of-type{break-after:avoid;padding-top:2mm;margin-top:2.5mm}
+ .longlesson .full-check .plate .diagram{max-height:72mm}
+}

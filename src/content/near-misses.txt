@@ -1,0 +1,106 @@
+R01N1|0.042|This would account for both sulfur atoms. What happens to the iron as Fe²⁺ becomes Fe³⁺?|0.00300|mol
+R01N1|0.024|This fits one iron and one sulfur. Check how many sulfur atoms there are in each FeS₂ unit.
+R03N1|0.44|That is the meter reading with red on the reference. Write 0 − E(metal) before solving for the metal potential.
+R04N1|0.23|That sign would favour the reverse reaction. The question specifies iodine as the oxidising agent. Put its reduction first in the subtraction.
+R04N1|1.31|Adding both entries treats both changes as reductions. Which half-equation releases electrons?
+R04N2|0.34|The two measurements share the red terminal. Subtract the second reading, keeping its negative sign in brackets.
+R04N2|-0.50|Check the last pair of clips. The reading with red on C is E(C) − E(A).
+R05N1|0.25|This is the reciprocal for a single reversed equation. What must happen to that value when the equation doubles?
+R05N1|16|The forward equation squared would give this. Check which direction the question uses.
+R05N1|0.50|Doubling coefficients changes the exponents in the equilibrium expression. Square the reciprocal.
+R05N2|1.7146|This is close to the result for a single electron. Count the electrons lost by one X atom before using n.
+R05N2|171.5|Check the quantity requested. Exponentiating gives K, while the question asks for ln K.
+R06N1|2.45|Both entries are reductions. Reverse the one that produces oxygen from peroxide before adding the potentials.
+R06N1|-1.09|That direction would make peroxide. The question starts with peroxide on both branches.
+R08N1|22.878|This is the iron mass in one pipetted portion. How many such portions are there in the original flask?|0.410|mmol
+R08N1|45.756|The mass fits a one-to-one ratio. Each acidified MnO₄⁻ accepts five electrons from five Fe²⁺ ions.|0.0820|mmol
+R08N1|9.1512|Check whether you divided by five at the reaction step. Fe²⁺ supplies just one electron, so you need more Fe²⁺ ions than MnO₄⁻ ions.
+R08N2|2|Two electrons are lost per vanadium ion. The question asks for the final oxidation number. Where did vanadium start?|1.025|mmol
+R08N2|1|Oxidation removes electrons. Check whether you subtracted the electron loss from the starting oxidation number.
+R09N1|69.342|This counts every iodine molecule in the reagent blank as evidence of copper. Subtract the blank titre before applying the mole ratio.
+R09N1|6.6802|This is the contribution from a tenth of the digest. The mass of brass refers to the full preparation.|1.315|mmol
+R09N1|33.401|One iodine molecule represents two Cu²⁺ ions as well as two thiosulfate ions. Write both links before cancelling.
+R09N1|133.604|A copper content above 100% is a warning here. Match both the copper and thiosulfate coefficients to one iodine molecule.
+R09N2|59.294|Check the residual iodine. Each I₂ accepts two electrons and uses two thiosulfate ions. Halve the titre amount before subtraction.|0.700|mmol
+R09N2|25.941|That mass fraction would use the iodine left over. Which difference gives the iodine that reacted with sulfite?|0.350|mmol
+R09N2|111.176|That estimate uses all of the iodine initially added. The back titre shows that some was left.|1.50|mmol
+R10N1|0.47619|The difference uses two separate balance readings. In the worst case their errors shift the difference in the same direction.|0.420|g
+R10N1|0.009524|This is the fractional uncertainty. Convert it to a percentage only at the end.
+M01N1|22|That is the electron count in the ion. Restore the three missing electrons to find the proton count of the neutral atom.
+M01N1|19|A positive ion has fewer electrons than protons. Add the charge to the electron count of the ion.
+M02N1|4|The sulfate charge is shared by two complex ions. Work out the charge of one bracket first.
+M02N1|1|This is the charge on a single bracket. Account for the two negative ligands before assigning the metal oxidation number.
+M02N2|3|Three en ligands each occupy two coordination sites. Count donor atoms before assigning any sites to water.|0.0120|mol
+M02N2|6|Six is the number of donor atoms. Subtract the number supplied by en to find how many come from water.
+M03N1|15|This counts every unordered pair. Remove the three opposite pairs, which meet at 180°.
+M03N1|24|Each right angle was visited from both of its bonds. Count each pair once.
+M04N1|750|A larger gap needs a higher photon energy. Check which side of the fraction contains wavelength.
+M04N1|450|A 25% rise in energy is not a 25% fall in wavelength. The product of energy and wavelength stays constant.
+M05N1|6|Six ligands are released. How many independently moving replacement ligands have been taken up?
+M05N1|2|Two ligands enter the complex, but six are released. Compare the number free on each side.
+M06N1|0.85|This would use the V(V) to V(IV) row. Check whether your starting ion has one oxygen or two.
+M06N1|0.49|The supplied reductant is oxidised. Reverse its half-equation or subtract its reduction potential.
+M06N2|36|That is the share starting at +4. Which starting ion has to surrender two electrons rather than one to reach +5?|1.80|mmol
+M06N2|82|Two electrons per atom would be right for pure V³⁺. Even the V(IV) in the mixture supplies one electron per atom.
+M07N1|0.981|That much zinc takes both chromium atoms only to +3. Account for a further electron on each to reach +2.
+M07N1|0.654|The change is four electrons per Cr atom. How many Cr atoms are in one dichromate ion?|0.00500|mol
+M07N2|21.60|This is the ideal volume if every peroxide molecule works. The delivered amount must also cover the 20% that does not.|5.40|mmol
+M07N2|17.28|A loss calls for more reagent than the ideal amount. Divide by the usable fraction to find the volume to add.
+M09N1|0.006|Four chloride ions enter, but six water molecules leave. Count the ligands in the starting ion.|1.50|mmol
+M09N1|0.012|Check the quarter of the original ions that stay unchanged. Their water molecules remain bound.
+M10N1|42|The question counts one turn per V₂O₅ unit. Each unit uses two vanadium atoms.|0.200|mol
+M11N1|3.242|That mass assumes complete recovery. Work backwards from the isolated salt through the percentage yield.|3.19|g
+M11N1|3.93|Check the molar masses at the two ends of the preparation. A mole of each contains one mole of copper, but the masses differ.
+M11N2|24|That is the percentage of copper itself. Convert the copper amount to the mass of the whole target salt.|0.120|g
+A01N1|31|This compares benzene with just two localised double bonds. First scale the diene value to three bonds.
+A01N1|-150|A lowering in the starting enthalpy has a negative sign. The requested stabilisation is the positive size of that lowering.
+A01N2|1.2|That is the measured spread. Let the longest distance reach its upper bound and the shortest reach its lower bound.
+A01N2|1.9|Two limits can widen the spread. Apply the uncertainty to both extremes.
+A03N1|0.750|That much oxygen would oxidise all the carbon to CO₂. One fifth of the carbon stays as solid carbon.
+A03N1|0.480|That oxygen would account for CO₂ alone. Which product contains all the hydrogen?|0.480|mol
+A03N2|59|That would allow unreacted benzene. Each ring here has already released at least one HBr. How many moles of HBr are left to account for a second substitution?|0.118|mol
+A03N2|82|This is the percentage of rings substituted once. Check the word “twice”.
+A04N1|64.41|Check whether the isolated yield has entered your atom economy. The equation alone determines how much reactant mass could end up in the ketone.
+A04N1|23.32|That is the mass share going to hydrogen chloride. The ketone gets the remainder.
+A05N1|0.0900|This treats every molecule as phenol. The two methyl groups block both positions adjacent to OH on half of the rings.
+A05N1|0.0450|That counts bromine for the unsubstituted phenol alone. Which position is still free on 2,6-dimethylphenol?|0.0150|mol
+N01N1|13.59|Check the methyl branch. The name gives four carbons in the main acid chain and one more on carbon 3.
+N01N1|10.69|Count the carboxyl carbon once, within the four-carbon parent chain. Then add the methyl substituent.
+N02N1|0.2512|The hydroxide concentration still needs to be divided by the initial amine concentration before conversion to a percentage.
+N02N1|0.05024|This looks like the fraction protonated. Change the fraction into a percentage at the last step.
+N03N1|5.40|Making that much amide would need 0.0800 mol of phenylamine, including the base used to capture acid. Check which reactant runs out first.|0.0400|mol
+N03N1|7.56|Only half the phenylamine is available for the organic product. The other half accepts protons.|0.0560|mol
+N04N1|0.0480|Check both branches. Each contributes this same amount of formal hydrogen atoms. Counting H₂ molecules would also give half the required number.
+N04N1|0.0800|Four [H] per molecule works for the nitrile. Check how many are needed to remove two O atoms from the nitro group as water.
+N05N1|0.00900|The measured gas accounts for only four fifths of the nitrogen produced. Correct the gas amount before subtracting.|0.00300|mol
+N05N1|0.00375|That is how much diazonium ion has decomposed. The coupling reaction needs what remains.
+N05N1|0.00960|The gas volume is smaller than the amount released would suggest. Divide the collected amount by 0.800 before using it.
+N06N1|25|This is the excess of one enantiomer over the other. The two percentages also have to add to 100.
+N06N1|37.5|A positive rotation requires more than half of the mixture to be the positive enantiomer under these assumptions.
+N07N1|5008|An open chain of 80 residues has only 79 links. Check whether you removed one extra water molecule.
+N07N1|6448|That is the sum before condensation. Take away one water molecule for each link in the chain.
+N08N1|59|That would fit a monoprotic acid. Each mole of this acid reacts with two moles of NaOH.|0.00200|mol
+N08N1|590|The full sample mass and the amount in one portion refer to different volumes. Scale the portion amount to 100.0 cm³.|0.00100|mol
+S01N1|46.67|This accounts for carbon and hydrogen together. What fraction of the original mass is left for oxygen?|0.280|g
+S01N1|100|Oxygen in the combustion products also comes from the oxygen supply. Work by difference using the starting sample.
+S01N2|3|This tells you how many CH₂O units make the molecular formula. Count the atoms in each unit.
+S01N2|4|One empirical unit has four atoms. Compare its mass with the molecular mass from the gas data.
+S01N2|90|That is the numerical relative molecular mass. Divide it by the empirical formula mass before counting atoms.
+S02N1|60|This is A’s share of the integrated area. Each molecule of B contributes twice as many protons to its chosen peak.
+S02N1|25|Check which molecule gives the three-proton signal. More molecules are needed to supply the larger area with fewer protons each.
+S04N1|1.3875|Check the formation of the organomagnesium reagent. Only 80% of the original amount reaches the CO₂ step.|0.0250|mol
+S04N1|1.48|This is the theoretical product mass from the reagent that formed. Apply the recovery of the next stage too.|0.0200|mol
+S04N2|2.22|This would use every molecule of the starting reagent. Check how much was destroyed before propanone arrived.
+S04N2|0.444|That mass corresponds to the amount of reagent lost to water. The remaining reagent forms the alcohol.|0.00600|mol
+S06N1|0.0378|The alcohol branch gives slightly more product than the acid branch. Which one limits the esterification?|0.0540|mol
+S06N1|0.052|That amount of acid reaches the final reaction. Account for the 70% isolated yield as well.
+S06N1|0.042|This uses the smaller theoretical branch. Compare the two recovered amounts before the final reaction.
+S06N2|80.435|That ratio fits the final esterification alone. Water has already formed once in the oxidation.
+S06N2|43.529|You included the 60 from ethanoic acid even though the first reaction makes it. Trace where each of its atoms entered the process.
+S07N1|50|One extraction leaves half the solute in water. Apply the same fraction to what remains when using fresh solvent.
+S07N1|66.667|That would be the recovery with one 20.0 cm³ portion. A second fresh portion acts on the diluted aqueous layer.
+S07N1|25|That is the percentage still in the water after two extractions. The question asks for the combined organic layers.
+S08N1|69|This treats all 3.00 g as salicylic acid. Use the assayed mass of the acid to set the theoretical yield.|3.00|g
+S08N1|90|This is just the ratio of the two measured masses. Check both the purity and the change in molar mass.
+S08N2|2.40|Some aspirin is still soluble in the cold solvent. Find the minimum volume before calculating how much stays in solution.
+S08N2|0.300|This is the aspirin in the cold mother liquor. The crystals are the part that has left that solution.|20.0|cm³

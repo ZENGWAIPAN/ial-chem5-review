@@ -1,0 +1,21 @@
+@R03|What belongs in the beaker?|19|ions|W01 W19|measure|12
+?You want the Fe³⁺/Fe²⁺ potential. A clean iron nail conducts well. Is it a suitable electrode?|No. Iron would introduce another redox couple|Yes. A metal always belongs with its own ions|Fe(s) can reduce Fe³⁺ to Fe²⁺. That would change the mixture you wanted to measure. Choose an inert surface.
+#Look for a solid conductor in the equation
+If the reduction produces the relevant conducting metal, the strip itself makes contact. Clean off surface oxide, rinse away debris and immerse enough metal for reproducible contact. If both forms are dissolved or neither conducts, use a suitable inert conductor such as platinum.
+%System|Contact on the right|What to control
+%Metal|Cu²⁺(aq) ¦ Cu(s)|Cu²⁺ concentration and a clean surface
+%Non-metal|2Cl⁻(aq) ¦ Cl₂(g) ¦ Pt(s)|Ion concentration and gas pressure at Pt
+%Two ions|Fe³⁺(aq), Fe²⁺(aq) ¦ Pt(s)|Each ion separately at the specified concentration
+The gas example is a diagram for interpreting data. In each case compare with the SHE to obtain the standard electrode potential. Measuring against a second known electrode gives a difference from that electrode instead.
+#Complete two paths
+A high-resistance voltmeter lets you measure close to the open-circuit e.m.f. It draws so little current that the concentrations change negligibly during measurement. Under a load, charge passes through the wire and the concentrations can change. Anions from a bridge can balance the rise in positive charge where a metal dissolves. Cations move towards the reduction side.
+A salt bridge supplies mobile ions and limits bulk mixing. Choose an electrolyte that does not precipitate or react with either half-cell. KNO₃ is useful in many classroom cells. KCl would remove Ag⁺ as AgCl. A metal wire cannot supply the missing ionic path through the two solutions.
+*Replace the bridge between trials. If you carry a drop of one ion into another cell, you have changed the chemistry as well as the apparatus.
+!A standard cell with the SHE on the left and Fe³⁺/Fe²⁺ on the right gives −0.77 V. Reconnecting the meter gives +0.77 V. A later reading is +0.72 V. What can you conclude?
+>The first two values have identical magnitude. Look at the terminals before assuming the ion concentrations changed. The red lead should be on the iron couple for this definition.
+>The smaller positive value cannot be explained by exchanging leads alone. Check temperature, both concentrations, contamination and contact. A lower Fe³⁺ to Fe²⁺ ratio is one plausible cause.
+>Test one explanation at a time. Repeat with fresh solutions of known concentration, holding the electrodes and temperature fixed. Do not claim a unique cause from one reading.
+<Swapping the leads accounts for the sign reversal. The smaller magnitude needs another explanation. For example, a lower [Fe³⁺] relative to [Fe²⁺] lowers the Fe³⁺/Fe²⁺ reduction potential. Repeat with fresh standard solutions at 298 K.
+:R03C1 R03W1 R03N1
+~Neither form conducts as a solid|Use an inert conductor. Check whether a proposed metal could itself react.
++Now imagine an exam paper replacing the beakers by a line of symbols. Each boundary represents something you can point to in the apparatus.

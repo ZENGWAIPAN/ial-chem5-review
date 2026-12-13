@@ -1,0 +1,21 @@
+@A02|What can an orange drop tell you?|14|electrophile|W13|polarise
+?A recording shows two tubes. One contains cyclohexene and the other benzene. Bromine is added in the dark under the same mild conditions, with no catalyst. Which mixture rapidly loses the orange colour?|The cyclohexene mixture|The benzene mixture, because a ring has six π electrons|Focus on the part of the molecule nearest Br₂. In cyclohexene a π pair is concentrated between just two carbons. It can shift the electrons in the approaching Br₂ molecule quite strongly.
+#Start with the bromine molecule
+Look at ethene on the left of the diagram. It gives us the simplest view of a localised C=C bond, the same feature you need to find in cyclohexene.
+In an isolated Br₂ molecule the two atoms share the bonding pair equally. There is no permanent dipole. As it approaches an alkene the high local electron density in the π bond repels the bonding electrons in bromine. This temporary shift is **polarisation**. The nearer Br becomes slightly positive, δ⁺, and the further one slightly negative, δ⁻. That end can accept an electron pair. A particle or site that accepts an electron pair to form a bond is an **electrophile**.
+#What happens to the carbon skeleton?
+In a non-aqueous, inert medium the usual addition product from cyclohexene is a dibromide. Two C–Br bonds form as the C=C becomes a single bond. Count the hydrogen atoms before and after. All ten stay in the organic product. In water the products can differ because water can also act as a nucleophile. Use rapid decolourisation as the observation.
+=C₆H₁₀ + Br₂ → C₆H₁₀Br₂
+#Move the same Br₂ towards benzene
+Benzene has more π electrons in total, but they are spread around six carbons. There is less locally concentrated π density to polarise Br₂ at one position. Addition would also sacrifice the stabilisation associated with delocalisation. Bromine colour persists under the comparison conditions.
+A **halogen carrier** such as FeBr₃ helps to polarise the Br–Br bond. The ring can attack. The first new bond temporarily interrupts delocalisation. Loss of H⁺ then restores it. The overall reaction is **substitution**.
+=C₆H₆ + Br₂ → C₆H₅Br + HBr
+*An orange organic layer can also arise when bromine moves between solvents. Track the bromine across both layers before calling a colour change a reaction.
+!An answer says ‘Benzene has more π electrons, so it reacts more quickly with bromine than ethene.’ Repair the reasoning and predict the organic products in an inert solvent, adding FeBr₃ for benzene only.
+>Circle the word ‘more’. It is true of the total π electron count. Now redraw the region close to an approaching Br₂ at a particular C–C bond.
+>Ethene has localised π electron density. Br₂ is readily polarised and addition gives BrCH₂CH₂Br. Check that all four original H atoms remain.
+>FeBr₃ helps generate the electrophile for benzene. One H is replaced, leaving an aromatic ring and forming HBr. Addition across the ring would lose the delocalised system.
+<Ethene’s localised π bond polarises Br₂ more readily than benzene’s delocalised π system. Ethene gives 1,2-dibromoethane by addition. With FeBr₃, benzene gives bromobenzene by substitution, restoring aromaticity.
+:A02C1 A02W1 A02X1
+~Bromine is present|Check for an isolated C=C, an activating group on the ring and a halogen carrier before predicting the product.
++If one H is leaving the ring, what exactly is taking its place? The answer sorts most of the reactions in the next lesson.

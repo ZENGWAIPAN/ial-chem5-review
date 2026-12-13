@@ -1,0 +1,51 @@
+E|Reduction at 298 K|E° / V
+E|Zn²⁺ + 2e⁻ ⇌ Zn|−0.76
+E|Fe²⁺ + 2e⁻ ⇌ Fe|−0.44
+E|Cr³⁺ + e⁻ ⇌ Cr²⁺|−0.41
+E|V³⁺ + e⁻ ⇌ V²⁺|−0.26
+E|Ni²⁺ + 2e⁻ ⇌ Ni|−0.25
+E|2H⁺ + 2e⁻ ⇌ H₂|0.00
+E|S₄O₆²⁻ + 2e⁻ ⇌ 2S₂O₃²⁻|+0.09
+E|Cu²⁺ + e⁻ ⇌ Cu⁺|+0.15
+E|Cu²⁺ + 2e⁻ ⇌ Cu|+0.34
+E|VO²⁺ + 2H⁺ + e⁻ ⇌ V³⁺ + H₂O|+0.34
+E|O₂ + 2H₂O + 4e⁻ ⇌ 4OH⁻|+0.40
+E|Cu⁺ + e⁻ ⇌ Cu|+0.52
+E|I₂ + 2e⁻ ⇌ 2I⁻|+0.54
+E|O₂ + 2H⁺ + 2e⁻ ⇌ H₂O₂|+0.68
+E|Fe³⁺ + e⁻ ⇌ Fe²⁺|+0.77
+E|Ag⁺ + e⁻ ⇌ Ag|+0.80
+E|VO₂⁺ + 2H⁺ + e⁻ ⇌ VO²⁺ + H₂O|+1.00
+E|Br₂ + 2e⁻ ⇌ 2Br⁻|+1.09
+E|O₂ + 4H⁺ + 4e⁻ ⇌ 2H₂O|+1.23
+E|Cr₂O₇²⁻ + 14H⁺ + 6e⁻ ⇌ 2Cr³⁺ + 7H₂O|+1.33
+E|Cl₂ + 2e⁻ ⇌ 2Cl⁻|+1.36
+E|MnO₄⁻ + 8H⁺ + 5e⁻ ⇌ Mn²⁺ + 4H₂O|+1.51
+E|H₂O₂ + 2H⁺ + 2e⁻ ⇌ 2H₂O|+1.77
+IR|Stretch and environment|Wavenumber / cm⁻¹
+IR|O–H in alcohol or phenol|3750–3200
+IR|N–H in amine|3500–3300
+IR|N–H in amide|3500–3140
+IR|O–H in carboxylic acid|3300–2500
+IR|C≡N|2260–2215
+IR|C=O in saturated ester|1750–1735
+IR|C=O in saturated alkyl aldehyde|1740–1720
+IR|C=O in alkyl carboxylic acid|1725–1700
+IR|C=O in alkyl ketone|1720–1700
+IR|C=O in aryl ketone or aryl carboxylic acid|1700–1680
+IR|C=O in amide|1700–1630
+IR|C=C in isolated alkene|1669–1645
+IR|C–C ring stretching in arene|1600, 1580, 1500, 1450
+NMR|Nucleus and environment|Approximate δ / ppm
+NMR|¹H in H–C–C (alkane)|0–1.7
+NMR|¹H in H–C–C(=O)|1.6–2.8
+NMR|¹H in H–C–O|2.8–4.3
+NMR|¹H on an alkene carbon|4.5–6.3
+NMR|¹H on an aromatic ring|6.5–8.3
+NMR|¹H in –CHO|9–10
+NMR|¹H in –COOH|10–12
+NMR|¹³C in C–C (alkane)|5–55
+NMR|¹³C in C–OH|55–75
+NMR|¹³C in an aromatic ring|110–160
+NMR|¹³C in C(=O)–O or C(=O)–N|165–185
+NMR|¹³C in aldehyde or ketone carbonyl|195–220

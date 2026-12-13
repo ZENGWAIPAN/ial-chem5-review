@@ -1,0 +1,16 @@
+20.1|S01.1 S02.1 S03.2|W17|Count C and H from their combustion products. Only then find the sample’s oxygen by difference. Check each proposed group against the proton signals.
+20.2|S04.2|W18|When two cuts seem possible, exchange the methyl groups. If the same pair of reagents returns, you have counted a route twice.
+20.3(i)|S05.3|S05X1|Ask whether a ketone carrying the same acid group would pass both tests. A positive result is useful only for the distinction it can make.
+20.3(ii)|S06.3|S06X1|Draw the part labelled R in full. Check which unsaturated bond must survive each stage of the route.
+20.3(iii)|S06.2|S07W1|Trace the first drop of condensed aldehyde. Will it enter a clean receiver or return to a flask containing an oxidising agent?
+20.3(iv)|S06.4|S06C2|Make each control specific enough to interrupt the route from a hazard to an injury. A flammable vapour and a corrosive splash need different precautions.
+20.4|S08.3|CP16|Reverse the yield calculation before converting grams to moles. You need more than 1.80 g as the theoretical yield to recover 1.80 g.
+20.5(i)|S07.1|S07W1|Trace two drops on the diagram, one in the water jacket and one in the inner tube. They must never meet.
+20.5(ii)|S07.6|S08C1|Draw the acid after it meets carbonate. Locate the charged species and check that the substance you want is still neutral.
+20.5(iii)|S07.5|S07N1|Compare the two densities in the same units. Label both containers until the layer carrying the product is confirmed.
+20.5(iv)|S07.8|S08N2|Identify the physical state of the product each time it reaches the filter paper. The part you keep changes as it cools.
+20.5(v)|S07.7|S07W2|A drying agent can remove traces of water. A complete layer of water calls for a different separation first.
+20.5(vi)|S07.2|S07C2|If the boiling temperatures are close, think about how to give the vapour more than one opportunity to become enriched.
+20.5(vii)|S07.4|S07W3|Use the sum of the vapour pressures to decide when boiling starts. Keep track of both components in the receiver.
+20.5(viii)|S07.9|W19|Keep the first and last readings separate. A midpoint alone throws away the width of the transition.
+20.5(ix)|S07.3|S07C2|Check that the thermometer samples the vapour you will actually collect. A pressure change can shift the reading even for the same substance.

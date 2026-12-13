@@ -1,0 +1,25 @@
+@N04|Where did the extra carbon come from?|19|electrophile|W18|aminePaths
+?A synthesis starts from bromoethane and ends at propan-1-amine. Can excess ammonia alone account for the product?|No. A new carbon source is needed|Yes. The amine gains a carbon when it gains nitrogen|Write the carbon count above each structure. NH₃ supplies no carbon. A cyanide ion can supply the missing one.
+#Keep the chain length
+For a primary halogenoalkane use excess ethanolic ammonia with heat under pressure in appropriate apparatus. The first product is an alkylammonium ion. Another ammonia molecule accepts a proton. The overall equation makes that second role visible.
+=CH₃CH₂Br + 2NH₃ → CH₃CH₂NH₂ + NH₄Br
+The product amine is also nucleophilic. It can attack remaining halogenoalkane, giving secondary and then further substitution products. A large excess of ammonia makes encounters with NH₃ more likely. It improves selectivity without guaranteeing a single product.
+#Give the chain one more carbon
+A primary halogenoalkane with ethanolic KCN under reflux can give a nitrile. The carbon end of cyanide forms the new C–C bond. Reducing the isolated nitrile with LiAlH₄ in dry ether followed by careful aqueous work-up, or with suitable catalytic hydrogenation, gives a primary amine. These are supervised reaction schemes. Cyanide reagents and strong hydride reagents require specialist controls.
+=CH₃CH₂Br + CN⁻ → CH₃CH₂C≡N + Br⁻
+=CH₃CH₂C≡N + 4[H] → CH₃CH₂CH₂NH₂
+In the first line one C arrives. In the second line **no carbon arrives**. The nitrile carbon is already present. It becomes CH₂, while N gains two H atoms.
+#Change a nitro group on a ring
+Heat nitrobenzene under reflux with tin and concentrated hydrochloric acid. Tin supplies electrons and acid supplies protons. In acid the amine is protonated. This is why the last reagent matters.
+=C₆H₅NO₂ + 6[H] → C₆H₅NH₂ + 2H₂O
+=C₆H₅NH₂ + H⁺ → C₆H₅NH₃⁺
+=C₆H₅NH₃⁺ + OH⁻ → C₆H₅NH₂ + H₂O
+The first equation records the functional group reduction. After reduction, adding sufficient alkali neutralises excess acid and frees phenylamine from the salt. The original ring C–N bond stays in place throughout.
+!Choose routes to butan-1-amine from 1-bromopropane and from 1-bromobutane. Explain a disadvantage of each choice.
+>Count the target including the terminal CH₂NH₂. It contains four C atoms. The three-carbon starting material must gain one C.
+>With 1-bromopropane, form CH₃CH₂CH₂CN using ethanolic KCN under reflux. This is already butanenitrile. The ethanolic mixture is unsuitable for the next stage. Isolate the dry nitrile. Reduce it with LiAlH₄ in dry ether then work up with water. Two stages and hazardous reagents are drawbacks.
+>The four-carbon halide needs no extra C. Excess ethanolic NH₃ and heating under pressure give the amine directly, but further substitution lowers selectivity.
+<Use CN⁻ substitution then nitrile reduction from the three-carbon halide. From the four-carbon halide use excess ethanolic NH₃ and heat under pressure. The former adds a hazardous step. The latter may give more highly substituted amines.
+:N04C1 N04N1 N04X1
+~The target amine has one extra carbon|Add it when forming the nitrile. Reduction changes C≡N into CH₂NH₂ without changing the carbon count.
++Phenylamine can keep its C–N bond through reduction. The next sequence adds another nitrogen to give a coloured molecule.

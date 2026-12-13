@@ -1,0 +1,10 @@
+18.1|A01.2|W13|Put the two starting levels above the same product. The shorter downward arrow starts lower. Diffraction tests distances and IR tests vibrations.
+18.2|A01.4|A01C3|One p orbital has two lobes. Counting a separate pair of electrons in each region would give too many electrons.
+18.3|A02.3|W13|Compare the electron density next to one approaching Br₂ molecule. The total number of π electrons is a different comparison.
+18.4(i)|A03.1|A03N1|Balance the complete reaction first. Soot tells you that not every carbon atom followed that equation in the flame.
+18.4(ii)|A03.2|A04W1|Track the second bromine atom and the hydrogen displaced from the ring. You need both to account for the by-product.
+18.4(iii)|A03.2|A04W2|Separate the acid which provides the nitrogen from the acid regenerated in the catalytic cycle.
+18.4(iv)|A03.3|A03C2|Start at a ring carbon and read outwards. Putting oxygen first would describe a different bond.
+18.4(v)|A03.2|A04X2|Compare what remains after Cl is removed from each reagent. In an acyl group the carbonyl carbon is one of the carbons added.
+18.5|A04.1|W14|Cover everything except the arrow tails. Each must touch a region that contains an electron pair before that step begins.
+18.6|A05.2|A05W2|A colour disappearing and a solid appearing are two observations. Count which ring H atoms are still available before drawing the product.

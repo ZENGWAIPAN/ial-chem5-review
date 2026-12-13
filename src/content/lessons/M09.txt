@@ -1,0 +1,21 @@
+@M09|Does deep blue mean more copper?|18|equilibrium|W10 W11|ligands
+?A pale blue solution becomes deep blue as more ammonia is added. Can the colour intensify while the total concentration of copper falls?|Yes. Different complexes absorb differently|No. A stronger colour must mean more copper per unit volume|Adding ammonia increases the volume and changes the absorbing species. You can compare intensities as concentrations only under controlled conditions for the same absorber.
+#Keep the precipitate in the story
+A few drops of aqueous ammonia remove protons from coordinated water and a pale blue solid forms. Excess ammonia can then form a soluble ammine. In the first line NH₃ accepts protons. In the second it supplies lone pairs directly to copper.
+=[Cu(H₂O)₆]²⁺ + 2NH₃ → [Cu(H₂O)₄(OH)₂](s) + 2NH₄⁺
+=[Cu(H₂O)₄(OH)₂](s) + 4NH₃ ⇌ [Cu(NH₃)₄(H₂O)₂]²⁺ + 2OH⁻ + 2H₂O
+For a question asking for the overall **ligand substitution from the aqua ion**, you can show the net exchange directly. Both complexes have six donors, in a distorted octahedral arrangement. The four ammonia ligands replace four waters.
+=[Cu(H₂O)₆]²⁺ + 4NH₃ ⇌ [Cu(NH₃)₄(H₂O)₂]²⁺ + 4H₂O
+#Exchange with chloride
+=[Cu(H₂O)₆]²⁺ + 4Cl⁻ ⇌ [CuCl₄]²⁻ + 6H₂O
+The chlorido complex is yellow in the simplified comparison. A mixture with blue aqua species can look green. A change of overall charge from +2 to −2 does not require reduction. Add the four ligand charges to +2 and check.
+=[Co(H₂O)₆]²⁺ + 4Cl⁻ ⇌ [CoCl₄]²⁻ + 6H₂O
+Pink octahedral cobalt(II) becomes blue tetrahedral chloridocobaltate(II) at high chloride concentration. Adding water dilutes chloride and favours the aqua side. Changes in ligands and geometry change d-level splitting, so different wavelengths are absorbed.
+!A blue chloride-rich cobalt solution turns pink on dilution, while a green copper mixture becomes bluer. A draft attributes both observations to oxidation by water. Test the draft.
+>Write the charge equation for [MCl₄]²⁻. The metal contributes +2. The six neutral water ligands of the aqua species also leave the metal at +2.
+>Both ligand equilibria move towards the aqua complexes on dilution. Identify the final colour for each metal separately.
+>Use both equations to check that no electrons have been supplied or consumed. The charge of a bracket is not an oxidation number.
+<Both metals remain in oxidation state +2. Dilution lowers [Cl⁻], favouring the pink cobalt aqua ion and the blue copper aqua ion. The altered ligand fields change the visible absorption.
+:M09C1 M09N1 M09W1
+~The complex charge changes|Include the charge of every incoming ligand before concluding that redox occurred.
++A metal that does change oxidation number may return to its original state. That is the starting point for a catalytic cycle.

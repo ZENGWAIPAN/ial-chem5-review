@@ -1,0 +1,25 @@
+@R02C1|16.2 16.4|Select|1|Why is a reference electrode needed for a table of standard electrode potentials?
+?The measurable quantity is a difference between two electrodes~A reproducible reference lets laboratories compare half-cells on a common scale.|Hydrogen always supplies the electrons~It can be reduced or oxidised, depending on its partner.|A salt bridge cancels the reference potential~The bridge allows ionic movement. The zero is assigned by convention.|Platinum has no electrons available~It conducts electrons and supplies a surface for the equilibrium.
+!I mistook the assigned zero for a chemical property|Where does the second lead make contact?|A reference fixes the scale for comparing readings.
+@R02W1|16.3(i) 16.3(ii) 16.3(iii) 16.4|Draw|2|Sketch the reference half-cell for a table at 298 K. Label the conductor, gas, pressure, solution and concentration. Explain the use of the rough black coating.
+>Show a conducting platinum electrode in contact with the solution and gas, wired to a high-resistance meter.|Show H₂ at 100 kPa in contact with 1.00 mol dm⁻³ H⁺ at 298 K.|Platinum black provides a large catalytic area for rapid establishment of the H⁺/H₂ equilibrium.
+<Platinised Pt contacts H₂(g) at 100 kPa and H⁺(aq) at 1.00 mol dm⁻³, at 298 K. The large catalytic area helps the equilibrium become established rapidly.
+^she
+!I specified the acid bottle instead of the ion concentration|Label the phase that actually touches Pt.|Replace an acid formula on its own with a value for [H⁺].
+~The coating conducts.|State the benefit of the extra surface area.|A gas inlet over a submerged Pt foil and a gas shroud around platinised Pt are both acceptable.
+@R02C2|16.2 16.3|Predict|2|An agreed reference has potential +0.20 V relative to the SHE. A test electrode on the right gives −0.15 V relative to this new reference on the left. What would be reported relative to the SHE under the same conditions?
+?+0.05 V~E(test) − 0.20 = −0.15, so E(test) is +0.05 V.|−0.35 V~Subtracting the reference again shifts the zero in the wrong direction.|+0.35 V~The signed reading is negative. The test electrode lies below the new reference.|−0.15 V~This is still measured relative to the new reference.
+!I changed the zero without translating the reading|Put both references on one vertical scale.|The test electrode is 0.15 V below +0.20 V.
+@R03C1|16.5(ii) 16.6|Select|1|Which choice measures the Fe³⁺/Fe²⁺ system while minimising changes in composition?|12
+?Pt and a high-resistance voltmeter~Pt conducts without introducing another iron couple and very little current flows.|Fe and a high-resistance voltmeter~Iron can react directly with Fe³⁺ even with no external current.|Pt and a low-resistance ammeter~The current changes the concentrations you are trying to maintain.|Graphite and a wire in place of the bridge~A wire does not carry ions between the solutions.
+!I chose an electrode that reacts with the ions|Check whether the metal is in the half-equation.|Separate what conducts electrons from what conducts ions.
+@R03W1|16.5(i) 16.6|Explain|2|An Ag⁺/Ag half-cell and a non-metal half-cell are connected with a KCl bridge. White solid forms at the silver end. Explain the change in the reading you would expect if the red lead is on the silver electrode on the right, with the other half-cell unchanged. Ignore any junction potential. Suggest a change.|12
+>Ag⁺ + Cl⁻ → AgCl(s). Removing Ag⁺ lowers its dissolved concentration.|The Ag⁺/Ag reduction potential falls. With silver on the right the measured right-minus-left value falls.|A fresh KNO₃ bridge avoids introducing a precipitating ion for Ag⁺, provided it suits the other half-cell.
+<Chloride removes Ag⁺ as AgCl(s), lowering [Ag⁺] and hence E(Ag⁺/Ag). The right-minus-left potential falls. Use a fresh, compatible KNO₃ bridge with uncontaminated solutions.
+!I assumed any soluble salt works in a bridge|Ask what the bridge anion can remove.|Write the precipitation equation, then revisit the right-hand potential.
+~KCl changes the concentration.|Name the removed ion and link its loss to the measured sign.|Any compatible inert bridge electrolyte is acceptable.
+@R03N1|16.5(i) 16.6 16.7|Calculate|2|A hydrogen reference is on the left. Red is clipped to that reference and the black lead to an unknown metal half-cell. The meter gives +0.44 V. Calculate E° of the metal couple in V if all conditions are standard.|12
+=-0.44|V|0.0005
+>The reading is E(red) − E(black). The red potential is zero.|Rearrange 0 − E(metal) = +0.44 V.
+<E°(metal) = −0.44 V.
+!I subtracted left from right for a meter reading|Identify the metal connected to black.|Start the meter calculation at zero, the red terminal here.

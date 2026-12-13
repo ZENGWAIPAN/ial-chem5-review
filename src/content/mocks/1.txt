@@ -1,0 +1,226 @@
+@1|Paper 1|CBADABDCBDACDACBDACB
+#A|1|An iron electrode in Fe²⁺(aq) is on the left of a standard cell. A nickel electrode in Ni²⁺(aq) is on the right. The positive terminal of a high-resistance voltmeter is connected to the right.
+?a|R04|16.7 16.10|2|Calculate|Using the Data Booklet, what is the initial voltmeter reading?|+Subtract signed negative potentials
+=+0.19 V~The reading is −0.25 − (−0.44) V.|−0.69 V~This adds the two reduction potentials without reversing the left reaction.|−0.19 V~The terminals or the order of subtraction have been reversed.|+0.38 V~Each half-equation involves two electrons, but a potential is not doubled.
+!I added two negative reduction potentials|Use the right-hand value minus the signed left-hand value.
+?b|R05|16.9|2|Predict|Only the nickel solution is diluted at constant temperature. Assume both ions remain in solution and other conditions are unchanged. What happens to the signed reading?|Relate concentration to the right-hand term
+=It falls as the tendency of Ni²⁺ to be reduced decreases~The right-hand reduction becomes less favourable. The signed difference falls.|It rises because the nickel half-cell now contains less positive charge~A solution remains electrically neutral. The change in Ni²⁺ concentration lowers this reduction potential.|It is unchanged because a solid electrode has unit activity~The dissolved nickel ions still enter the equilibrium.|It becomes zero as soon as any water is added~No particular dilution has been specified. There is no reason for exact cancellation.
+!I changed the sign of the effect of dilution|Write Ni²⁺ + 2e⁻ ⇌ Ni, then locate that electrode in the subtraction.
+#A|2|A sample of benzene is compared with a hypothetical molecule in which the same six-membered ring has three separate, localised C=C bonds. The two models give the same fully hydrogenated product.
+?a|A01|18.1|2|Calculate|The hypothetical molecule lies 156 kJ mol⁻¹ above benzene. Hydrogenation of benzene has ΔH = −201 kJ mol⁻¹. What is the implied enthalpy change for hydrogenation of one isolated C=C bond?|+Recover a reference enthalpy from a common final state
+=−119 kJ mol⁻¹~The higher starting point gives a 357 kJ mol⁻¹ drop. Divide the negative change by three.|−15 kJ mol⁻¹~Subtracting 156 from 201 makes the higher starting point release less energy.|−52 kJ mol⁻¹~This divides the difference alone by three.|−357 kJ mol⁻¹~That is the hypothetical change for all three double bonds.
+!I treated a stabilisation difference as a hydrogenation enthalpy|Draw the two drops to a common product before dividing.
+?b|A01|18.1 18.2|2|Assess|Which observation most directly conflicts with a fixed pattern of alternating short and long bonds in the ground state?|Identify a structural test of localisation
+=Diffraction gives the same internuclear C–C distance at all six positions~This directly tests the predicted alternation in length.|Combustion produces carbon dioxide~Both patterns contain carbon and can burn to carbon dioxide.|The formula is C₆H₆~The proposed models were constructed to have that formula.|Complete hydrogenation uses three H₂ molecules per molecule~Both models lead to cyclohexane with the same atom balance.
+!I chose evidence that both models predict|Ask which observation would differ if the proposed bond lengths really alternated.
+#A|3|In [Co(en)₂Cl₂]Cl, en is the neutral ligand H₂NCH₂CH₂NH₂. Both N atoms of each en ligand are bonded to cobalt.
+?a|M02|17.6 17.10 17.16|2|Deduce|Which pair gives the oxidation number and coordination number of cobalt, in that order?|Separate charge accounting from donor counting
+=+3 and 6~The complex has charge +1. Two coordinated chlorides require Co to be +3. Four N and two Cl atoms donate.|+2 and 6~This treats the complex ion as neutral and ignores the separate chloride.|+3 and 4~There are four ligands but six donor atoms.|+3 and 7~The counter-ion is outside the coordination sphere.
+!I counted a counter-ion as a ligand|Balance charge inside the brackets, then count the directly bonded atoms.
+?b|M01|17.2|2|Deduce|Cobalt has atomic number 27. What is the d-electron count on the central ion?|Remove 4s electrons before 3d electrons
+=6~The free atom has 3d⁷4s² outside argon. Remove two 4s electrons and one 3d electron.|4~This removes all three electrons from 3d before removing any 4s electrons.|7~This is the d count for Co²⁺.|9~This counts the neutral atom’s 4s electrons as d electrons.
+!I removed 3d electrons before 4s|Find the total electrons left after allowing for the charge and the argon core.
+#A|4|Hydrogen peroxide decomposes in aqueous solution. Consider the disproportionation and the effect of adding a catalyst.
+?a|R06|16.14 16.13|2|Determine|In the oxidation half of the disproportionation of H₂O₂, what are the product containing oxygen and the change in oxidation number per oxygen atom?|Trace the oxidation branch of disproportionation
+=O₂ and an increase of 1~Oxygen in peroxide goes from −1 to zero in O₂.|H₂O and a decrease of 1~This describes the reduction branch.|O₂ and an increase of 2~The starting value is −1 in peroxide, not −2.|H₂O and an increase of 1~Oxygen in water has the lower oxidation number.
+!I treated every oxygen atom as −2|Start with the formula of the neutral peroxide.
+?b|R05|16.11 16.12|3|Deduce|A catalyst is added to a closed system at constant temperature. Which quantity for this reaction can change as a direct result?|Distinguish rate from the standard driving force
+=Time taken to reach a specified fraction of equilibrium conversion~A catalyst can lower the barrier and shorten the time without changing the equilibrium.|The equilibrium constant~At fixed temperature the equilibrium constant for the same equation is fixed.|The standard cell potential~The same initial and final states retain the same standard free-energy change.|The standard total entropy change for the equation~The standard reaction change is independent of the path.
+!I used the equilibrium constant as a rate measure|Separate a time measurement from a state function.
+#A|5|An alkaline hydrogen–oxygen fuel cell operates ideally. In a short run 0.0800 mol H₂ reacts completely.
+?a|R07|16.19|2|Calculate|What amount of OH⁻ is formed at the oxygen electrode during this run?|+Combine half-equation ratios with an amount
+=0.160 mol~Each H₂ supplies two electrons. Each electron used at the oxygen electrode forms one OH⁻.|0.0400 mol~This is the amount of O₂ consumed.|0.0800 mol~One H₂ supplies two electrons, giving two hydroxide ions at the oxygen electrode.|0.320 mol~Four hydroxide ions form per O₂, while the stated amount is for H₂.
+!I used the coefficient for the wrong gas|Count electrons released by the fuel before counting hydroxide made at the other electrode.
+?b|R07|16.18 16.19|2|Explain|Why does the ideal overall equation show no net production of hydroxide ions?|Account for an ion transported between electrodes
+=They are consumed at the hydrogen electrode at the same molar rate~Add the two balanced half-equations for the same electron transfer. The hydroxide terms cancel.|They are spectators at each electrode and so can be omitted~A spectator stays unchanged in an individual reaction. OH⁻ is formed or used in the separate half-equations.|They act as the reducing agent at the oxygen electrode~O₂ is reduced by electrons from the external circuit. OH⁻ is formed there.|They are removed by H⁺ released into the solution at the oxygen electrode~In the alkaline half-equation water and O₂ accept electrons to make OH⁻. No free H⁺ is released there.
+!I removed a species from both half-equations because it cancels overall|Check the hydrogen electrode reaction in alkali.
+#A|6|The skeletal formulae of two amines have been translated into structural formulae. P is C₆H₅NH₂ and Q is C₆H₅CH₂NH₂.
+?a|N02|19.3|2|Compare|Which account of their aqueous basicity is correct?|Locate the lone pair relative to an aromatic ring
+=Q is stronger because the CH₂ group prevents direct overlap of the N lone pair with the ring~The pair on Q is more available to a proton.|P is stronger because delocalisation makes its lone pair more available to a proton~Delocalisation reduces availability of the pair for bonding to H⁺.|P is stronger because it has fewer carbon atoms~Chain length alone does not determine this comparison. The connection to the ring matters.|They are equally basic because each N is bonded to two H atoms~The remaining bond to a carbon in a different environment matters.
+!I judged basicity by counting N–H bonds|Trace the path from N to the nearest ring carbon.
+?b|N04|19.4(ii) 19.5|2|Identify|Which starting material gives Q in a single reduction followed by suitable work-up?|Preserve connectivity when reducing a nitrile
+=C₆H₅CN~The carbon of the nitrile becomes CH₂ and remains bonded to N.|C₆H₅NO₂~Reduction leaves nitrogen bonded directly to the ring and gives P.|C₆H₅CH₂CN~There would be two carbon atoms between N and the ring.|C₆H₅CHO~There is no nitrogen source in a simple reduction of this aldehyde.
+!I failed to keep the nitrile carbon in the product|Work backwards from the carbon directly attached to NH₂.
+#A|7|Glycine and alanine can be joined in either order to give a mixed dipeptide. Both amino acids are present. No cyclic product forms.
+?a|N06|19.11(iii)|2|Determine|How many oxygen atoms are there in each neutral dipeptide molecule?|Account for oxygen lost during condensation
+=3~The starting pair contains four oxygen atoms. One is lost in water, leaving one peptide carbonyl and a carboxyl group.|2~One peptide link loses only one oxygen in a single water molecule.|4~This retains both starting carboxyl groups unchanged.|5~This adds water to separate amino acids instead of removing it during condensation.
+!I removed the whole carboxyl group to make a peptide bond|Identify the carbonyl that stays in the link.
+?b|N06|19.11(i) 19.11(iii)|3|Predict|What is the predominant form of Gly–Ala in strong aqueous alkali before hydrolysis? Assume only the free amino and carboxyl ends can change protonation.|Read sequence and assign both terminal charges
+=H₂NCH₂CONHCH(CH₃)COO⁻~The free amino end belongs to glycine and is unprotonated. The alanine carboxyl group is deprotonated.|H₂NCH(CH₃)CONHCH₂COO⁻~The charge fits, but this sequence is Ala–Gly.|H₃N⁺CH₂CONHCH(CH₃)COO⁻~This zwitterion retains a proton at the amino end.|H₂NCH₂CONHCH(CH₃)COOH~A free carboxyl group loses a proton in strong alkali.
+!I reversed the order of a dipeptide|Read from the free amino end first, then apply the stated pH.
+#A|8|Two samples each contain a single aromatic compound. U is phenol and V is methoxybenzene, C₆H₅OCH₃. Consider the intact neutral molecules.
+?a|A05|18.6 20.3(i)|3|Explain|The ring in V also undergoes electrophilic substitution more readily than benzene. Which feature of V helps to account for this?|Apply the oxygen lone-pair argument to an ether
+=An oxygen lone pair can overlap with the ring π system~The O atom remains bonded directly to the ring. Electron donation increases ring electron density.|The methyl carbon forms a double bond to the ring~The methyl group is separated from the ring by O.|The ring has lost its delocalised system before attack~The starting ring is aromatic and still has a delocalised π system.|Methoxybenzene donates an O–H proton to the electrophile~V has no O–H bond.
+!I thought oxygen donation required a phenolic proton|Look at what is still directly attached to the ring.
+?b|S02|20.1|2|Deduce|How many separate proton-decoupled ¹³C signals are expected for V, ignoring accidental overlap?|Combine ring symmetry with a side-chain environment
+=5~There are four ring carbon environments and one methoxy carbon.|4~This counts the four environments of the ring alone.|6~Positions 2 and 6 are equivalent, and so are 3 and 5.|7~This counts all carbons separately, ignoring symmetry.
+!I stopped counting at the edge of the ring|Mark the equivalent pairs and include the methoxy carbon.
+#A|9|The molecule CH₃CH₂CH₂COCl reacts separately with excess ammonia and with excess methylamine.
+?a|N03|19.7|2|Identify|Which neutral organic product forms with methylamine?|Track the source of an N-substituent
+=N-Methylbutanamide~The acid-derived chain contains four carbons and CH₃ arrives attached to N.|Pentanamide~The extra carbon stays on N rather than extending the acyl chain.|N-Methylpropanamide~Include the carbonyl carbon in the parent chain.|Butanamide~This is the product with ammonia.
+!I treated a substituent on N as part of the parent chain|Replace Cl first and name the group attached to N separately.
+?b|N03|19.7|2|Calculate|In the reaction with ammonia, all HCl is captured by excess reagent. How much NH₃ in total is used to make 4.35 g of amide of molar mass 87.0 g mol⁻¹ with no losses?|+Convert product mass and allow for acid capture
+=0.100 mol~There are 0.0500 mol of product and two molecules of ammonia consumed per amide.|0.0250 mol~This reverses the coefficient ratio.|0.0500 mol~This accounts only for ammonia incorporated into the amide.|0.150 mol~Only one additional NH₃ is needed per HCl.
+!I missed the base used to capture HCl|Count both nitrogen-containing products.
+#A|10|A mixture contains only a water-insoluble neutral ester, an excess of a carboxylic acid and traces of water. Assume that the ester does not hydrolyse during a brief cold wash.
+?a|S07|20.5(ii) 20.3(iv)|2|Explain|Why must pressure be released carefully when aqueous sodium carbonate is used for the wash?|Connect the gas hazard to neutralisation
+=Acid reacts with carbonate to give CO₂~Gas formation can raise pressure in the separating funnel.|The ester hydrolyses, releasing CO₂~Hydrolysis is excluded here. Even hydrolysis of a simple ester would not itself release CO₂.|The acid displaces H₂ from the sodium ions~Sodium in the carbonate is already present as Na⁺. The acid is reacting with a base, not with sodium metal.|Shaking alone decomposes dissolved carbonate to CO₂~The proton source matters. The gas comes from reaction with the residual carboxylic acid.
+!I linked the gas to the ester|Write the carbonate neutralisation equation and identify the gas.
+?b|S07|20.5(v)|1|Choose|Which sequence is appropriate after the wash once the layers have separated?|Put removal of bulk and residual water in order
+=Separate the organic layer, dry it with anhydrous MgSO₄ and filter~Bulk water is removed before traces. Remove the drying agent before the next stage.|Add anhydrous MgSO₄ before removing either layer, then filter~The large aqueous layer would consume the drying agent. Separate the two liquids first.|Separate the organic layer, shake it with aqueous MgSO₄ and filter~A drying agent must be able to take up residual water. Aqueous MgSO₄ introduces more water.|Separate the aqueous layer and acidify it to recover the ester~Acidification would regenerate the carboxylic acid from its salt. The ester remains in the organic layer.
+!I dried the wrong fraction|Identify the product layer before proposing a drying agent.
+#B|11|A technician converts all the copper in a 2.000 g contact strip into Cu²⁺(aq) and makes up the solution to 250.0 cm³. Excess iodide is added to separate 25.00 cm³ portions. Each portion forms iodine and CuI(s). Only copper reacts with iodide in this sample. The iodine is titrated with 0.1000 mol dm⁻³ sodium thiosulfate. I₂ + 2S₂O₃²⁻ → 2I⁻ + S₄O₆²⁻.||13b
+%Titration|Rough|1|2|3
+%Initial / cm³|0.00|0.30|1.10|0.70
+%Final / cm³|21.70|21.55|22.25|22.20
+$a|R09|16.15 16.1|2|Write|Write the ionic equation for the reaction between Cu²⁺ and I⁻. Include state symbols. Treat the iodine as dissolved I₂.|3
+>Identify copper(I) and iodine|Show Cu²⁺ and I⁻ forming CuI(s) and I₂, without spectator ions.
+>Balance atoms, charge and states|2Cu²⁺(aq) + 4I⁻(aq) → 2CuI(s) + I₂(aq).
+<2Cu²⁺(aq) + 4I⁻(aq) → 2CuI(s) + I₂(aq).
+!I used iodide only as an electron donor|Allow two I⁻ ions to bind to the two Cu⁺ ions as well.|2Cu²⁺ + 2I⁻ → 2Cu⁺ + I₂.|A correct redox step followed by precipitation is equivalent if both stages and the specified states are shown.
+$b|R09|16.15 16.17(ii)|2|Calculate|Select the accurate titres agreeing within 0.10 cm³ and calculate the mean titre. Show your selection.|3
+>+Subtract each pair of readings|Accurate titres are 21.25, 21.15 and 21.50 cm³.
+>+Select and average concordant readings|Use 1 and 2 only and obtain 21.20 cm³.
+<Trials 1 and 2 differ by 0.10 cm³. Mean = (21.25 + 21.15) / 2 = 21.20 cm³. Omit the rough and trial 3.
+!I compared final readings instead of delivered volumes|Subtract each initial reading before deciding which trials agree.|The final readings in trials 2 and 3 are closest.|An unambiguous annotated table and mean earn both marks.
+$c|R09|16.15 16.17(ii)|3|Calculate|Calculate the percentage by mass of copper in the strip. Take Cu = 63.5. If you did not obtain a mean, use 21.00 cm³.|6
+>+Convert concentration and volume to amount|For 21.20 cm³ the portion uses 2.120 × 10⁻³ mol S₂O₃²⁻.
+>+Combine the two stoichiometric ratios|Two Cu²⁺ give one I₂ which reacts with two S₂O₃²⁻, giving 2.120 × 10⁻³ mol Cu²⁺ in the portion.
+>+Scale and convert amount to mass|The strip contains 0.02120 mol or 1.3462 g Cu.
+>+Compute a mass percentage|100 × 1.3462 / 2.000 = 67.31%, accepting 67.3%.
+<The amount of Cu²⁺ equals the amount of thiosulfate in each titration. Mass percentage = 0.1000 × 0.02120 × 10 × 63.5 × 100 / 2.000 = 67.31%.
+!I halved for iodine but forgot to double for copper|Write the mole ratios on either side of one I₂ molecule.|The portion contains 1.060 mmol Cu²⁺.|Follow through the quoted mean. Using the supplied 21.00 cm³ gives 66.675%, or 66.7%.
+$d|R10|16.16|2|Calculate|Each burette reading has a maximum absolute uncertainty of ±0.05 cm³. Calculate the maximum percentage uncertainty in a separate trial with a titre of 24.60 cm³.|3
+>+Combine absolute bounds on a difference|Maximum absolute uncertainty is ±0.10 cm³.
+>+Express the bound as a percentage|100 × 0.10 / 24.60 = 0.407% approximately.
+<Each titre uses two readings. The maximum percentage uncertainty is ±0.407%.
+!I used only the final reading’s uncertainty|Two readings could err in opposite directions.|0.05 / 24.60 × 100 = 0.203%.|Accept 0.41% or a correctly rounded value with the two-reading calculation.
+$e|R09|16.17(ii)|1|State|Starch is added near the end-point. State the observable change in the liquid at the end-point, allowing for the solid present.|2
+>Distinguish liquid colour from precipitate|The last blue-black colour disappears, leaving colourless liquid above the pale CuI solid.
+<The blue-black colour disappears. The suspension may still look off-white because of CuI.
+!I expected a transparent flask even with a precipitate|Describe the starch colour separately from the solid.|The mixture becomes clear.|Accept disappearance of the last blue or blue-black colour.
+#B|12|An octahedral nickel(II) complex reacts with 1,2-diaminoethane, en. The simplified equilibrium is [Ni(H₂O)₆]²⁺ + 3en ⇌ [Ni(en)₃]²⁺ + 6H₂O. In a comparison using six neutral monodentate ligands, all six waters are also displaced. Assume similar enthalpy changes and comparable solvent effects.
+$a|M02|17.5 17.16|2|Draw|Draw one en ligand bonded to Ni²⁺. Show the two donor atoms, the full carbon chain and the origin of each bonding pair. Omit all other ligands.|5d
+>Retain the ligand skeleton|H₂NCH₂CH₂NH₂ with each N at an end and both attached to the same Ni²⁺.
+>Show the two donations|Two coordinate arrows point from N lone pairs towards Ni²⁺.
+<The two nitrogens of H₂NCH₂CH₂NH₂ donate one pair each to the same Ni²⁺ centre, forming a five-membered ring.
+^nickelEn
+!I pointed a coordinate arrow away from the acceptor|Check which atom originally held each pair.|Two N atoms are bonded to Ni with no indication of the source of the pairs.|Displayed or unambiguous structural drawings with both donation directions are acceptable.
+$b|M05|17.25|3|Explain|Explain why the en exchange can have a larger equilibrium constant than the monodentate exchange under the given assumptions. Address particle counts and the role of enthalpy.|5
+>Compare particle counts for both reactions|The en equation has four particles giving seven. The monodentate case has seven giving seven in the same simple count.
+>Explain the entropy effect|More independently moving species favour a greater increase in system entropy for en.
+>Link to equilibrium within the assumptions|Similar enthalpy changes imply similar surroundings terms at the same temperature. A more positive total standard entropy change means larger ln K.
+<Exchanging three en ligands releases six waters, increasing the count from four to seven. Six monodentate ligands leave the count unchanged. Greater freedom to distribute particles tends to raise system entropy more for en. With similar enthalpy and solvent effects this gives a larger total entropy change and hence a larger K.
+!I argued from ligand number without comparing the whole equations|Count liberated water molecules in both exchanges and link the difference to total entropy.|There are fewer en molecules, so the complex is more stable.|A free-energy comparison at fixed temperature with a clear entropy argument is equivalent. Counts alone need not predict real stability constants.
+$c|M04|17.8 17.11(ii)|3|Calculate|In a simplified model one absorption maximum moves from 620 nm to 510 nm on ligand exchange. Use energy per mole = Nₐhc / λ. Calculate the increase in the corresponding energy gap in kJ mol⁻¹. Use h = 6.63 × 10⁻³⁴ J s, c = 3.00 × 10⁸ m s⁻¹ and Nₐ = 6.02 × 10²³ mol⁻¹.|6p
+>+Convert both wavelengths|Use 620 × 10⁻⁹ and 510 × 10⁻⁹ m in the energy expression.
+>+Calculate two reciprocal energies|The energies are about 193.1 and 234.8 kJ mol⁻¹, or use the difference of reciprocals.
+>+Calculate and report the change|The increase is about 41.7 kJ mol⁻¹.
+<ΔE = 6.02 × 10²³ × 6.63 × 10⁻³⁴ × 3.00 × 10⁸ × [1/(510 × 10⁻⁹) − 1/(620 × 10⁻⁹)] / 1000 = 41.7 kJ mol⁻¹.
+!I put the change in wavelength under one fraction|Evaluate an energy at each wavelength or subtract their reciprocals.|The difference is 110 nm so the change is Nₐhc divided by 110 nm.|Accept 41.6–41.8 kJ mol⁻¹. Follow through an explicit unit conversion error once.
+$d|M04|17.8 17.11(ii)|2|Explain|Explain why the observed colour can change even though nickel stays in the same oxidation state. Refer to the light seen by the observer.|4
+>Connect ligand identity to the d levels|Different ligands change the splitting of the metal d orbitals, changing the energy absorbed for a transition.
+>Connect absorption to appearance|Different wavelengths are removed from incident white light. The transmitted mixture gives the observed colour.
+<Changing the ligand changes the d-level separation. A different photon energy is absorbed as an electron is promoted. The wavelengths remaining in the transmitted light therefore give a different colour.
+!I reported the absorbed colour as the colour seen|Distinguish light removed by the sample from light reaching the eye.|The colour changes because the ligand changes.|For a single dominant absorption, referring to the complementary colour is valid.
+#B|13|A student proposes to make C₆H₅COCH₂CH₃ by a Friedel–Crafts reaction of benzene using compound X and anhydrous aluminium chloride. An alternative bottle contains 1-chloropropane.
+$a|A03|18.4(v) 18.5|2|Give|Give the structural formula of X and an equation showing how the electrophile is generated from it.|3
+>Choose the correct acyl chain|X is CH₃CH₂COCl, propanoyl chloride.
+>Account for the chloride ion|CH₃CH₂COCl + AlCl₃ → CH₃CH₂CO⁺ + AlCl₄⁻.
+<CH₃CH₂COCl + AlCl₃ → CH₃CH₂CO⁺ + AlCl₄⁻. X contains the carbonyl group before reaction.
+!I supplied the right number of carbons but no oxygen|Keep the carbonyl in the incoming fragment.|CH₃CH₂CH₂Cl with AlCl₃.|A correctly charged resonance form of the acylium ion is equivalent.
+$b|A04|18.5|3|Draw|Draw the electrophilic substitution mechanism from the electrophile to the ketone. Include both curly arrows, the intermediate and an equation for formal regeneration of AlCl₃. You need not show the product–AlCl₃ adduct.|8d
+>Direct the attacking pair|A curly arrow runs from ring π electrons to the carbonyl C of CH₃CH₂CO⁺.
+>Represent the intermediate|The attacked carbon bears H and COCH₂CH₃. Show positive charge with delocalisation interrupted there.
+>Restore aromaticity|A curly arrow from the relevant C–H bond returns to the ring. Product is PhCOCH₂CH₃.
+>Complete the formal cycle|AlCl₄⁻ + H⁺ → HCl + AlCl₃.
+<The carbonyl carbon accepts the ring pair. The C–H pair then restores the delocalised system as H⁺ leaves. AlCl₄⁻ + H⁺ → HCl + AlCl₃.
+^propanoyl
+!I attached the acyl fragment through the wrong atom|Place the positive carbon end next to the ring and follow the moving pairs.|The ring bonds to CH₂ instead of the carbonyl carbon.|Accept a consistent Kekulé intermediate and arrows. A base-assisted loss of H⁺ may be shown explicitly. In practice product binding can require more AlCl₃.
+$c|S03|20.1 18.4(v)|2|Suggest|Propose one IR observation and the two nominal molecular-ion m/z values which distinguish the desired ketone from an alkylbenzene with a three-carbon side chain. Give a wavenumber range using the Data Booklet. Use C = 12, H = 1 and O = 16.|4
+>Choose a diagnostic absorption|The ketone has an aryl C=O stretch at 1700–1680 cm⁻¹ which is absent from the hydrocarbon.
+>+Derive nominal masses from both formulae|The singly charged molecular ions are at m/z 134 for C₉H₁₀O and 120 for C₉H₁₂.
+<Look for the aryl ketone band at 1700–1680 cm⁻¹. Compare the molecular ion at m/z 134 with m/z 120 for the alkylbenzene.
+!I compared aromatic ring peaks shared by both products|Target the oxygen-containing group and account for the two fewer H atoms.|Both samples have peaks near 1600 cm⁻¹.|Accept a table comparing the two spectra. A lone fragment at nominal m/z 105 would not be unique.
+$d|A02|18.3 18.5|2|Explain|Why is addition across the ring an unfavourable way to finish this reaction? Refer to the bonding in the proposed addition product and the observed ketone.|3
+>Identify the disruption|Addition leaves a saturated ring site without the necessary p orbital for continuous cyclic overlap.
+>Link restoration to stability|Substitution restores the stabilising delocalised π system while addition would lose it.
+<An addition product would leave the cyclic overlap incomplete. Loss of H⁺ restores all six participating p orbitals and the stabilisation of the ring in the ketone.
+!I assumed both paths would restore the ring|Count how many ring carbons could still provide p orbitals after addition.|Substitution is more stable.|A comparison using the energy cost of permanent loss of aromaticity is acceptable if applied to both paths.
+#B|14|A pure compound U contains only carbon, hydrogen and oxygen. Complete combustion of 1.020 g gives 2.200 g CO₂ and 0.900 g H₂O. A singly charged molecular ion is observed at m/z 102. Use C = 12, H = 1 and O = 16.
+$a|S01|20.1|2|Calculate|Calculate the molecular formula of U. Show how you account for oxygen.|6
+>+Convert combustion products to element amounts|0.0500 mol C and 0.100 mol H.
+>+Obtain the amount of oxygen by difference|1.020 − 0.600 − 0.100 = 0.320 g O, or 0.0200 mol.
+>+Scale the ratio and test against molecular mass|2.5 to 5 to 1 gives C₅H₁₀O₂, whose formula mass is 102.
+<2.200 / 44 = 0.0500 mol C and 2 × 0.900 / 18 = 0.100 mol H. The remaining 0.320 g gives 0.0200 mol O. Multiply the ratio 2.5 to 5 to 1 by two. C₅H₁₀O₂ already has mass 102.
+!I rounded a half-integer to the next whole number|Scale the entire simplest ratio before rounding.|C₂.₅H₅O becomes C₃H₅O.|A first calculation of mass percentages or use of 0.0100 mol of U is equally valid with working.
+$b|S03|20.1|3|Deduce|U gives a 2,4-DNPH precipitate. Its IR spectrum contains a broad O–H absorption and a strong band at 1714 cm⁻¹. Its ¹H spectrum has a 6H singlet at δ 1.4, a 3H singlet at δ 2.2 and a broad 1H signal lost on shaking with D₂O. There are four carbon environments. Deduce a structure, explaining the evidence for both functional groups and the signal pattern.|7
+>Locate both oxygen functions|A carbonyl reactive towards 2,4-DNPH, no aldehyde H and the band support a ketone. O–H and exchange support an alcohol.
+>Assign the three-proton signal|CH₃CO– gives a 3H singlet with no neighbouring proton on C=O.
+>Assign the six-proton signal|Two equivalent methyl groups on a carbon with no attached H give the 6H singlet.
+>Assemble and cross-check|CH₃COC(OH)(CH₃)₂ gives a carbonyl C, a C–OH, an acetyl CH₃ and the equivalent methyl pair.
+<CH₃–C(=O)–C(OH)(CH₃)₂. The carbonyl test and 1714 cm⁻¹ support a ketone with no aldehyde H. Exchange and the broad absorption identify OH. The carbonyl methyl and equivalent pair give separate singlets, accounting for four carbon environments in total.
+^hydroxyKetone
+!I counted equivalent methyl groups as adjacent splitters|Find which carbons directly next to a CH₃ group actually carry H.|CH₃COCH(OH)CH₂CH₃ has the correct groups.|Accept a displayed or skeletal answer with explicit OH. A correct individual assignment can score without a complete structure.
+$c|S05|20.3(i) 20.1|3|Predict|Predict the product of U with NaBH₄ under mild aqueous conditions. Explain whether this change can introduce a stereogenic centre.|4
+>Reduce only the ketone|CH₃CH(OH)C(OH)(CH₃)₂.
+>Identify the new stereogenic centre|The former carbonyl C now carries H, OH, CH₃ and C(OH)(CH₃)₂, giving two mirror images. The second C–OH has two methyl groups.
+<CH₃CH(OH)C(OH)(CH₃)₂ has a new centre at the former carbonyl carbon. Its four different substituents permit two non-superimposable mirror images.
+!I marked every carbon carrying OH as chiral|Compare the two carbon atoms bearing OH one at a time.|There are two OH groups so there are two stereocentres.|Correct follow-through from a viable alternative ketone in (b) is allowed if the stereochemistry is explained consistently.
+#B|15|A manufacturer compares two polymers for use near water. A linear nylon is made from H₂N(CH₂)₅COOH. A film has the repeat unit [–CH₂–CH(OH)–]ₙ. The film grade dissolves in warm water. The drawn repeats are idealised.
+$a|N07|19.8(i) 19.9|2|Draw|Draw two consecutive repeat units of the nylon with a continuation bond at each end. Mark one amide link. Give the formula of the small molecule released when one new link forms.|5d
+>Preserve the monomer backbone|Keep five CH₂ groups between N and the carbonyl carbon in each residue.
+>Join two complete repeats|Show –NH(CH₂)₅CONH(CH₂)₅CO– with both extension bonds.
+>Locate the amide|Mark the C(=O)–NH unit or the C–N bond within it.
+>Identify the condensation product|One H₂O leaves for each new link from these groups.
+<–NH(CH₂)₅–C(=O)–NH–(CH₂)₅–C(=O)–. The central C(=O)–NH is an amide link. H₂O is lost.
+^nylonSix
+!I joined two carbonyl ends of the nylon|Line up the NH₂ end of the second molecule with COOH on the first.|The chain ends at a free NH₂ and a free COOH group.|A reversed chain or a repeat starting at another atom is fine if there are two repeats and two continuation bonds.
+$b|N07|19.8(ii) 19.10|3|Compare|Compare why the nylon can form a strong, water-resistant fibre while the film can release a detergent in warm water. Develop an argument from structure to the interactions affected during stretching or dissolving. Include a reason why identifying one polar group is insufficient to predict behaviour for every grade of either polymer.|10p
+>Identify donor and acceptor in nylon|An N–H hydrogen on one chain can hydrogen bond to a carbonyl O on another.
+>Identify a structural contrast|The nylon has runs of five non-polar CH₂ groups between amide units whereas the film carries an OH on alternate carbon atoms.
+>Identify interaction with solvent|The film can make many hydrogen bonds with water through OH groups.
+>Recognise a limit of the model|Chain length, packing, crystallinity, extent of hydrolysis or temperature can change observed solubility or strength.
+>Build a causal argument for strength|Link repeated attractions between well-packed nylon chains to resistance to sliding under tension.
+>Build a comparative solvent argument|Explain how water replaces attractions between film chains and solvates them, allowing detergent release. Contrast the less favourable water contacts in nylon.
+<Nylon chains form repeated N–H···O=C attractions. In an ordered fibre these oppose sliding when it is pulled. Five CH₂ groups separate the polar links and interact less favourably with water. In the film an OH on alternate carbons can hydrogen bond to water. In this grade warm water can replace attractions between chains, solvate the chains and free the detergent. Tight packing could make the same groups less accessible, so the presence of OH alone cannot predict the behaviour of every film.
+!I named a force but never connected it to a property|Say what must move or separate for each observed change.|Both polymers hydrogen bond, so both should dissolve.|The two reasoning marks require connected explanations. A list of group names alone earns neither. An alternative explanation using accessibility of polar groups can earn credit if applied to both materials.
+#C|16|**Reclaiming vanadium from a spent catalyst**\nA pilot plant recovers vanadium from a solid catalyst used in the Contact process. A model of the active cycle uses V₂O₅ and V₂O₄. A separate analytical stream takes a representative 4.500 g dry sample. All vanadium is dissolved, converted to a single oxidation state and made up to 500.0 cm³. The team also checks the effect of traces of chromium from a second waste stream. All solution data refer to acidic conditions unless stated otherwise.
+$a|M10|17.28 17.26|2|Write|Write two equations for the catalytic conversion of SO₂ to SO₃ showing both vanadium oxides. Explain why the net equation contains neither vanadium oxide.|5
+>Reduce the catalyst|V₂O₅ + SO₂ → V₂O₄ + SO₃.
+>Reoxidise the reduced oxide|2V₂O₄ + O₂ → 2V₂O₅.
+>Link the stages|Double the first step, then both oxides cancel because the active oxide is regenerated and the intermediate is used up.
+<V₂O₅ + SO₂ → V₂O₄ + SO₃. Then 2V₂O₄ + O₂ → 2V₂O₅. Doubling the first shows regeneration of V₂O₅ and consumption of V₂O₄, leaving 2SO₂ + O₂ → 2SO₃.
+!I included a catalyst in the net stoichiometry|Scale both stages until each oxide has the same coefficient on opposite sides.|Both vanadium oxides are catalysts so leave them out.|Half a mole of O₂ per mole of V₂O₄ is valid with consistent addition.
+$b|M10|17.28 16.1|2|Calculate|A batch receives 2.40 kmol SO₂. The measured conversion is 96.0%, and only SO₃ is formed. With the catalyst returned to its original state, calculate the amount of O₂ consumed and the amount of SO₂ remaining, both in kmol.|4
+>+Convert percentage and apply the oxygen coefficient|2.40 × 0.960 / 2 = 1.152 kmol O₂, about 1.15 kmol.
+>+Obtain the unconverted feed|2.40 × (1 − 0.960) = 0.0960 kmol SO₂.
+<2.304 kmol SO₂ reacts, requiring 1.152 kmol O₂. The remaining SO₂ is 0.0960 kmol.
+!I used the amount charged as the amount converted|Use the conversion before applying the 2 to 1 ratio.|The oxygen requirement is 1.20 kmol.|Accept direct calculation using 4.0% unconverted feed and correct follow-through for a consistent net equation.
+$c|M06|17.18 17.19 16.7|3|Deduce|For a trial starting with yellow VO₂⁺, the intended product is blue VO²⁺. The available reductant is Fe²⁺. Use standard electrode potentials in the Data Booklet to assess the first reduction and the risk of continuing to V³⁺. Give the ionic equation for the first stage.|7p
+>+Combine the first two potentials|E° for V(V) to V(IV) with Fe²⁺ is +1.00 − 0.77 = +0.23 V.
+>Balance the acidic reduction against Fe²⁺|VO₂⁺ + 2H⁺ + Fe²⁺ → VO²⁺ + H₂O + Fe³⁺.
+>+Calculate the next step independently|E° for V(IV) to V(III) with Fe²⁺ is +0.34 − 0.77 = −0.43 V.
+>Interpret the sign change|The first step is favoured, the second is not under standard conditions, so V(IV) is the predicted stopping point.
+<The first step gives +0.23 V. VO₂⁺ + 2H⁺ + Fe²⁺ → VO²⁺ + H₂O + Fe³⁺. The next gives −0.43 V. The standard-state prediction therefore favours stopping at VO²⁺. Actual concentrations and rates can affect the trial.
+!I skipped the second reduction potential|Compare each adjacent vanadium couple separately with Fe³⁺/Fe²⁺.|The positive value proves that iron(II) reduces every vanadium species.|Scaled equations and a conditional conclusion with the correct signs are acceptable.
+$d|M04|17.7 16.16|3|Calculate|In a separate successful analysis all the vanadium in the 500.0 cm³ solution is VO²⁺. A 25.00 cm³ portion is diluted to 250.0 cm³. A calibrated instrument gives absorbance A = 0.0450c + 0.0100, with c the numerical concentration of VO²⁺ in mmol dm⁻³. The diluted portion gives A = 0.370. Use V = 50.9 to find the percentage by mass of vanadium in the original dry sample. Other species make no additional contribution in this run.|7
+>+Rearrange a linear calibration with intercept|c = (0.370 − 0.0100) / 0.0450 = 8.00 mmol dm⁻³.
+>+Reverse the dilution|The stock concentration is 80.0 mmol dm⁻³.
+>+Convert the full volume and amount|500.0 cm³ contains 40.0 mmol V, which has mass 2.036 g.
+>+Scale to a dry-mass fraction|100 × 2.036 / 4.500 = 45.2%.
+<The diluted solution has 8.00 mmol dm⁻³. The stock has ten times this concentration, giving 0.0400 mol V in 0.5000 dm³. Mass percentage = 0.0400 × 50.9 × 100 / 4.500 = 45.2%.
+!I treated the intercept as absorbance from vanadium|Set c to zero in the calibration first.|0.370 / 0.0450 gives the vanadium concentration directly.|Calculating 2.00 mmol in the diluted portion then scaling by 500.0 / 25.00 is equivalent. Allow a single carried numerical error.
+$e|M07|17.20(i) 16.7 16.10|3|Assess|A different batch contains acidified dichromate(VI) which could oxidise some VO²⁺ back to VO₂⁺, forming Cr³⁺. Use the Data Booklet to calculate E°cell for this proposed change. Write its overall ionic equation, and predict the effect on the measured VO²⁺ concentration if neither chromium species nor VO₂⁺ absorbs at the chosen wavelength.|7p
+>+Subtract the relevant signed potentials|+1.33 − 1.00 = +0.33 V.
+>Balance electron transfer|Each dichromate gains six electrons, so six VO²⁺ are oxidised to VO₂⁺.
+>Cancel acid and water correctly|Cr₂O₇²⁻ + 2H⁺ + 6VO²⁺ → 2Cr³⁺ + H₂O + 6VO₂⁺.
+>Relate interference to the measurement|The change is feasible under standard conditions. If it occurs, less VO²⁺ absorbs and the estimated vanadium content is low.
+<E°cell = +0.33 V. Cr₂O₇²⁻ + 2H⁺ + 6VO²⁺ → 2Cr³⁺ + H₂O + 6VO₂⁺. Oxidation is feasible under standard conditions. Removal of absorbing VO²⁺ lowers the concentration reported for total vanadium if it occurs.
+!I chose the vanadium couple below the one being reversed|Write oxidation of V(IV) to V(V) before combining with the six-electron reduction.|The positive potential shows that the measured concentration must rise.|Accept an equivalent balanced equation. Direction of bias must follow the stated absorption assumption.
+$f|M04|17.7 16.16|3|Suggest|A colleague suspects an additional coloured species which does not react with vanadium. Suggest a matrix blank and a separate recovery check that could test the analysis. State what each would reveal and explain why a successful recovery check might miss a constant background signal. A matrix is the mixture of other substances present in the sample.|5
+>Control for background absorption|Prepare the same matrix and reagents without vanadium, using matching dilution and path length. Compare its absorbance with the reference blank.
+>Test recovery of a known addition|Add a known amount of VO²⁺ to a matched portion with controlled final volume. Compare the observed increment with that predicted by calibration to check for matrix effects.
+>Explain the limitation of a difference|A constant additional absorbance in both portions cancels on subtraction, so a normal increment cannot rule out this bias.
+<Measure a matched vanadium-free blank for excess background absorbance. Compare two equal portions at the same final volume, adding a known amount of VO²⁺ to one. A smaller than expected increment suggests a change in response or incomplete recovery. A constant extra absorbance could cancel in this difference, so both checks matter.
+!I relied on repeating the same biased reading|Separate a constant background from a change in sensitivity.|Repeat until three readings agree.|Use of a matrix-matched calibration series is acceptable if both the zero addition and response to known vanadium are addressed.

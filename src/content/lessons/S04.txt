@@ -1,0 +1,29 @@
+@S04|Which carbon brought the oxygen?|23|electrophile|W18|grignard
+?CH₃MgBr reacts with ethanal in dry ether, then the mixture is worked up with dilute acid. Which carbon becomes the carbon bearing OH?|The old carbonyl carbon|The carbon originally bonded to Mg|The C=O π electrons move onto oxygen when the new C–C bond forms. The oxygen stays attached to the carbon it started on.
+#Reverse a familiar polarity
+In R–Br the carbon next to bromine is δ⁺. Magnesium insertion in dry ether gives an organomagnesium halide, a **Grignard reagent**. Carbon is more electronegative than magnesium, so the carbon end now behaves as a nucleophile. R⁻ is useful shorthand for its reactivity. Free alkyl anions are not implied.
+=RBr + Mg → RMgBr
+#Make a C–C bond before adding acid
+Write the carbonyl carbon in the middle of your page. Keep its two original attachments. Add R as the third group and change C=O to C–O⁻ with an associated magnesium species. Aqueous acid then protonates oxygen. If water arrives first, R takes a proton instead.
+=CH₃MgBr + CH₃CHO → CH₃CH(OMgBr)CH₃
+=CH₃CH(OMgBr)CH₃ + H₂O → CH₃CH(OH)CH₃ + Mg(OH)Br
+=CH₃MgBr + H₂O → CH₄ + Mg(OH)Br
+These equations use simplified magnesium formulae. Separate the dry reaction stage from aqueous work-up. A free OH, COOH or N–H in another reactant can also consume a Grignard reagent.
+%Partner for CH₃MgBr|After hydrolysis or acid work-up|What to trace
+%Methanal HCHO|CH₃CH₂OH|Two H on the original carbonyl carbon give a primary alcohol.
+%Ethanal CH₃CHO|CH₃CH(OH)CH₃|One H remains there, giving a secondary alcohol.
+%Propanone (CH₃)₂CO|(CH₃)₃COH|No H remains there, giving a tertiary alcohol.
+%Carbon dioxide CO₂|CH₃COOH|The CO₂ carbon becomes a carboxyl carbon.
+#Do not lose the second oxygen
+=RMgBr + CO₂ → RCOOMgBr
+=RCOO⁻ + H⁺ → RCOOH
+Carbon dioxide gives a carboxylate before acidification. Count its carbon too. With an n-carbon R group, the acid has n + 1 carbons.
+!Find two genuinely different Grignard routes to butan-2-ol. Explain why adding water at the wrong time changes the organic product.
+>Draw CH₃–CH(OH)–CH₂CH₃ and keep the central CH. One external group must come from the reagent and the other was already on an aldehyde.
+>Cut off methyl. Restore C=O on the rest to make propanal. Use CH₃MgBr from bromomethane and Mg in dry ether.
+>Cut off ethyl instead. Restore ethanal and choose C₂H₅MgBr. Both additions use dry ether, then dilute aqueous acid. The two cuts are not rotations of the same reagent pair.
+>Water at the start consumes organomagnesium reagent, making methane or ethane. A carbonyl partner cannot receive a carbon group that has already been protonated.
+<Use CH₃MgBr with propanal or C₂H₅MgBr with ethanal in dry ether, then dilute aqueous acid. In both cases the aldehyde carbon becomes carbon 2 of butan-2-ol. Water added before the aldehyde protonates the Grignard reagent, forming methane or ethane and preventing carbon–carbon bond formation.
+:S04C1 S04N1 S04X1
+~You see an OH in a Grignard target|Keep its carbon with the carbonyl fragment. Cut one adjacent C–C bond and restore C=O. Check every starting group for acidic H.
++What if the molecule contains both the group you want to change and another that reacts with the same reagent?

@@ -1,0 +1,24 @@
+@R05|Does a positive reading promise a reaction?|22|entropy|W02 W03|barrier
+?Hydrogen peroxide can decompose with a strongly positive E°cell. Can a table of E° values tell you the time for half of it to react?|No, a kinetic measurement is needed|Yes, the most positive value means the shortest time|A standard potential compares thermodynamic states. It contains no activation energy or rate constant.
+#Which way? How far? How fast?
+A positive standard e.m.f. favours the written forward reaction under standard conditions. At fixed temperature, **K** describes the position of equilibrium. The rate constant **k** belongs to a kinetic model. The two letters answer different questions.
+=E°cell > 0    ⇔    ΔS°total > 0    ⇔    ln K > 0    ⇔    K > 1
+When E°cell is zero, K = 1. Does that make all the concentrations equal? Only the equilibrium expression has to come to one. For example, a ratio of 0.25 to (0.50)² is one, even though 0.25 and 0.50 are different.
+#One equation, then twice that equation
+For the standard reaction at the same temperature, E°cell is proportional to ΔS°total and to ln K when the number of electrons transferred is fixed. Reverse the equation and all three signed quantities change sign. K becomes its reciprocal.
+Now double the whole equation. The same potential drives twice the charge. The total entropy change and ln K double. Each power in the equilibrium expression doubles, so K becomes K². The potential is unchanged.
+*Extension for checking the proportionality. For a reversible cell, ΔG° = −nFE°cell, ΔS°total = nFE°cell / T and ln K = nFE°cell / RT. Here n counts electrons transferred per balanced reaction, F is the Faraday constant and R is the gas constant. Use the dimensionless thermodynamic K and T in kelvin. ΔG° is the standard Gibbs energy change. These calculations are optional here.
+#A different bottle changes E
+=Cu²⁺(aq) + 2e⁻ ⇌ Cu(s)
+Dilute Cu²⁺ and you reduce its tendency to accept electrons. The equilibrium responds towards Cu²⁺ and the reduction potential becomes less positive. With Cu on the right and zinc unchanged, Ecell falls. Diluting Zn²⁺ instead lowers the value you subtract, so Ecell rises.
+Increasing hydrogen pressure at fixed [H⁺] favours the left of 2H⁺ + 2e⁻ ⇌ H₂. The reduction potential falls. A temperature change can alter the position of equilibrium too. You need more information to predict which way it will move. Do not turn a faster rate on warming into a claim about the sign of E.
+#A barrier can hide a large driving force
+For peroxide decomposition the two tabulated reductions give +1.77 − 0.68 = +1.09 V. A high activation energy can keep the change slow. A catalyst offers another route without changing the equilibrium constant at the same temperature. A separate explanation for a failed prediction is that the actual system is far from standard conditions.
+!Two students predict that bromide will be oxidised but chloride will not, using acidified dichromate. Use +1.33 V for dichromate, +1.09 V for bromine and +1.36 V for chlorine. Which prediction is more vulnerable to a change in conditions?
+>For both comparisons dichromate is being reduced. Start both subtractions with +1.33. Sorting the two values independently would hide a negative answer.
+>The bromide direction gives +0.24 V. For chloride the result is −0.03 V. The second is closer to zero.
+>A change of a few hundredths of a volt could reverse the second sign. Greater [H⁺] favours dichromate reduction. Greater [Cl⁻] lowers the chlorine reduction potential. Quantitative conditions would be needed to establish reversal.
+<The standard chloride prediction is less robust because E°cell is only −0.03 V. Non-standard concentrations could make Ecell positive. Neither standard comparison predicts the rate.
+:R05C1 R05N1 R05W1
+~The whole equation is multiplied|Scale the entropy change and ln K with the electron count. Leave E° alone.
++So far there were two reactants. What if a single kind of ion supplies electrons to another ion of its own kind?

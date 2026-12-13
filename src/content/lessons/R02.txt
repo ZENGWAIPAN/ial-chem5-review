@@ -1,0 +1,21 @@
+@R02|Why give hydrogen a zero?|15|equilibrium|W01|she
+?Clip one lead of a voltmeter to a strip of copper. Could the other lead touch the solution and give you copper’s potential on its own?|No. The second contact also has a potential|Yes, if the voltmeter has a large enough resistance|That second lead matters. Even the point where it meets the solution is another contact between a metal and a liquid. The meter compares the two contacts. A high resistance keeps the current small but cannot remove the second potential.
+#The other lead matters
+Where copper meets its solution, metal atoms can enter the liquid as ions, leaving electrons in the metal. Ions can also accept electrons and join the metal. At equilibrium these exchanges can continue with no net change. This boundary between metal and liquid is the **interface**. As charge separates there, a potential difference develops and affects further electron transfer. The electrode and the substances in contact with it form a **half-cell**.
+=Cu²⁺(aq) + 2e⁻ ⇌ Cu(s)
+To measure a voltage you need two contacts. As soon as you make a second electrode, the reading belongs to the pair. Think of sea level on a map. Choosing a zero lets us compare heights. In a cell we choose a reproducible chemical system as the zero. The analogy explains the reference, but it cannot explain how a concentration change affects a surface.
+#Make that zero reproducible
+The **standard hydrogen electrode**, or SHE, brings hydrogen gas at 100 kPa into contact with aqueous H⁺ at 1.00 mol dm⁻³ and a platinised platinum conductor at 298 K. Platinum conducts without being consumed. Platinum black gives a large catalytic surface on which the hydrogen equilibrium can be established.
+=2H⁺(aq) + 2e⁻ ⇌ H₂(g)     E° = 0.00 V by convention
+Quote the hydrogen ion concentration. Writing a concentration of sulfuric acid instead leaves the actual H⁺ concentration unspecified. Use 100 kPa for a gas. 1 atm and 100 kPa are close, but they are different pressures.
+#Turn the apparatus into a definition
+The **electromotive force** (e.m.f.) is the potential difference across a cell when no current flows. A high-resistance voltmeter draws so little current that its reading is a good approximation.
+The **standard electrode potential** is the e.m.f. of a cell with the standard hydrogen electrode on the left and the specified half-cell on the right, under standard conditions with effectively no current flowing. The sign follows that order. Subtract the potential on the left from the one on the right. In this course use 298 K, 100 kPa for each relevant gas and 1.00 mol dm⁻³ for each relevant aqueous ion. Pure solids and liquids are in their standard states.
+!A draft reads “The voltage of copper in 1.00 mol dm⁻³ copper sulfate is +0.34 V.” Repair the definition and explain the sign.
+>The number has a unit and a concentration. What is missing is the other electrical contact. Put the SHE on the left, conventionally assigned zero.
+>Specify Cu(s) in 1.00 mol dm⁻³ Cu²⁺ on the right, both at 298 K. The hydrogen side must have 1.00 mol dm⁻³ H⁺ and H₂ at 100 kPa.
+>An ion-conducting salt bridge connects the solutions. Connect the red lead of the high-resistance meter to copper. A positive reading means that the copper electrode is at the higher potential.
+<The standard Cu²⁺/Cu potential is the e.m.f. of the standard cell with SHE on the left and Cu²⁺/Cu on the right at negligible current. At 298 K and standard concentrations and gas pressure it is +0.34 V. The positive sign means that Cu²⁺ accepts electrons more readily than H⁺ under these conditions.
+:R02C1 R02W1 R02C2
+~A single electrode is mentioned|Supply the reference, orientation, standard conditions and negligible-current measurement.
++The reference is fixed. What should touch the solution when both forms of iron are ions?

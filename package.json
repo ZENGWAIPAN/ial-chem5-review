@@ -1,0 +1,15 @@
+{
+  "name": "ial-chem5-review",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Reaction Notes, an independent study course for IAL Chemistry Unit 5.",
+  "license": "SEE LICENSE IN NOTICE.md",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "node scripts/build.mjs && node tests/release.cjs && node tests/chem.cjs && node tests/calculation.cjs",
+    "package": "node scripts/build.mjs && python scripts/package.py"
+  }
+}

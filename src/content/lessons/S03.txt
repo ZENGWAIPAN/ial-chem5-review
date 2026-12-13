@@ -1,0 +1,23 @@
+@S03|A peak that changes your mind|24|spectra|W17|carbonylRivals
+?A pure compound has formula C₃H₆O and absorbs near 1720 cm⁻¹. Can you choose between propanal and propanone yet?|Keep both until another observation separates them|Choose propanone from the carbonyl absorption alone|The ranges meet near this value. You have located a C=O bond. You still need to decide what is attached to its carbon.
+#Make two structures compete
+You’ve found a C=O bond. Keep both structures on your list for now. In propanal the carbonyl carbon has a hydrogen attached. In propanone both of its neighbours along the chain are carbon atoms. Cover the labels in the drawing. Could you still tell which is the aldehyde? A molecular ion at m/z 58 is consistent with either. Taking two measurements of molar mass would still leave you with the same choice.
+#Ask for evidence that can disagree
+%Evidence|Propanal prediction|Propanone prediction
+%¹³C signals|Three distinct carbons|Two, because the methyl groups are equivalent
+%¹H environments|An aldehyde H near δ 9–10 plus ethyl signals|One 6H singlet
+%Tollens’ reagent|Silver deposited on gentle warming|No silver under the same conditions
+Both form a yellow or orange precipitate with 2,4-dinitrophenylhydrazine (2,4-DNPH). It is a good test for the class and a poor way to decide between these two members. A negative result means little without a working reagent and suitable conditions.
+#Check the structure backwards
+You’ve matched the integration. Now count the carbon environments. Which two carbon atoms have you treated as equivalent, and what operation interchanges them? Use the formula to check the total H count. A signal can represent several equivalent groups. An exchangeable H can broaden or disappear.
+*The spectrum desk uses simulated first-order data. A missing molecular ion, overlap or impurities can defeat a tidy classroom pattern. Say what the evidence supports and specify a new observation if alternatives remain.
+!An ester has Mᵣ 88 and composition C 54.55%, H 9.09%, O 36.36% by mass. Use C = 12, H = 1, O = 16. Its IR has a strong band at 1742 cm⁻¹. Its proton spectrum has δ 1.25 (3H, t), 2.05 (3H, s), 4.12 (2H, q). Four carbon environments are observed. Deduce its structure.
+>On a 100 g basis divide by 12, 1 and 16. You get about 4.546 mol C, 9.09 mol H and 2.273 mol O. Divide each by 2.273 to get 2, 4 and 1. The empirical formula is C₂H₄O. Its formula mass is 44, so the molecule is C₄H₈O₂.
+>There is a carbonyl and the given ester class fits. Keep methyl propanoate as a competitor. It has the right formula and four carbon environments too.
+>Pair the triplet and quartet. Two neighbours split a methyl signal into three. Three neighbours split a CH₂ signal into four. The quartet at δ 4.12 puts CH₂ next to O. That locates the whole ethyl group on the alcohol side of the ester.
+>The remaining 3H singlet belongs to CH₃CO. Its neighbouring carbonyl carbon bears no hydrogen. In methyl propanoate the group attached to oxygen would give a 3H singlet in the oxygen-shifted region.
+>Read back all four carbons. The carbonyl, acetyl methyl, OCH₂ and terminal methyl are different. All eight H and both O atoms are accounted for.
+<CH₃COOCH₂CH₃, ethyl ethanoate. The 2H quartet near δ 4 and 3H triplet identify OCH₂CH₃. The 3H singlet near δ 2 fits CH₃CO. The formula, ester C=O absorption and four carbon signals agree.
+:S03C1 S03W1 S03X1
+~Two candidates both fit the carbonyl peak|Predict one observation on which the candidates differ, then test it.
++Once a structure survives every clue, turn the problem round. Which carbon–carbon bond could you have made last?

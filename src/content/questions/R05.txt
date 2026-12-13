@@ -1,0 +1,39 @@
+@R05C1|16.11|Predict|2|A cell reaction has K > 1. Every coefficient in its equation is doubled at fixed temperature. Which pair of quantities is unchanged?
+?E°cell and the sign of ln K~The charge transferred and ln K double together. Their ratio at fixed temperature leaves the potential unchanged.|E°cell and K~K is squared. Only special values such as K = 1 stay unchanged.|The electron count and ΔS°total~Both refer to the amount of reaction written and both double.|K and ln K~The equilibrium expression changes with the powers in the equation.
+!I multiplied the potential by a coefficient|Potential is energy per charge.|Write K for the original equation and square each concentration factor.
+@R05N1|16.11|Calculate|2|At a fixed temperature a forward equation gives K = 4.00. It is first reversed, then written with every coefficient doubled. Determine the new K as a dimensionless number.
+=0.0625|1|0.00001
+>Reversing gives 1/4.|Doubling squares this reciprocal to 1/16. It should be below one.
+<K = (1/4.00)² = 0.0625.
+!I reversed the sign of K|Only ln K changes sign on reversal.|Take the reciprocal before changing the powers.
+@R05W1|16.9 16.12|Explain|3|A standard Zn–Cu cell with red on copper reads +1.10 V. Only the copper solution is diluted and the reading falls. Explain this, then explain why seeing little change in the strips with the meter connected is weak evidence for a high activation energy.|12
+>Lower [Cu²⁺] shifts Cu²⁺ + 2e⁻ ⇌ Cu towards the ions, making reduction less favourable.|The copper reduction potential falls, while the zinc potential is unchanged. Copper minus zinc falls.|The voltmeter itself limits current. Very little sustained redox change can occur through this circuit even if electrode kinetics are fast.|Compare a controlled loaded cell or obtain rate data before attributing slowness to the activation barrier.
+<Dilution lowers E(Cu²⁺/Cu), so the potential difference falls. The high resistance of the meter admits negligible current. Unchanged strips alone cannot distinguish that constraint from slow kinetics. A controlled current or rate measurement is needed.
+!I blamed the activation barrier without checking the circuit|Separate the changed concentration from the lack of visible mass change.|What does the meter prevent even if electron transfer is rapid?
+~The copper was diluted so the reading is lower.|Link dilution to the actual copper reduction potential and address the external circuit.|A comparison with a load at fixed concentrations and temperature can test the circuit explanation.
+@R06C1|16.14|Deduce|1|An element in oxidation state +3 changes into +2 and +5 only. Which proportion of the original ions must be oxidised if there is no other electron transfer?
+?One third~One ion going to +5 loses two electrons. Two other ions each gain one.|One half~Equal numbers would work only if the two changes transferred equal numbers of electrons.|Two thirds~This is the fraction reduced to +2.|All~That would leave no electron acceptor.
+!I assumed equal amounts of both products|Write the two oxidation-number changes above separate arrows.|Make the total electrons supplied equal the total accepted.
+@R06N1|16.14|Calculate|2|Using E°(O₂/H₂O₂) = +0.68 V and E°(H₂O₂/H₂O) = +1.77 V, calculate E° in V for peroxide forming water and oxygen in acid.
+=1.09|V|0.0001
+>Peroxide gains electrons to make water on the +1.77 V line.|The oxygen line runs backwards to consume another peroxide. Subtract +0.68 V.
+<E°cell = +1.77 − 0.68 = +1.09 V.
+!I chose the row where the starting material is a product|Find peroxide once on each side of the listed reductions.|Use the water-forming line as the reduction.
+@R06W1|16.14 16.7|Deduce|3|An unfamiliar chain lists X⁴⁺ + 2e⁻ ⇌ X²⁺, +0.59 V, and X²⁺ + e⁻ ⇌ X⁺, +0.41 V. Write the favoured net equation under standard conditions and use a calculation to justify the direction.
+>Test disproportionation of X²⁺ first. +0.41 − 0.59 = −0.18 V.|The reverse is favoured with +0.18 V.|Two X⁺ ions supply the two electrons needed for reduction of one X⁴⁺. Both sides carry +6.
+<X⁴⁺ + 2X⁺ → 3X²⁺. E°cell = +0.59 − 0.41 = +0.18 V. This direction is favoured under standard conditions.
+!I doubled a voltage while balancing electrons|Count electrons in each listed row.|Reverse the unfavourable proposal as a whole.
+~X⁴⁺ + X⁺ → 2X²⁺.|Two X⁺ ions must each supply one electron. Check total charge.|The reverse of a correctly rejected disproportionation, with its balanced equation, is equally valid.
+@R07C1|16.19|Identify|1|In an alkaline hydrogen–oxygen fuel cell, what passes through the electrolyte during discharge?
+?OH⁻ towards the hydrogen electrode~The oxygen electrode generates OH⁻ and the fuel electrode consumes it.|OH⁻ towards the oxygen electrode~Check which half-equation has hydroxide on the product side.|Electrons towards the oxygen electrode~The direction for the electrons is right but their path is external.|H⁺ towards the hydrogen electrode~The electrolyte is alkaline. In the acid model protons travel the other way.
+!I sent electrons through the electrolyte|Locate the ion produced by oxygen reduction.|Track the same ion to the half-equation that consumes it.
+@R07W1|16.19|Write|2|Write the hydrogen oxidation half-equation in alkaline solution with the minimum integer coefficients.
+&H₂ + 2OH⁻ → 2H₂O + 2e⁻|lowest
+>Each H atom in H₂ rises from 0 to +1. Two electrons leave on the right.|Two hydroxide ions supply two oxygen atoms. Two water molecules balance four H atoms and two O atoms.
+<H₂ + 2OH⁻ → 2H₂O + 2e⁻
+!I mixed acid and alkaline half-equations|Start with oxidation, so show the electrons released.|Use OH⁻ and H₂O to balance H and O.
+@R07X1|16.18 16.19|Assess|3|For each 100 km, vehicle H uses 1.20 kg of hydrogen made with 9.0 kg CO₂ per kg of H₂. Vehicle M uses 6.40 kg methanol, made with 0.50 kg CO₂ per kg. Complete methanol oxidation gives one CO₂ per CH₃OH. Compare point-of-use and combined emissions. State a limit of your conclusion. Use molar masses 32 and 44 g mol⁻¹.
+>Hydrogen produces no CO₂ in the cell. Its production gives 1.20 × 9.0 = 10.8 kg CO₂.|Methanol produces 6.40 × 44/32 = 8.80 kg CO₂ at the vehicle.|Methanol production adds 3.20 kg, giving 12.0 kg over the stated boundary.|H has lower combined emissions here by 1.2 kg per 100 km. Transport or a change in energy source could alter the comparison.
+<H releases no CO₂ in the vehicle but accounts for 10.8 kg per 100 km in production. M releases 8.80 kg in use and 3.20 kg in production. H is lower by 1.2 kg for the stages counted. Storage and transport have been excluded.
+!I stopped the comparison at the exhaust|Give each vehicle a production column and a use column.|Convert methanol mass to CO₂ mass via the 1 to 1 mole relationship.
+~Hydrogen is clean because its cell makes water.|Compute production emissions on the same journey basis and qualify the boundary.|A justified comparison in g km⁻¹ is equivalent.

@@ -1,0 +1,8 @@
+# Preserve the reviewed bytes on every platform.
+* -text
+*.png binary
+*.pdf binary
+*.woff2 binary
+*.wasm binary
+*.whl binary
+*.zip binary

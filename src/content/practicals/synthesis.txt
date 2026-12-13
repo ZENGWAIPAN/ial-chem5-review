@@ -1,0 +1,79 @@
+@14|M11|Recover a blue complex|filtration|W10 W19|Use the amount of copper to predict a maximum crystal mass, then distinguish incomplete reaction from incomplete recovery.
+#What is being isolated?
+The starting salt is CuSO₄·5H₂O. A little aqueous ammonia gives a pale blue hydroxide precipitate. In excess ammonia, nitrogen donors replace water and the solid dissolves to give a deep blue solution. The aqueous complex is modelled as [Cu(NH₃)₄(H₂O)₂]²⁺. The isolated salt is [Cu(NH₃)₄]SO₄·H₂O.
+=CuSO₄·5H₂O + 4NH₃ → [Cu(NH₃)₄]SO₄·H₂O + 4H₂O
+This is the overall material balance. Excess ammonia favours complex formation. In the school record ethanol lowers the solubility of the salt and cooling promotes crystallisation. A clear deep blue solution alone is evidence for a dissolved complex, not for an isolated mass.
+#Where did the liquid go?
+A fitted paper disc on the Büchner plate retains crystals. Suction through the side arm speeds separation of mother liquor. A small rinse with the specified cold ethanol wash removes adhering solution while limiting loss. Too much warm water can carry product through the filter. The crystals are dried under mild conditions. Strong heating can drive off bound water or ammonia.
+#Raw masses
+%Reading|Mass / g
+%CuSO₄·5H₂O transferred|4.990
+%Dry collecting dish|21.340
+%Dish and newly drained crystals|26.510
+%Dish and crystals after first drying|25.505
+%Dish and crystals after further drying|25.470
+%Dish and crystals after final drying|25.470
+#Use the plateau
+At the balance resolution of 0.001 g the last two masses agree. The dry product mass by difference is 4.130 g. Use 249.5 and 245.5 g mol⁻¹ for starting and product salts. Ammonia is in excess.
+=Maximum mass = 4.990 × 245.5 / 249.5 = 4.910 g
+=Yield = 4.130 / 4.910 × 100 = 84.1% to three significant figures
+The first apparent mass was 5.170 g, more than the maximum. Surface liquid can explain this. A blue mother liquor suggests some copper remains in solution. It does not by itself identify every dissolved complex. Compare recovery after a smaller cold rinse, holding the other steps fixed.
+*The card identifies ammonia vapour as an inhalation hazard, ethanol as flammable and copper waste as harmful to aquatic life. Use the school’s extraction controls, exclude ignition sources and segregate copper waste. Inspect suction glassware and use the specified trap under supervision.
+!A new batch has reached constant mass but gives 103% calculated yield. An assistant proposes reporting 100%. Give two explanations that can survive the drying check and a follow-up for each.
+>A non-volatile soluble impurity may remain after inadequate washing. Compare an appropriate purity measurement or examine washings from a controlled repeat.
+>The formula mass used might omit the water of crystallisation. Recalculate the theoretical mass for the specified monohydrate and check the actual composition.
+>Record the observed 103% and investigate. Constant mass shows that further mass loss was undetectable under these conditions, not that the sample was pure.
+<Do not cap the result. Check for non-volatile contamination and recalculate using the correct hydrate. Repeated stable weighings alone do not establish composition.
+@15|N08|Make the next test count|cp15|W11 W17 W19|Use fresh samples, controls and independent spectra to identify an inorganic ion and an organic liquid from specified sets.
+#Design a useful split
+U is Fe²⁺, Ni²⁺, Cu²⁺ or Zn²⁺. V is ethanoic acid, propanal or propanone. Label separate portions before any reagent is added. Use clean droppers to avoid transferring ammonia or metal ions. A few drops reveal precipitation. Excess tests whether the solid dissolves. A white background helps separate solution colour from suspended solid.
+%Raw observation for U|Record
+%NaOH, a few drops|Green precipitate
+%Same tube, excess NaOH|Green precipitate remains
+%New portion, a little NH₃|Green precipitate
+%Same portion, excess NH₃|Precipitate dissolves. Blue solution remains.
+#Process U without skipping a candidate
+A green solid leaves Fe²⁺ and Ni²⁺ as possibilities. Excess NaOH does not distinguish them. Dissolution in excess ammonia supports nickel(II). A single final blue solution could also suggest copper without the earlier evidence. Ligand exchange gives a soluble ammine.
+=[Ni(H₂O)₆]²⁺ + 6NH₃ ⇌ [Ni(NH₃)₆]²⁺ + 6H₂O
+%Raw observation for V|Record
+%Carbonate in fresh portion|No bubbles. Known acid gives CO₂.
+%2,4-DNPH in fresh portion|Orange precipitate
+%Fresh Tollens’ reagent on gentle warming|Silver deposit. Known aldehyde positive, solvent blank negative.
+%Mass and infrared evidence|Assigned M⁺· at m/z 58. Strong absorption at 1725 cm⁻¹.
+%NMR evidence|Three ¹³C signals. ¹H integrals 3, 2 and 1. The signal integrating to one proton is at δ 9.8.
+#Process V with a cross-check
+No carbonate reaction argues against ethanoic acid. The derivative supports an aldehyde or ketone. With working controls, the mirror favours propanal. Mᵣ 58 fits both carbonyl candidates. The aldehyde H near δ 9.8 and the three carbon environments support CH₃CH₂CHO. Propanone has only two carbon environments. The simulated data emphasise interpretation, so do not invent extra decimal places.
+*The card identifies flammable organic liquids, an irritant ammonia solution and hazardous silver residues. Use teacher-controlled water-bath warming without a flame and the specified ventilation. Fresh silver reagent is dealt with immediately by the supervisor under the school procedure. Never store the test residues or allow them to dry. Keep metal waste separate.
+!A second inorganic sample gives a white precipitate with each reagent, soluble in excess of both. A different organic sample gives a carbonyl derivative but the silver reagent fails on the positive control. Only a single 6H proton signal and two carbon signals are reported for this organic sample, which is from the original set. What survives scrutiny?
+>Within the stated inorganic list the white amphoteric precipitate and soluble ammine support Zn²⁺.
+>The silver comparison is invalid. Do not convert a failed control into evidence against an aldehyde.
+>Two equivalent methyl groups and one carbonyl carbon fit propanone. The derivative supports it and the six equivalent protons exclude propanal.
+<Identify Zn²⁺ and propanone within the specified sets. Disregard the invalid silver test. The proton and carbon evidence is independently sufficient for the organic choice.
+@16|S08|Purify aspirin and defend the yield|cp16|W19|Interpret an aspirin preparation, estimate recovery and test whether a higher mass really means a better product.
+#Identify the target oxygen
+^aspirin
+The phenolic OH of 2-hydroxybenzoic acid is acylated by ethanoic anhydride. The COOH group remains. Each molecule of starting acid gives at most one aspirin molecule. Ethanoic acid is also formed. In this record a phosphoric acid catalyst and controlled warming assist the reaction. Excess anhydride increases the chance of complete conversion. Early water addition would consume it by hydrolysis.
+#Keep the right fraction
+After reaction the supervised procedure destroys remaining anhydride by controlled hydrolysis and cools the mixture. Crude crystals are collected. The recrystallisation solvent here is ethanol. Its boiling temperature is about 78 °C at atmospheric pressure, so the bath temperature needs careful control. Using as little hot solvent as will dissolve the product leaves less aspirin in solution when it cools. Insoluble dirt, if present, can be separated while hot. Keep the filtrate at that stage.
+A Büchner funnel separates the new crystals from soluble impurities. Rinse sparingly with the specified cold solvent. Dry and reweigh before taking a small powdered sample for a capillary melting range. Heat slowly near the expected range to limit temperature lag.
+%Raw record|Measurement
+%Starting acid, anhydride in excess|2.760 g
+%Empty collecting vessel|18.264 g
+%Vessel plus crude dry solid|21.624 g
+%Vessel plus purified solid, successive readings|21.044, 21.014, 21.014 g
+%Crude melting range|124–131 °C
+%Purified melting range|134–135 °C
+%Reference measured on the same apparatus|134–136 °C
+#Three denominators
+Use 138, 102 and 180 g mol⁻¹ for salicylic acid, ethanoic anhydride and aspirin. The maximum aspirin mass is 2.760 / 138 × 180 = 3.600 g. Subtract the empty vessel to get crude and purified masses of 3.360 g and 2.750 g.
+The measured masses above retain the balance readings. In this exercise take the supplied molar masses as fixed values and report the percentages to three significant figures.
+=Purified yield = 2.750 / 3.600 × 100 = 76.4%
+=Mass recovery during recrystallisation = 2.750 / 3.360 × 100 = 81.8%
+=Atom economy = 180 / (138 + 102) × 100 = 75.0%
+The purified range is narrow and consistent with the reference. It supports improved purity without proving identity. The loss of 0.610 g may include both impurities and soluble aspirin. Excess hot solvent would increase that loss. A free phenol test with iron(III) and controls could flag residual or regenerated salicylic acid.
+*The hazard card lists corrosive acid and anhydride, irritating vapour and flammable ethanol. Protect eyes and skin, control splashes and vapour with appropriate containment, and exclude flames. Use a controlled bath under supervision. Laboratory aspirin must never be consumed.
+!An alternative route uses ethanoyl chloride, molar mass 78.5 g mol⁻¹, producing aspirin and HCl in a one-to-one reaction with salicylic acid. Compare the atom economies and explain why the larger value alone cannot determine the preferable industrial process.
+>The alternative has atom economy 180 / (138 + 78.5) × 100 = 83.1%, higher than 75.0%.
+>HCl is corrosive and needs appropriate containment and treatment. The two routes have different handling burdens.
+>Compare actual yields, energy, cost, excess reagent, solvent recovery and waste management. Atom economy is based only on the balanced reaction.
+<The chloride route scores 83.1% for atom economy, but HCl handling and the real process inputs and yields may outweigh that advantage.

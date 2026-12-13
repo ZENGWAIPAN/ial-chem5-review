@@ -1,0 +1,23 @@
+@N08|Which test would change your mind?|21|spectra|W11 W17 W19|branch|15
+?An unknown is propanal or propanone. You can ask for one test. Will a yellow-orange precipitate with 2,4-DNPH settle it?|No. Both candidates can give that result|Yes. A precipitate identifies propanone|Make a prediction for each candidate before choosing a reagent. Two identical predictions give you no way to decide between them.
+#Write the alternatives first
+A useful test divides the list into groups. For three unknowns try writing one column per candidate and one row per possible observation. Start with a row containing different predictions. Record the observation before you name a compound. This prevents a familiar colour from determining the whole answer.
+%Fresh portion|Fe²⁺|Ni²⁺|Cu²⁺
+%Few drops of NaOH(aq)|Green precipitate|Green precipitate|Pale blue precipitate
+%Excess NH₃(aq) after the initial addition|Solid remains, browns in air|Solid dissolves to a blue solution|Solid dissolves to a deep blue solution
+If the first portion gives green, keep **both** iron(II) and nickel(II). With a fresh portion follow ammonia from a few drops to excess. Distinguish a coloured solution from a solid suspended in it. Compare the complete sequence with M08.
+#Give an organic unknown a separate plan
+A carboxylic acid gives effervescence with aqueous carbonate. Identify CO₂ from the gas turning limewater milky. An aldehyde and a ketone can both give a yellow or orange precipitate with 2,4-dinitrophenylhydrazine, often called 2,4-DNPH. A silver deposit with fresh Tollens’ reagent on gentle warming supports an aldehyde within this set.
+In a school record, compare an unknown with a known positive and a blank. A failed positive control makes a negative result uninformative. Tests use fresh portions so that acid or base from one test cannot decide the next. Silver reagent requires teacher-controlled preparation and immediate disposal under the local procedure.
+#Which measurement is independent?
+The mass of a molecular ion and the percentages of the elements can narrow down the formula. Infrared spectroscopy (IR) can reveal a C=O bond. Nuclear magnetic resonance (NMR) lets you ask a different question. How many chemically different positions do the atoms occupy?
+For now, count one signal per distinct carbon environment in a resolved, proton-decoupled ¹³C spectrum. In a simple ¹H spectrum the area of a signal tells you how many H atoms it represents, relative to the others. One unsplit signal is a singlet. In the simplest cases, one neighbouring H splits a signal into a doublet, two equivalent neighbours give a triplet and three give a quartet. S02 shows how to apply this rule.
+Different methods sometimes support exactly the same set of candidates. Choose the next measurement by asking what result would make you cross one out.
+!A colourless liquid is ethanoic acid, propanal or propanone. Carbonate gives no gas with the unknown but works for a known acid. A carbonyl derivative precipitates. The silver test gives no deposit with either the unknown or known propanal. Decide how far the record takes you.
+>The working carbonate control makes the absence of gas useful. Remove ethanoic acid in this candidate set. The derivative supports either remaining carbonyl compound.
+>The known aldehyde also failed the silver test. A defective reagent could explain both negatives. Keep both candidates instead of identifying the unknown as the ketone.
+>Request a repeat with valid controls or obtain a proton spectrum. An aldehyde H around δ 9–10 and an ethyl pattern support propanal. A single 6H singlet supports propanone.
+<Propanal and propanone remain possible. The failed positive control invalidates the negative silver test. A 6H singlet as the only proton signal would support propanone.
+:N08C1 N08W1 N08X1
+~A test is negative|Check that the reagent worked and that the alternatives really predict different outcomes.
++In the final chapter the candidate list will be yours to construct. Start by finding what combustion can tell you about every carbon in the sample.
